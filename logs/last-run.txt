@@ -1,91 +1,4 @@
-58%
-[2026-12-31 08:01:45] SL upload progress: 63%
-[2026-12-31 08:02:00] SL upload progress: 67%
-[2026-12-31 08:02:15] SL upload progress: 71%
-[2026-12-31 08:02:30] SL upload progress: 77%
-[2026-12-31 08:02:45] SL upload progress: 82%
-[2026-12-31 08:03:00] SL upload progress: 85%
-[2026-12-31 08:03:15] SL upload progress: 90%
-[2026-12-31 08:03:30] SL upload progress: 94%
-[2026-12-31 08:03:45] SL upload progress: 99%
-[2026-12-31 08:04:00] SL upload no longer in progress
-[2026-12-31 08:04:00] Screenshot: 20261231-080400-split-upload-SL-finished.png
-[2026-12-31 08:04:00] EZ upload no longer in progress
-[2026-12-31 08:04:00] Screenshot: 20261231-080400-split-upload-EZ-finished.png
-[2026-12-31 08:04:07] Video rows visible: 31
-[2026-12-31 08:04:07] Video row match: {'x': 1339.5, 'y': 496.5, 'text': 'CWF vs. Regina @ Manitoba EZ'}
-[2026-12-31 08:04:11] SL playlist match: {'x': 1339.5, 'y': 772.5, 'text': 'Game Footage\n(2)\nCWF vs. 227 Hardy Cup 11/14/2026\nCWF vs. Regina @ Manitoba SL'}
-[2026-12-31 08:04:14] ... menu button: None
-[2026-12-31 08:04:20] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 08:04:20] ... fallback coords: {'x': 1580, 'y': 636}
-[2026-12-31 08:04:21] Import Data item: {'x': 1530, 'y': 696, 'w': 140, 'h': 26, 'left': 1460, 'top': 683}
-[2026-12-31 08:04:23] Screenshot: 20261231-080423-import-dialog.png
-[2026-12-31 08:04:23] Selected ODK.csv for import
-[2026-12-31 08:04:33] Screenshot: 20261231-080432-import-done.png
-[2026-12-31 08:04:33] After import: ['Hudl', 'Home', 'Watch Now', 'Upload', 'Morgan Bunce', 'morganbunce@gmail.com', 'Canada West Football Officials', 'Library', 'Exchanges', 'Play Tools', 'Team', 'Highlights', 'Same formation.', 'Faster game prep.', 'The Classic layout and workflows you know—now with easier ways to find, watch and organize video.', 'Classic is still one click away.', 'Browse while you watch. Find your clips without losing your place.', 'Stay organized. View video by schedule or drag it into folders.', 'Run Classic reports. Choose from all 12 with the filters you expect.', 'Get Started', 'Loading', "Your selected angles aren't available. Playing angle instead.", 'Undo', '00:00', '/', '00:00', 'Playback Mode', 'Play All Clips', 'Play Clip Once', 'Loop Clip']
-[2026-12-31 08:04:33] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
-[2026-12-31 08:04:39] Intercut video rows: [{'x': 1094, 'y': 738.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 761.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 784.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 807.5, 'text': 'CWF vs. Regina @ Manitoba EZ'}, {'x': 1094, 'y': 1106.5, 'text': 'CWF vs. Regina @ Manitoba SL'}]
-[2026-12-31 08:04:43] Multi-select clips check: False
-[2026-12-31 08:04:43] Screenshot: 20261231-080443-intercut-selected.png
-[2026-12-31 08:04:44] Intercut link: None
-[2026-12-31 08:51:53] film_automation.py v2026-12-31h
-[2026-12-31 08:51:54] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 08:52:09] SL: selected 138 clips
-[2026-12-31 08:52:13] Screenshot: 20261231-085213-split-upload-SL-selected.png
-[2026-12-31 08:52:13] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
-[2026-12-31 08:52:13] SL: Upload clicked
-[2026-12-31 08:52:20] SL scheduled event option: None
-[2026-12-31 08:52:20] SL: Playlist Name set to 'CWF vs. Regina @ Manitoba SL muse'
-[2026-12-31 08:52:22] SL: Video Details saved
-[2026-12-31 08:52:24] SL event match attempt 1: {'x': 1227.0390625, 'y': 1338.8828125, 'len': 25, 'text': 'vs. 223 Regina @ Manitoba'}
-[2026-12-31 08:53:00] EZ: selected 138 clips
-[2026-12-31 08:53:04] Screenshot: 20261231-085304-split-upload-EZ-selected.png
-[2026-12-31 08:53:04] EZ after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_EZ.mp4', '41093_00002_EZ.mp4', '41093_00003_EZ.mp4', '41093_00004_EZ.mp4', '41093_00005_EZ.mp4', '41093_00006_EZ.mp4', '41093_00007_EZ.mp4', '41093_00008_EZ.mp4', '41093_00009_EZ.mp4', '41093_00010_EZ.mp4', '41093_00011_EZ.mp4', '41093_00012_EZ.mp4', '41093_00013_EZ.mp4', '41093_00014_EZ.mp4', '41093_00015_EZ.mp4', '41093_00016_EZ.mp4', '41093_00017_EZ.mp4', '41093_00018_EZ.mp4', '41093_00019_EZ.mp4', '41093_00020_EZ.mp4', '41093_00021_EZ.mp4', '41093_00022_EZ.mp4', '41093_00023_EZ.mp4', '41093_00024_EZ.mp4', '41093_00025_EZ.mp4', '41093_00026_EZ.mp4']
-[2026-12-31 08:53:04] EZ: Upload clicked
-[2026-12-31 08:53:11] EZ scheduled event option: {'x': 1227.0390625, 'y': 1337.8828125, 'len': 25, 'text': 'vs. 223 Regina @ Manitoba'}
-[2026-12-31 08:53:13] EZ: Playlist Name set to 'CWF vs. Regina @ Manitoba EZ muse'
-[2026-12-31 08:53:13] EZ: Video Details saved
-[2026-12-31 08:53:15] EZ event match attempt 1: {'x': 1227.0390625, 'y': 225, 'len': 25, 'text': 'vs. 223 Regina @ Manitoba'}
-[2026-12-31 08:53:18] SL upload progress: 21%
-[2026-12-31 08:53:33] SL upload progress: 25%
-[2026-12-31 08:53:48] SL upload progress: 29%
-[2026-12-31 08:54:03] SL upload progress: 34%
-[2026-12-31 08:54:18] SL upload progress: 37%
-[2026-12-31 08:54:33] SL upload progress: 42%
-[2026-12-31 08:54:48] SL upload progress: 46%
-[2026-12-31 08:55:03] SL upload progress: 50%
-[2026-12-31 08:55:18] SL upload progress: 54%
-[2026-12-31 08:55:33] SL upload progress: 58%
-[2026-12-31 08:55:48] SL upload progress: 61%
-[2026-12-31 08:56:03] SL upload progress: 66%
-[2026-12-31 08:56:18] SL upload progress: 71%
-[2026-12-31 08:56:33] SL upload progress: 77%
-[2026-12-31 08:56:48] SL upload progress: 82%
-[2026-12-31 08:57:03] SL upload progress: 87%
-[2026-12-31 08:57:18] SL upload progress: 92%
-[2026-12-31 08:57:33] SL upload progress: 96%
-[2026-12-31 08:57:48] SL upload progress: 99%
-[2026-12-31 08:58:03] SL upload no longer in progress
-[2026-12-31 08:58:03] Screenshot: 20261231-085803-split-upload-SL-finished.png
-[2026-12-31 08:58:03] EZ upload progress: 95%
-[2026-12-31 08:58:18] EZ upload no longer in progress
-[2026-12-31 08:58:18] Screenshot: 20261231-085818-split-upload-EZ-finished.png
-[2026-12-31 08:58:26] Video rows visible: 29
-[2026-12-31 08:58:26] Video row match: {'x': 1339.5, 'y': 458.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
-[2026-12-31 08:58:30] SL playlist match: {'x': 1339.5, 'y': 734.5, 'text': 'Game Footage\n(2)\nCWF vs. 227 Hardy Cup 11/14/2026\nCWF vs. Regina @ Manitoba SL muse'}
-[2026-12-31 08:58:33] ... menu button: None
-[2026-12-31 08:58:38] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 08:58:38] ... fallback coords: {'x': 1580, 'y': 652}
-[2026-12-31 08:58:39] Import Data item: {'x': 1530, 'y': 712, 'w': 140, 'h': 26, 'left': 1460, 'top': 699}
-[2026-12-31 08:58:42] Screenshot: 20261231-085841-import-dialog.png
-[2026-12-31 08:58:42] Selected ODK.csv for import
-[2026-12-31 08:58:50] Screenshot: 20261231-085850-import-done.png
+31 08:58:50] Screenshot: 20261231-085850-import-done.png
 [2026-12-31 08:58:50] After import: ['Hudl', 'Home', 'Watch Now', 'Upload', 'Morgan Bunce', 'morganbunce@gmail.com', 'Canada West Football Officials', 'Library', 'Exchanges', 'Play Tools', 'Team', 'Highlights', 'PLAY #', '3', 'Loading', "Your selected angles aren't available. Playing angle instead.", 'Undo', '00:03.79', '/', '00:14.69', 'Playback Mode', 'Play All Clips', 'Play Clip Once', 'Loop Clip', 'Options', 'Audio', 'Annotations', 'HD Quality', 'Snap Detection', 'Set up a Hudl Remote']
 [2026-12-31 08:58:50] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
 [2026-12-31 08:58:57] Intercut video rows: [{'x': 1094, 'y': 738.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 761.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 1060.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
@@ -672,3 +585,79 @@ Call log:
 [2026-12-31 11:44:33] Screenshot: 20261231-114432-intercut-saved.png
 [2026-12-31 11:44:33] Intercut saved
 [2026-12-31 11:44:33] film_automation.py v2027-01-01p
+[2026-12-31 11:44:35] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 11:44:37] Uploaded logs/last-png
+[2026-12-31 11:44:39] Uploaded logs/last-png
+[2026-12-31 11:44:43] Uploaded logs/last-webm
+[2026-12-31 11:47:30] film_automation.py v2027-01-01p
+[2026-12-31 11:47:30] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 11:47:48] SL: selected 138 clips
+[2026-12-31 11:47:53] Screenshot: 20261231-114752-split-upload-SL-selected.png
+[2026-12-31 11:47:53] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
+[2026-12-31 11:47:53] SL: Upload clicked
+[2026-12-31 11:48:10] SL scheduled event option: None
+[2026-12-31 11:48:13] SL: Playlist Name set to 'CWF vs. Regina @ Manitoba SL muse'
+[2026-12-31 11:48:13] SL: Video Details saved
+[2026-12-31 11:48:24] EZ: selected 138 clips
+[2026-12-31 11:48:28] Screenshot: 20261231-114828-split-upload-EZ-selected.png
+[2026-12-31 11:48:28] EZ after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_EZ.mp4', '41093_00002_EZ.mp4', '41093_00003_EZ.mp4', '41093_00004_EZ.mp4', '41093_00005_EZ.mp4', '41093_00006_EZ.mp4', '41093_00007_EZ.mp4', '41093_00008_EZ.mp4', '41093_00009_EZ.mp4', '41093_00010_EZ.mp4', '41093_00011_EZ.mp4', '41093_00012_EZ.mp4', '41093_00013_EZ.mp4', '41093_00014_EZ.mp4', '41093_00015_EZ.mp4', '41093_00016_EZ.mp4', '41093_00017_EZ.mp4', '41093_00018_EZ.mp4', '41093_00019_EZ.mp4', '41093_00020_EZ.mp4', '41093_00021_EZ.mp4', '41093_00022_EZ.mp4', '41093_00023_EZ.mp4', '41093_00024_EZ.mp4', '41093_00025_EZ.mp4', '41093_00026_EZ.mp4']
+[2026-12-31 11:48:29] EZ: Upload clicked
+[2026-12-31 11:48:45] EZ scheduled event option: None
+[2026-12-31 11:48:48] EZ: Playlist Name set to 'CWF vs. Regina @ Manitoba EZ muse'
+[2026-12-31 11:48:48] EZ: Video Details saved
+[2026-12-31 11:48:50] SL upload progress: 18%
+[2026-12-31 11:49:05] SL upload progress: 23%
+[2026-12-31 11:49:20] SL upload progress: 27%
+[2026-12-31 11:49:35] SL upload progress: 31%
+[2026-12-31 11:49:51] SL upload progress: 37%
+[2026-12-31 11:50:06] SL upload progress: 41%
+[2026-12-31 11:50:21] SL upload progress: 45%
+[2026-12-31 11:50:36] SL upload progress: 49%
+[2026-12-31 11:50:51] SL upload progress: 53%
+[2026-12-31 11:51:06] SL upload progress: 57%
+[2026-12-31 11:51:21] SL upload progress: 61%
+[2026-12-31 11:51:36] SL upload progress: 66%
+[2026-12-31 11:51:51] SL upload progress: 71%
+[2026-12-31 11:52:06] SL upload progress: 76%
+[2026-12-31 11:52:21] SL upload progress: 81%
+[2026-12-31 11:52:36] SL upload progress: 84%
+[2026-12-31 11:52:51] SL upload progress: 89%
+[2026-12-31 11:53:06] SL upload progress: 94%
+[2026-12-31 11:53:21] SL upload progress: 97%
+[2026-12-31 11:53:36] SL upload no longer in progress
+[2026-12-31 11:53:36] Screenshot: 20261231-115336-split-upload-SL-finished.png
+[2026-12-31 11:53:36] EZ upload no longer in progress
+[2026-12-31 11:53:36] Screenshot: 20261231-115336-split-upload-EZ-finished.png
+[2026-12-31 11:53:44] Video rows visible: 29
+[2026-12-31 11:53:44] Video row match: {'x': 1324.8750305175781, 'y': 1036.8999757766724, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
+[2026-12-31 11:53:48] SL playlist match: {'x': 1339.4000091552734, 'y': 1059.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:53:49] SL after scroll: {'x': 1339.4000091552734, 'y': 527.1000366210938, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:53:54] SL ODK populated check: 0 O/D/K values in grid
+[2026-12-31 11:53:54] ... menu button: None
+[2026-12-31 11:53:59] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
+
+[2026-12-31 11:53:59] ... fallback coords: {'x': 1580, 'y': 757.8000001907349}
+[2026-12-31 11:54:01] Import Data item: {'x': 1530, 'y': 817.2000246047974, 'w': 140, 'h': 25.600000381469727, 'left': 1460, 'top': 804.4000244140625}
+[2026-12-31 11:54:03] Screenshot: 20261231-115403-import-dialog.png
+[2026-12-31 11:54:03] Selected ODK.csv for import
+[2026-12-31 11:54:06] Import dialog after file: ['ODK', 'Import Breakdown Data', 'Cancel Import Breakdown Data']
+[2026-12-31 11:54:06] Clicked Import Breakdown Data finish button
+[2026-12-31 11:54:10] Screenshot: 20261231-115409-import-mapping.png
+[2026-12-31 11:54:10] Clicked Import Data into Hudl
+[2026-12-31 11:54:15] Import processing finished, Imported Data playlist present
+[2026-12-31 11:54:15] Screenshot: 20261231-115415-import-done.png
+[2026-12-31 11:54:15] After import: ['Hudl', 'Home', 'Watch Now', 'Upload', 'Morgan Bunce', 'morganbunce@gmail.com', 'Canada West Football Officials', 'Library', 'Exchanges', 'Play Tools', 'Team', 'Highlights', "We're importing your data.", 'PLAY #', '1', 'Same formation.', 'Faster game prep.', 'The Classic layout and workflows you know—now with easier ways to find, watch and organize video.', 'Classic is still one click away.', 'Browse while you watch. Find your clips without losing your place.', 'Stay organized. View video by schedule or drag it into folders.', 'Run Classic reports. Choose from all 12 with the filters you expect.', 'Get Started', 'Loading', "Your selected angles aren't available. Playing angle instead.", 'Undo', '00:19.11', '/', '00:27.69', 'Playback Mode']
+[2026-12-31 11:54:15] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2026-12-31 11:54:22] Intercut video rows: [{'x': 1094, 'y': 737.9000244140625, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1186.4000244140625, 'y': 1036.8999757766724, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1186.4000244140625, 'y': 1059.8999757766724, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1186.4000244140625, 'y': 1082.8999757766724, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 11:54:22] Intercut targets: [{'x': 1186.4000244140625, 'y': 1059.8999757766724, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1186.4000244140625, 'y': 1082.8999757766724, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 11:54:23] Intercut targets after scroll: [{'x': 1094, 'y': 530.2999877929688, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1094, 'y': 553.2999877929688, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 11:54:26] Multi-select clips check: True
+[2026-12-31 11:54:27] Screenshot: 20261231-115426-intercut-selected.png
+[2026-12-31 11:54:28] Intercut link: {'x': 1556.9937992095947, 'y': 530.7999877929688, 'w': 48.01250076293945, 'h': 12, 'left': 1532.987548828125, 'top': 524.7999877929688}
+[2026-12-31 11:54:34] Screenshot: 20261231-115434-intercut-editor.png
+[2026-12-31 11:54:34] Angles set: left Sideline, right End Zone
+[2026-12-31 11:54:37] Screenshot: 20261231-115436-intercut-renamed.png
+[2026-12-31 11:54:37] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
+[2026-12-31 11:54:45] film_automation.py v2027-01-01p
