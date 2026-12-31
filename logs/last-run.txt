@@ -417,3 +417,48 @@ Call log:
 [2026-12-31 10:52:46] film_automation.py v2026-12-31s
 [2026-12-31 10:52:46] Set GITHUB_TOKEN env var first (setx GITHUB_TOKEN <token>)
 [2026-12-31 10:53:49] film_automation.py v2026-12-31s
+[2026-12-31 10:53:50] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 10:56:32] film_automation.py v2026-12-31s
+[2026-12-31 10:56:32] Script updated in place
+[2026-12-31 10:57:25] film_automation.py v2026-12-31s
+[2026-12-31 10:57:25] Script updated in place
+[2026-12-31 10:58:51] film_automation.py v2026-12-31s
+[2026-12-31 10:58:51] Script updated in place
+[2026-12-31 10:59:02] film_automation.py v2026-12-31v
+[2026-12-31 10:59:02] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 10:59:11] Video rows visible: 30
+[2026-12-31 10:59:11] Video row match: {'x': 1339.4000091552734, 'y': 781.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 10:59:15] Imported Data playlist already present; skipping ODK import
+[2026-12-31 10:59:15] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2026-12-31 10:59:22] Intercut video rows: [{'x': 1094, 'y': 737.9000244140625, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1094, 'y': 806.9000244140625, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 10:59:22] Intercut targets: [{'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1094, 'y': 806.9000244140625, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 10:59:23] Intercut targets after scroll: [{'x': 1164.4000244140625, 'y': 396.69999408721924, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1185.4000244140625, 'y': 419.69999408721924, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 10:59:26] Multi-select clips check: True
+[2026-12-31 10:59:26] Screenshot: 20261231-105926-intercut-selected.png
+[2026-12-31 10:59:28] Intercut link: {'x': 1561.6625728607178, 'y': 397.20001220703125, 'w': 38.67499923706055, 'h': 12, 'left': 1542.3250732421875, 'top': 391.20001220703125}
+[2026-12-31 10:59:34] Screenshot: 20261231-105934-intercut-editor.png
+[2026-12-31 10:59:34] Angle dropdowns: 3
+[2026-12-31 10:59:34] Angle 0 renamed End Zone
+[2026-12-31 11:00:04] Angle rename Sideline failed: Locator.select_option: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("select").nth(1)
+    - locator resolved to <select title="Rewind Speed" class="hp-rw-speed-select">…</select>
+  - attempting select option action
+    2 × waiting for element to be visible and enabled
+      - did not find some options
+    - retrying select option action
+    - waiting 20ms
+    2 × waiting for element to be visible and enabled
+      - did not find some options
+    - retrying select option action
+      - waiting 100ms
+    59 × waiting for element to be visible and enabled
+       - did not find some options
+     - retrying select option action
+       - waiting 500ms
+
+[2026-12-31 11:00:06] Screenshot: 20261231-110006-intercut-renamed.png
+[2026-12-31 11:00:06] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
+[2026-12-31 11:00:14] Screenshot: 20261231-110014-intercut-saved.png
+[2026-12-31 11:00:14] Intercut saved
+[2026-12-31 11:00:15] film_automation.py v2026-12-31v
