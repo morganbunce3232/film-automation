@@ -1889,8 +1889,12 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
         log(f"SL after scroll: {sl2}")
         if sl2: page.mouse.click(sl2["x"], sl2["y"])
         page.wait_for_timeout(5000)
-    odk_vals = page.evaluate(r"""() => { const lines=document.body.innerText.split('\n').map(x=>x.trim());
-      return lines.filter(x=>['O','D','K'].includes(x)).length; }""")
+    for _ in range(10):
+        if "Clips 1-" in page.evaluate("() => document.body.innerText"): break
+        page.wait_for_timeout(2000)
+    odk_vals = page.evaluate(r"""() => { let n=0; for (const el of document.querySelectorAll('*')) {
+      const t=(el.innerText||'').trim(); const r=el.getBoundingClientRect();
+      if (['O','D','K'].includes(t) && r.width && r.height && r.left<1000 && r.top>600) n++; } return n; }""")
     log(f"SL ODK populated check: {odk_vals} O/D/K values in grid")
     if odk_vals >= 20:
         log("HARD STOP import: SL already has ODK, go to SL+EZ Match"); return True
@@ -2148,13 +2152,13 @@ def main():
     # go: update self, run rest of args, upload log
     if len(sys.argv)>1 and sys.argv[1]=="go":
         import subprocess, urllib.request
-        req=urllib.request.Request("https://api.github.com/repos/morganbunce3232/film-automation/contents/film_automation.py", headers={"Accept":"application/vnd.github.raw"}); data=urllib.request.urlopen(req).read()
+        req=urllib.request.Request("https://api.github.com/repos/morganbunce3232/film-automation/contents/film_automation.py", headers={"Accept":"application/vnd.github.raw", **({"Authorization":f"Bearer {os.environ['GITHUB_TOKEN']}"} if os.environ.get("GITHUB_TOKEN") else {})}); data=urllib.request.urlopen(req).read()
         pathlib.Path(__file__).write_bytes(data)
         subprocess.run([sys.executable, __file__]+sys.argv[2:])
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01d")
+    log("film_automation.py v2027-01-01e")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2210,7 +2214,7 @@ def main():
         return
     if args.mode == "update":
         import urllib.request, zipfile, io
-        req=urllib.request.Request(args.url or "https://api.github.com/repos/morganbunce3232/film-automation/contents/film_automation.py", headers={"Accept":"application/vnd.github.raw"}); data=urllib.request.urlopen(req).read()
+        req=urllib.request.Request(args.url or "https://api.github.com/repos/morganbunce3232/film-automation/contents/film_automation.py", headers={"Accept":"application/vnd.github.raw", **({"Authorization":f"Bearer {os.environ['GITHUB_TOKEN']}"} if os.environ.get("GITHUB_TOKEN") else {})}); data=urllib.request.urlopen(req).read()
         here = pathlib.Path(__file__).parent
         if data[:2]==b"PK":
             z = zipfile.ZipFile(io.BytesIO(data))
