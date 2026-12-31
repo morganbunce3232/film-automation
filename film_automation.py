@@ -1812,6 +1812,13 @@ def hudl_move_muse(page, league, away, home):
     lib_id=league["hudl_library_url"].rstrip("/").split("/")[-1]
     page.goto(f"https://www.hudl.com/manage/library/{lib_id}", wait_until="networkidle")
     page.wait_for_timeout(3000)
+    try:
+        page.get_by_text(re.compile(r"227 Hardy Cup")).first.click()
+        page.wait_for_timeout(2000)
+        page.evaluate("() => window.scrollTo(0, document.body.scrollHeight)")
+        page.wait_for_timeout(1500)
+    except Exception as e:
+        log(f"Expand Hardy Cup in Manage failed: {e}")
     selected=page.evaluate(r"""() => {
       let n=0;
       for (const el of document.querySelectorAll('*')) {
@@ -1819,7 +1826,7 @@ def hudl_move_muse(page, league, away, home):
         if (t.length<90 && /muse/.test(t)) {
           const r=el.getBoundingClientRect();
           if (r.width && r.height) {
-            const c=document.elementFromPoint(r.left-30, r.top+r.height/2);
+            const c=document.elementFromPoint(r.left-18, r.top+r.height/2);
             if (c) { c.click(); n++; }
           }
         }
@@ -2210,7 +2217,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01u")
+    log("film_automation.py v2027-01-01v")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
