@@ -392,7 +392,13 @@ def wait_for_download(cfg, game_key, already_complete=False):
 def open_browser(cfg, headed=True):
     from playwright.sync_api import sync_playwright
     pw = sync_playwright().start()
-    context = pw.chromium.launch_persistent_context(
+    try:
+        context = pw.chromium.launch_persistent_context(
+        cfg["profile_dir"], channel="msedge", headless=not headed,
+        viewport={"width": 1600, "height": 1000}, accept_downloads=True, record_video_dir=str(BASE/"videos"))
+    except Exception:
+        import subprocess as _sp; _sp.run([sys.executable,"-m","playwright","install","ffmpeg"])
+        context = pw.chromium.launch_persistent_context(
         cfg["profile_dir"], channel="msedge", headless=not headed,
         viewport={"width": 1600, "height": 1000}, accept_downloads=True, record_video_dir=str(BASE/"videos"))
     page = context.pages[0] if context.pages else context.new_page()
@@ -2165,7 +2171,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01k")
+    log("film_automation.py v2027-01-01l")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
