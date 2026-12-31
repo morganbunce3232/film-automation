@@ -1,29 +1,4 @@
-'41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
-[2026-12-31 07:58:04] SL: Upload clicked
-[2026-12-31 07:58:12] SL scheduled event option: None
-[2026-12-31 07:58:12] SL: Playlist Name set to 'CWF vs. Regina @ Manitoba SL'
-[2026-12-31 07:58:13] SL: Video Details saved
-[2026-12-31 07:58:15] SL event match attempt 1: {'x': 1227.0390625, 'y': 1338.8828125, 'len': 25, 'text': 'vs. 223 Regina @ Manitoba'}
-[2026-12-31 07:58:28] EZ: selected 138 clips
-[2026-12-31 07:58:32] Screenshot: 20261231-075832-split-upload-EZ-selected.png
-[2026-12-31 07:58:32] EZ after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_EZ.mp4', '41093_00002_EZ.mp4', '41093_00003_EZ.mp4', '41093_00004_EZ.mp4', '41093_00005_EZ.mp4', '41093_00006_EZ.mp4', '41093_00007_EZ.mp4', '41093_00008_EZ.mp4', '41093_00009_EZ.mp4', '41093_00010_EZ.mp4', '41093_00011_EZ.mp4', '41093_00012_EZ.mp4', '41093_00013_EZ.mp4', '41093_00014_EZ.mp4', '41093_00015_EZ.mp4', '41093_00016_EZ.mp4', '41093_00017_EZ.mp4', '41093_00018_EZ.mp4', '41093_00019_EZ.mp4', '41093_00020_EZ.mp4', '41093_00021_EZ.mp4', '41093_00022_EZ.mp4', '41093_00023_EZ.mp4', '41093_00024_EZ.mp4', '41093_00025_EZ.mp4', '41093_00026_EZ.mp4']
-[2026-12-31 07:58:32] EZ: Upload clicked
-[2026-12-31 07:58:39] EZ scheduled event option: {'x': 1227.0390625, 'y': 1337.8828125, 'len': 25, 'text': 'vs. 223 Regina @ Manitoba'}
-[2026-12-31 07:58:40] EZ: Playlist Name set to 'CWF vs. Regina @ Manitoba EZ'
-[2026-12-31 07:58:40] EZ: Video Details saved
-[2026-12-31 07:58:42] EZ event match attempt 1: {'x': 1227.0390625, 'y': 225, 'len': 25, 'text': 'vs. 223 Regina @ Manitoba'}
-[2026-12-31 07:58:45] SL upload progress: 13%
-[2026-12-31 07:59:00] SL upload progress: 17%
-[2026-12-31 07:59:15] SL upload progress: 20%
-[2026-12-31 07:59:30] SL upload progress: 23%
-[2026-12-31 07:59:45] SL upload progress: 28%
-[2026-12-31 08:00:00] SL upload progress: 33%
-[2026-12-31 08:00:15] SL upload progress: 38%
-[2026-12-31 08:00:30] SL upload progress: 43%
-[2026-12-31 08:00:45] SL upload progress: 47%
-[2026-12-31 08:01:00] SL upload progress: 49%
-[2026-12-31 08:01:15] SL upload progress: 53%
-[2026-12-31 08:01:30] SL upload progress: 58%
+58%
 [2026-12-31 08:01:45] SL upload progress: 63%
 [2026-12-31 08:02:00] SL upload progress: 67%
 [2026-12-31 08:02:15] SL upload progress: 71%
@@ -671,3 +646,29 @@ Call log:
 [2026-12-31 11:40:53] Screenshot: 20261231-114053-intercut-saved.png
 [2026-12-31 11:40:53] Intercut saved
 [2026-12-31 11:40:53] film_automation.py v2027-01-01o
+[2026-12-31 11:40:57] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 11:41:01] Uploaded logs/last-png
+[2026-12-31 11:41:03] Uploaded logs/last-png
+[2026-12-31 11:41:06] Uploaded logs/last-webm
+[2026-12-31 11:43:35] film_automation.py v2027-01-01p
+[2026-12-31 11:43:35] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 11:43:52] Video rows visible: 29
+[2026-12-31 11:43:52] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
+[2026-12-31 11:43:56] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:43:58] SL after scroll: {'x': 1339.4000091552734, 'y': 447.8999938964844, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:44:03] SL ODK populated check: 100 O/D/K values in grid
+[2026-12-31 11:44:03] HARD STOP import: SL already has ODK, go to SL+EZ Match
+[2026-12-31 11:44:03] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2026-12-31 11:44:10] Intercut video rows: [{'x': 1094, 'y': 737.9000244140625, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 11:44:10] Intercut targets: [{'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 11:44:11] Intercut targets after scroll: [{'x': 1094, 'y': 411.1000061035156, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1094, 'y': 388.1000061035156, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2026-12-31 11:44:14] Multi-select clips check: True
+[2026-12-31 11:44:14] Screenshot: 20261231-114414-intercut-selected.png
+[2026-12-31 11:44:16] Intercut link: {'x': 1556.9937992095947, 'y': 411.6000061035156, 'w': 48.01250076293945, 'h': 12, 'left': 1532.987548828125, 'top': 405.6000061035156}
+[2026-12-31 11:44:22] Screenshot: 20261231-114422-intercut-editor.png
+[2026-12-31 11:44:22] Angles set: left Sideline, right End Zone
+[2026-12-31 11:44:24] Screenshot: 20261231-114424-intercut-renamed.png
+[2026-12-31 11:44:24] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
+[2026-12-31 11:44:33] Screenshot: 20261231-114432-intercut-saved.png
+[2026-12-31 11:44:33] Intercut saved
+[2026-12-31 11:44:33] film_automation.py v2027-01-01p
