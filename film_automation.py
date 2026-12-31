@@ -1887,7 +1887,7 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
         sl2 = page.evaluate(r"""() => { for (const el of document.querySelectorAll('*')) { const t=(el.innerText||'').trim();
           if (t.length<90 && /SL muse/.test(t)) { const r=el.getBoundingClientRect(); if(r.width&&r.height) return {x:r.left+r.width/2,y:r.top+r.height/2,text:t}; } } return null; }""")
         log(f"SL after scroll: {sl2}")
-        if sl2: page.mouse.click(sl2["x"], sl2["y"])
+        page.get_by_text("CWF vs. Regina @ Manitoba SL muse").first.click()
         page.wait_for_timeout(5000)
     for _ in range(10):
         if "Clips 1-" in page.evaluate("() => document.body.innerText"): break
@@ -2165,7 +2165,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01i")
+    log("film_automation.py v2027-01-01j")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
