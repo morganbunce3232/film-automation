@@ -1881,7 +1881,13 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
     if "Imported Data" in body_txt:
         log("Imported Data playlist already present; skipping ODK import"); return True
     if "EZ muse" in body_txt and "SL muse" in body_txt:
-        log("SL+EZ present, no Imported Data; ODK already merged, skipping import"); return True
+        # Hard check: SL grid ODK populated?
+        odk_vals = page.evaluate(r"""() => { const lines=document.body.innerText.split('\n').map(x=>x.trim());
+          return lines.filter(x=>['O','D','K'].includes(x)).length; }""")
+        log(f"SL ODK populated check: {odk_vals} O/D/K values in grid")
+        if odk_vals >= 20:
+            log("HARD STOP import: SL already has ODK, go to SL+EZ Match"); return True
+        log("SL ODK empty; proceeding with import")
     log(f"SL playlist match: {sl}")
     if sl:
         page.mouse.click(sl["x"], sl["y"]); page.wait_for_timeout(3000)
@@ -2145,7 +2151,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31y")
+    log("film_automation.py v2026-12-31z")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
