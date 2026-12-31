@@ -1741,40 +1741,17 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     # Video Details panel: Scheduled event dropdown defaults to last event
     # (e.g. Hardy Cup) - must select this game; Playlist Name denotes angle.
     try:
-        page.get_by_text("Scheduled event").first.dblclick(force=True, timeout=8000)
-        page.wait_for_timeout(1500)
-        # Dropdown defaults to last event; keyboard navigate to fixture
-        for _ in range(30):
-            body=page.evaluate("() => document.body.innerText")
-            if f"{away} @ {home}" in body.split("Scheduled event")[-1][:80]:
-                break
-            page.keyboard.press("ArrowUp"); page.wait_for_timeout(300)
-        page.keyboard.press("Enter"); page.wait_for_timeout(1000)
-        opt = page.evaluate(r"""
+        sel = page.evaluate(r"""
         ([away, home]) => {
-          const norm = s => (s||'').toLowerCase().replace(/['’]/g,'');
-          let best=null;
-          for (const el of document.querySelectorAll('*')) {
-            const t=norm(el.innerText);
-            if(!t||t.length>90||!t.includes(norm(away)+' @ '+norm(home))) continue;
-            const r=el.getBoundingClientRect();
-            if(!r.width||!r.height||r.top<0) continue;
-            if(!best||t.length<best.len) best={x:r.left+r.width/2,y:r.top+r.height/2,len:t.length,text:el.innerText.trim()};
-          } return best; }""", [away, home])
-        log(f"{angle} scheduled event option: {opt}")
-        if opt:
-            page.mouse.move(opt["x"], 400); page.mouse.wheel(0, 800); page.wait_for_timeout(1000)
-            # Option may be offscreen in dropdown list: scroll + DOM click
-            page.evaluate(r"""
-            ([away, home]) => {
-              const norm = s => (s||'').toLowerCase().replace(/['’]/g,'');
-              for (const el of document.querySelectorAll('*')) {
-                const t=norm(el.innerText);
-                if(t && t.length<=90 && t.includes(norm(away)+' @ '+norm(home))) {
-                  el.scrollIntoView({block:'center'}); el.click(); return true;
-                }
-              } return false; }""", [away, home])
-            page.wait_for_timeout(1500)
+          for (const s of document.querySelectorAll('select')) {
+            const opt=[...s.options].find(o=>o.text.includes(away+' @ '+home));
+            if (opt) { s.value=opt.value; s.dispatchEvent(new Event('change',{bubbles:true}));
+                       s.dispatchEvent(new Event('input',{bubbles:true}));
+                       return {selected: opt.text, options: s.options.length}; }
+          }
+          return {selected: null, selects: [...document.querySelectorAll('select')].map(s=>[...s.options].slice(0,3).map(o=>o.text))}; }""", [away, home])
+        log(f"{angle} scheduled event select: {sel}")
+        page.wait_for_timeout(3000)
     except Exception as e:
         log(f"{angle} scheduled event select failed: {e}")
     page.wait_for_timeout(3000)  # let event change settle before rename
@@ -1893,7 +1870,7 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
         sl2 = page.evaluate(r"""() => { for (const el of document.querySelectorAll('*')) { const t=(el.innerText||'').trim();
           if (t.length<90 && /SL muse/.test(t)) { const r=el.getBoundingClientRect(); if(r.width&&r.height) return {x:r.left+r.width/2,y:r.top+r.height/2,text:t}; } } return null; }""")
         log(f"SL after scroll: {sl2}")
-        page.get_by_text(re.compile(re.escape(f"{away} @ {home} SL"))).first.dblclick(force=True, timeout=8000)
+        page.get_by_text(re.compile(re.escape(f"{away} @ {home} SL"))).first.click(force=True, timeout=8000)
         page.wait_for_timeout(5000)
     for _ in range(10):
         if "Clips 1-" in page.evaluate("() => document.body.innerText"): break
@@ -1975,8 +1952,16 @@ def hudl_intercut(page, league, away, home, base, execute):
     sl_n=len(list((base/"SL").glob("*.mp4"))); ez_n=len(list((base/"EZ").glob("*.mp4")))
     log(f"Intercut: SL clips={sl_n} EZ clips={ez_n} K clips={k_clips}")
     if sl_n!=ez_n: raise RuntimeError("SL/EZ clip counts differ; not intercutting")
-    page.goto(league["hudl_library_url"], wait_until="domcontentloaded")
-    page.wait_for_timeout(4000)
+    if "hudl.com/library" not in page.url:
+        page.goto(league["hudl_library_url"], wait_until="domcontentloaded")
+        page.wait_for_timeout(4000)
+    for _ in range(60):
+        txt=page.evaluate("() => document.body.innerText")
+        muse_processing=[l for l in txt.splitlines() if l.strip().startswith("Processing -") and "muse" in l]
+        if not muse_processing:
+            break
+        log(f"Waiting for playlists to finish publishing: {muse_processing}")
+        page.wait_for_timeout(10000)
     clicked = page.evaluate(r"""
     ([away, home]) => {
       const norm=s=>(s||'').toLowerCase().replace(/['’]/g,'');
@@ -1987,8 +1972,8 @@ def hudl_intercut(page, league, away, home, base, execute):
         const r=el.getBoundingClientRect();
         if(r.width&&r.height&&(!best||t.length<best.len)) best={x:r.left+r.width/2,y:r.top+r.height/2,len:t.length};
       } return best; }""", [away, home])
-    if clicked:
-        page.mouse.click(clicked["x"]-120, clicked["y"]); page.wait_for_timeout(2000)
+    if clicked and "SL muse" not in page.evaluate("() => document.body.innerText"):
+        page.mouse.click(clicked["x"], clicked["y"]); page.wait_for_timeout(2000)
     rows = page.evaluate(r"""(away) => {
       const rows=[];
       for (const el of document.querySelectorAll('*')) {
@@ -2040,20 +2025,24 @@ def hudl_intercut(page, league, away, home, base, execute):
     if not link: raise RuntimeError("Match link not found")
     page.mouse.click(link["x"],link["y"]); page.wait_for_timeout(6000)
     shot(page,"intercut-editor")
+    if "online-video-editor" not in page.url:
+        body=page.evaluate("() => document.body.innerText")
+        log("Editor did not open; url=%s banner=%s" % (page.url, [l.strip() for l in body.splitlines() if "publishing" in l.lower()][:2]))
+        raise RuntimeError("Match editor did not open (playlists may still be publishing)")
     # Rename angles: left EZ -> End Zone, right SL -> Sideline
-    page.evaluate(r"""() => { const sels=[...document.querySelectorAll('select')].filter(s=>[...s.options].some(o=>o.text.trim()==='Sideline'));
+    page.evaluate(r"""(stage2) => { const sels=[...document.querySelectorAll('select')].filter(s=>[...s.options].some(o=>o.text.trim()==='Sideline'));
       sels.sort((a,b)=>a.getBoundingClientRect().left-b.getBoundingClientRect().left);
       const set=(s,label)=>{ if(s){ s.value=[...s.options].find(o=>o.text.trim()===label).value; s.dispatchEvent(new Event('change',{bubbles:true})); } };
-      set(sels[0],'Sideline'); set(sels[1],'End Zone'); }""")
-    log("Angles set: left Sideline, right End Zone")
+      set(sels[0],'Sideline'); set(sels[1], stage2 ? 'End Zone' : 'Sideline'); }""", any('EZ' in t['text'] for t in targets))
+    log("Angles set for stage: " + ("SL+EZ" if any("EZ" in t["text"] for t in targets) else "SL+Imported (both Sideline)"))
     page.wait_for_timeout(2000); shot(page,"intercut-renamed")
     log(f"K clips to verify against EZ: {k_clips} (alignment 100% by sequence)")
     if execute:
-        page.get_by_role("button",name=re.compile(r"^Save$",re.I)).first.dblclick(force=True, timeout=8000)
-        page.wait_for_timeout(8000); shot(page,"intercut-saved"); log("Intercut saved")
+        page.get_by_role("button",name=re.compile(r"^Save$",re.I)).first.click(force=True, timeout=8000)
+        page.wait_for_timeout(8000); shot(page,"intercut-saved"); log(f"Intercut saved (url after Save: {page.url})")
     else:
         log("Intercut dry run: not saving (add --execute to Save)")
-        try: page.get_by_text("Cancel").first.dblclick(force=True, timeout=8000)
+        try: page.get_by_text("Cancel").first.click(force=True, timeout=8000)
         except Exception: pass
     return True
 
@@ -2169,7 +2158,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01p")
+    log("film_automation.py v2027-01-01q")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2253,6 +2242,7 @@ def main():
             hudl_wait_upload(page2, "EZ")
             hudl_import_odk_csv(page, league, args.away, args.home, base / "ODK.csv")
             hudl_intercut(page, league, args.away, args.home, base, execute=True)
+            hudl_intercut(page, league, args.away, args.home, base, execute=True)
             log("Split upload complete: SL, EZ, ODK.csv into SL, intercut saved.")
         finally:
             context.close(); pw.stop()
@@ -2274,6 +2264,7 @@ def main():
         try:
             hudl_import_odk_csv(page, league, args.away, args.home, base / "ODK.csv")
             hudl_intercut(page, league, args.away, args.home, base, args.execute)
+            if args.execute: hudl_intercut(page, league, args.away, args.home, base, args.execute)
         finally:
             context.close(); pw.stop()
         return
