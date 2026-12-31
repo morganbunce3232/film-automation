@@ -1,19 +1,4 @@
-4:10] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 07:24:29] Placeholder expand attempt 1: {'x': 1120, 'y': 357.5}
-[2026-12-31 07:24:32] Video row match: None
-[2026-12-31 07:24:32] SL playlist match: None
-[2026-12-31 07:24:32] ... menu button: None
-[2026-12-31 07:24:33] Screenshot: 20261231-072432-import-no-dots.png
-[2026-12-31 07:31:26] film_automation.py v2026-12-31a
-[2026-12-31 07:31:26] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 07:31:50] Placeholder expand attempt 1: {'x': 1120, 'y': 360}
-[2026-12-31 07:31:54] Placeholder expand attempt 2: {'x': 1120, 'y': 360}
-[2026-12-31 07:31:57] Placeholder expand attempt 3: {'x': 1120, 'y': 360}
-[2026-12-31 07:32:01] Placeholder expand attempt 4: {'x': 1120, 'y': 360}
-[2026-12-31 07:32:04] Placeholder may not have expanded; continuing
-[2026-12-31 07:32:04] Video row match: None
-[2026-12-31 07:32:04] SL playlist match: None
-[2026-12-31 07:32:04] ... menu button: None
+button: None
 [2026-12-31 07:32:04] ... fallback coords: {'x': 1580, 'y': 670}
 [2026-12-31 07:32:06] Import Data item: None
 [2026-12-31 07:32:06] Screenshot: 20261231-073206-import-no-item.png
@@ -663,3 +648,14 @@ Call log:
 [2026-12-31 11:29:49] Import Data item: None
 [2026-12-31 11:29:49] Screenshot: 20261231-112949-import-no-item.png
 [2026-12-31 11:29:49] film_automation.py v2027-01-01i
+[2026-12-31 11:29:52] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 11:29:54] Screenshot uploaded: logs/20261231-112024-intercut-selected.png
+[2026-12-31 11:29:56] Screenshot uploaded: logs/20261231-112608-intercut-selected.png
+[2026-12-31 11:29:58] Screenshot uploaded: logs/20261231-112949-import-no-item.png
+[2026-12-31 11:31:59] film_automation.py v2027-01-01j
+[2026-12-31 11:32:00] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 11:32:13] Video rows visible: 29
+[2026-12-31 11:32:13] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
+[2026-12-31 11:32:17] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:32:18] SL after scroll: {'x': 1339.4000091552734, 'y': 439.1000061035156, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:32:49] film_automation.py v2027-01-01j
