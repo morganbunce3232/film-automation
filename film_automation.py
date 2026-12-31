@@ -2023,10 +2023,10 @@ def hudl_intercut(page, league, away, home, base, execute):
     if len(named2)>=2: targets=named2[-2:]
     log(f"Intercut targets after scroll: {targets}")
     for row in targets:
-        page.mouse.click(min(r["x"] for r in targets)+18, row["y"]); page.wait_for_timeout(1500)
+        page.mouse.click(min(r["x"] for r in targets)+50, row["y"]); page.wait_for_timeout(1500)
     if "276" not in page.evaluate("() => document.body.innerText"):
         log("Multi-select missed, retrying circle offsets")
-        for off in (10,26,34):
+        for off in (42,58,66):
             for row in targets:
                 page.mouse.click(min(r["x"] for r in targets)+off, row["y"]); page.wait_for_timeout(1200)
             if "276" in page.evaluate("() => document.body.innerText"): break
@@ -2171,7 +2171,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01n")
+    log("film_automation.py v2027-01-01o")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
