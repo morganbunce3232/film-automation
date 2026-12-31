@@ -2011,13 +2011,9 @@ def hudl_intercut(page, league, away, home, base, execute):
     if len(named2)>=2: targets=sorted(named2[-2:], key=lambda r: 0 if "SL" in r["text"] else 1)
     log(f"Intercut targets after scroll: {targets}")
     for row in targets:
-        page.mouse.click(min(r["x"] for r in targets)+50, row["y"]); page.wait_for_timeout(1500)
-    if "276" not in page.evaluate("() => document.body.innerText"):
-        log("Multi-select missed, retrying circle offsets")
-        for off in (42,58,66):
-            for row in targets:
-                page.mouse.click(min(r["x"] for r in targets)+off, row["y"]); page.wait_for_timeout(1200)
-            if "276" in page.evaluate("() => document.body.innerText"): break
+        cx=min(r["x"] for r in targets)+50
+        log(f"Circle click {row['text']} at {cx},{row['y']} element=" + str(page.evaluate("([x,y]) => { const e=document.elementFromPoint(x,y); return e ? e.tagName+'.'+e.className : null; }", [cx,row["y"]])))
+        page.mouse.click(cx, row["y"]); page.wait_for_timeout(1500)
     body=page.evaluate("() => document.body.innerText")
     log(f"Multi-select clips check: {'276' in body}")
     shot(page, "intercut-selected")
@@ -2161,7 +2157,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01r")
+    log("film_automation.py v2027-01-01s")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2265,9 +2261,7 @@ def main():
         league = next(l for l in cfg["leagues"] if l["key"] == args.league)
         pw, context, page = open_browser(cfg, headed=True)
         try:
-            hudl_import_odk_csv(page, league, args.away, args.home, base / "ODK.csv")
             hudl_intercut(page, league, args.away, args.home, base, args.execute)
-            if args.execute: hudl_intercut(page, league, args.away, args.home, base, args.execute)
         finally:
             context.close(); pw.stop()
         return
