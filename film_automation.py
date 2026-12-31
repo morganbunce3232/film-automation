@@ -150,7 +150,7 @@ def send_email_outlook_web(page, cfg, subject, body):
         page.goto("https://outlook.live.com/mail/", wait_until="domcontentloaded")
         page.wait_for_timeout(4000)
         log("Outlook email: clicking New")
-        page.get_by_role("button", name="New", exact=True).first.click()
+        page.get_by_role("button", name="New", exact=True).first.click(force=True, timeout=8000)
         page.wait_for_timeout(2500)
         # An existing draft tab can swallow the compose; if subject box is
         # not visible, click the bottom draft tab to reopen compose.
@@ -394,7 +394,7 @@ def open_browser(cfg, headed=True):
     pw = sync_playwright().start()
     context = pw.chromium.launch_persistent_context(
         cfg["profile_dir"], channel="msedge", headless=not headed,
-        viewport={"width": 1600, "height": 1000}, accept_downloads=True)
+        viewport={"width": 1600, "height": 1000}, accept_downloads=True, record_video_dir=str(BASE/"videos"))
     page = context.pages[0] if context.pages else context.new_page()
     return pw, context, page
 
@@ -1735,7 +1735,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     # Video Details panel: Scheduled event dropdown defaults to last event
     # (e.g. Hardy Cup) - must select this game; Playlist Name denotes angle.
     try:
-        page.get_by_text("Scheduled event").first.click()
+        page.get_by_text("Scheduled event").first.click(force=True, timeout=8000)
         page.wait_for_timeout(1500)
         # Dropdown defaults to last event; keyboard navigate to fixture
         for _ in range(30):
@@ -1780,7 +1780,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     except Exception as e:
         log(f"{angle} playlist name failed: {e}")
     try:
-        page.get_by_role("button", name=re.compile(r"^Save$", re.I)).first.click()
+        page.get_by_role("button", name=re.compile(r"^Save$", re.I)).first.click(force=True, timeout=8000)
         log(f"{angle}: Video Details saved")
         page.wait_for_timeout(2000)
     except Exception as e:
@@ -1887,7 +1887,7 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
         sl2 = page.evaluate(r"""() => { for (const el of document.querySelectorAll('*')) { const t=(el.innerText||'').trim();
           if (t.length<90 && /SL muse/.test(t)) { const r=el.getBoundingClientRect(); if(r.width&&r.height) return {x:r.left+r.width/2,y:r.top+r.height/2,text:t}; } } return null; }""")
         log(f"SL after scroll: {sl2}")
-        page.get_by_text(re.compile(re.escape(f"{away} @ {home} SL"))).first.click()
+        page.get_by_text(re.compile(re.escape(f"{away} @ {home} SL"))).first.click(force=True, timeout=8000)
         page.wait_for_timeout(5000)
     for _ in range(10):
         if "Clips 1-" in page.evaluate("() => document.body.innerText"): break
@@ -2045,11 +2045,11 @@ def hudl_intercut(page, league, away, home, base, execute):
     page.wait_for_timeout(2000); shot(page,"intercut-renamed")
     log(f"K clips to verify against EZ: {k_clips} (alignment 100% by sequence)")
     if execute:
-        page.get_by_role("button",name=re.compile(r"^Save$",re.I)).first.click()
+        page.get_by_role("button",name=re.compile(r"^Save$",re.I)).first.click(force=True, timeout=8000)
         page.wait_for_timeout(8000); shot(page,"intercut-saved"); log("Intercut saved")
     else:
         log("Intercut dry run: not saving (add --execute to Save)")
-        try: page.get_by_text("Cancel").first.click()
+        try: page.get_by_text("Cancel").first.click(force=True, timeout=8000)
         except Exception: pass
     return True
 
@@ -2165,7 +2165,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01j")
+    log("film_automation.py v2027-01-01k")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
