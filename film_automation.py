@@ -2117,7 +2117,7 @@ def split_process(cfg, game_key):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("mode", choices=["login", "recon", "check", "run-once",
-                                     "watch", "validate-xchange", "validate-odk", "make-logs", "test-email", "split-download", "split-process", "split-upload", "import-odk", "intercut", "update", "upload-log",
+                                     "watch", "validate-xchange", "validate-odk", "make-logs", "test-email", "split-download", "split-process", "split-upload", "import-odk", "intercut", "update", "upload-log", "go",
                                      "self-test"])
     ap.add_argument("file", nargs="?", help="for validate-xchange")
     ap.add_argument("--execute", action="store_true",
@@ -2133,8 +2133,16 @@ def main():
     ap.add_argument("--title", help="Hudl video title text for validate-odk")
     ap.add_argument("--allow-duplicate", action="store_true",
                     help="upload even if placeholder already has film (testing)")
+    # go: update self, run rest of args, upload log
+    if len(sys.argv)>1 and sys.argv[1]=="go":
+        import subprocess, urllib.request
+        data=urllib.request.urlopen("https://raw.githubusercontent.com/morganbunce3232/film-automation/main/film_automation.py").read()
+        pathlib.Path(__file__).write_bytes(data)
+        subprocess.run([sys.executable, __file__]+sys.argv[2:])
+        subprocess.run([sys.executable, __file__, "upload-log"])
+        return
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31t")
+    log("film_automation.py v2026-12-31u")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
