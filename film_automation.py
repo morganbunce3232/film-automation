@@ -2136,13 +2136,13 @@ def main():
     # go: update self, run rest of args, upload log
     if len(sys.argv)>1 and sys.argv[1]=="go":
         import subprocess, urllib.request
-        data=urllib.request.urlopen("https://raw.githubusercontent.com/morganbunce3232/film-automation/main/film_automation.py").read()
+        data=urllib.request.urlopen(f"https://raw.githubusercontent.com/morganbunce3232/film-automation/main/film_automation.py?v={int(dt.datetime.now().timestamp())}").read()
         pathlib.Path(__file__).write_bytes(data)
         subprocess.run([sys.executable, __file__]+sys.argv[2:])
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31u")
+    log("film_automation.py v2026-12-31v")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2198,7 +2198,7 @@ def main():
         return
     if args.mode == "update":
         import urllib.request, zipfile, io
-        data = urllib.request.urlopen(args.url or "https://raw.githubusercontent.com/morganbunce3232/film-automation/main/film_automation.py").read()
+        data = urllib.request.urlopen(args.url or f"https://raw.githubusercontent.com/morganbunce3232/film-automation/main/film_automation.py?v={int(dt.datetime.now().timestamp())}").read()
         here = pathlib.Path(__file__).parent
         if data[:2]==b"PK":
             z = zipfile.ZipFile(io.BytesIO(data))
