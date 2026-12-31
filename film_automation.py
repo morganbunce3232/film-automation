@@ -2017,7 +2017,7 @@ def hudl_intercut(page, league, away, home, base, execute):
     for idx,label in ((0,"End Zone"),(1,"Sideline")):
         try:
             if selects.count()>idx:
-                selects.nth(idx).select_option(label=label); log(f"Angle {idx} renamed {label}")
+                selects.nth(idx).select_option(label=label, timeout=3000); log(f"Angle {idx} renamed {label}")
         except Exception as e: log(f"Angle rename {label} failed: {e}")
     page.wait_for_timeout(2000); shot(page,"intercut-renamed")
     log(f"K clips to verify against EZ: {k_clips} (alignment 100% by sequence)")
@@ -2142,7 +2142,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31v")
+    log("film_automation.py v2026-12-31w")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
