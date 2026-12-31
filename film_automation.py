@@ -2134,7 +2134,7 @@ def main():
     ap.add_argument("--allow-duplicate", action="store_true",
                     help="upload even if placeholder already has film (testing)")
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31s")
+    log("film_automation.py v2026-12-31t")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2174,7 +2174,20 @@ def main():
         except Exception: sha=None
         body={"message":"Last run log","content":base64.b64encode(data).decode(),"branch":"main"}
         if sha: body["sha"]=sha
-        call("PUT", body); log("Log uploaded to GitHub logs/last-run.txt"); return
+        call("PUT", body); log("Log uploaded to GitHub logs/last-run.txt")
+        shots=sorted(SHOT_DIR.glob("*.png"))
+        for shot_path in shots[-3:]:
+            url2=f"https://api.github.com/repos/morganbunce3232/film-automation/contents/logs/{shot_path.name}"
+            def call2(method, body=None, url=url2):
+                req=urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body else None,
+                    headers={"Authorization":f"Bearer {token}","Accept":"application/vnd.github+json"})
+                with urllib.request.urlopen(req) as r: return json.load(r)
+            try: sha2=call2("GET")["sha"]
+            except Exception: sha2=None
+            b2={"message":"screenshot","content":base64.b64encode(shot_path.read_bytes()).decode(),"branch":"main"}
+            if sha2: b2["sha"]=sha2
+            call2("PUT", b2); log(f"Screenshot uploaded: logs/{shot_path.name}")
+        return
     if args.mode == "update":
         import urllib.request, zipfile, io
         data = urllib.request.urlopen(args.url or "https://raw.githubusercontent.com/morganbunce3232/film-automation/main/film_automation.py").read()
