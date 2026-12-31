@@ -540,3 +540,30 @@ Call log:
 [2026-12-31 11:12:55] Import Data item: None
 [2026-12-31 11:12:56] Screenshot: 20261231-111255-import-no-item.png
 [2026-12-31 11:12:56] film_automation.py v2026-12-31z
+[2026-12-31 11:12:58] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 11:13:00] Screenshot uploaded: logs/20261231-110929-import-no-item.png
+[2026-12-31 11:13:02] Screenshot uploaded: logs/20261231-111038-import-no-item.png
+[2026-12-31 11:13:04] Screenshot uploaded: logs/20261231-111255-import-no-item.png
+[2026-12-31 11:14:00] film_automation.py v2026-12-31z
+[2026-12-31 11:14:01] Script updated in place
+[2026-12-31 11:14:06] film_automation.py v2026-12-31z
+[2026-12-31 11:14:06] Script updated in place
+[2026-12-31 11:15:17] film_automation.py v2027-01-01b
+[2026-12-31 11:15:18] Script updated in place
+[2026-12-31 11:15:21] film_automation.py v2027-01-01c
+[2026-12-31 11:15:21] Script updated in place -> v2027-01-01c
+[2026-12-31 11:15:30] film_automation.py v2027-01-01c
+[2026-12-31 11:15:31] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 11:15:39] Video rows visible: 29
+[2026-12-31 11:15:39] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
+[2026-12-31 11:15:43] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:15:47] SL ODK populated check: 0 O/D/K values in grid
+[2026-12-31 11:15:47] ... menu button: None
+[2026-12-31 11:15:52] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
+
+[2026-12-31 11:15:52] ... fallback coords: {'x': 1580, 'y': 727.0000123977661}
+[2026-12-31 11:15:53] Import Data item: None
+[2026-12-31 11:15:54] Screenshot: 20261231-111553-import-no-item.png
+[2026-12-31 11:15:54] film_automation.py v2027-01-01c
