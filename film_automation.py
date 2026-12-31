@@ -1989,6 +1989,17 @@ def hudl_intercut(page, league, away, home, base, execute):
       rows.sort((a,b)=>a.y-b.y);
       return rows.filter((r,i)=>i===0||Math.abs(r.y-rows[i-1].y)>5); }""", away)
     log(f"Intercut video rows: {rows}")
+    texts=[r["text"] for r in rows]
+    if any("SL muse" in t for t in texts) and not any("EZ muse" in t or "Imported Data" in t for t in texts):
+        log("Already matched: merged SL playlist present, no separate EZ/Imported. Cleaning local files.")
+        import shutil
+        game_key=base.name.replace("split-","")
+        for f in base.parent.glob(f"*{game_key}*"):
+            if f.is_file() and f.suffix.lower() in (".mp4",".xchange"):
+                f.unlink(); log(f"Cleaned {f.name}")
+        if base.exists():
+            shutil.rmtree(base); log(f"Cleaned {base}")
+        return True
     if len(rows)<2: raise RuntimeError("SL/EZ playlists not found")
     named=[r for r in rows if r["text"].rstrip().endswith((" SL"," EZ"))]
     targets=sorted(named[-2:], key=lambda r: 0 if "SL" in r["text"] else 1) if len(named)>=2 else rows[-2:]
@@ -2036,6 +2047,17 @@ def hudl_intercut(page, league, away, home, base, execute):
     log("Angles set for stage: " + ("SL+EZ" if any("EZ" in t["text"] for t in targets) else "SL+Imported (both Sideline)"))
     page.wait_for_timeout(2000); shot(page,"intercut-renamed")
     log(f"K clips to verify against EZ: {k_clips} (alignment 100% by sequence)")
+    if any("EZ" in t["text"] for t in targets):
+        for k in k_clips[:10]:
+            clicked=page.evaluate(r"""(k) => {
+              const rows=[...document.querySelectorAll('*')].filter(el=>{
+                const t=(el.innerText||'').trim(); const r=el.getBoundingClientRect();
+                return ['O','D','K'].includes(t) && r.width && r.height && r.left<350; });
+              const el=rows[k-1]; if(!el) return null;
+              el.scrollIntoView({block:'center'}); el.click();
+              return (el.innerText||'').trim(); }""", k)
+            page.wait_for_timeout(2500); shot(page, f"kclip-{k}")
+            log(f"K clip {k} editor check: row ODK={clicked} screenshot saved")
     if execute:
         page.get_by_role("button",name=re.compile(r"^Save$",re.I)).first.click(force=True, timeout=8000)
         page.wait_for_timeout(8000); shot(page,"intercut-saved"); log(f"Intercut saved (url after Save: {page.url})")
@@ -2157,7 +2179,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01s")
+    log("film_automation.py v2027-01-01t")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
