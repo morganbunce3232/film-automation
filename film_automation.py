@@ -1911,10 +1911,25 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
     shot(page, "import-dialog")
     page.locator("input[type=file]").first.set_input_files([str(csv_path)])
     log(f"Selected {csv_path.name} for import")
-    page.wait_for_timeout(2000)
-    btn = page.get_by_role("button", name=re.compile("Import Breakdown Data", re.I)).first
-    btn.click()
+    page.wait_for_timeout(3000)
+    log(f"Import dialog after file: {[l.strip() for l in page.evaluate('() => document.body.innerText').splitlines() if 'ODK' in l or 'Import' in l or 'Choose' in l][:10]}")
+    # Finish import: bottom-right Import Breakdown Data button, wait enabled
+    for attempt in range(10):
+        btn = page.get_by_role("button", name=re.compile("^Import Breakdown Data$", re.I)).last
+        try:
+            if btn.is_enabled():
+                btn.click(); log("Clicked Import Breakdown Data finish button"); break
+        except Exception as e:
+            log(f"Import finish attempt {attempt}: {e}")
+        page.wait_for_timeout(2000)
+    # Wait dialog closes / processing finishes
+    for _ in range(30):
+        page.wait_for_timeout(2000)
+        txt = page.evaluate("() => document.body.innerText")
+        if "Upload an Excel or CSV file" not in txt:
+            log("Import dialog closed"); break
     page.wait_for_timeout(5000)
+    page.reload(wait_until="networkidle"); page.wait_for_timeout(4000)
     shot(page, "import-done")
     body = page.evaluate("() => document.body.innerText")
     log(f"After import: {[l.strip() for l in body.splitlines() if l.strip()][:30]}")
@@ -2113,7 +2128,7 @@ def main():
     ap.add_argument("--allow-duplicate", action="store_true",
                     help="upload even if placeholder already has film (testing)")
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31n")
+    log("film_automation.py v2026-12-31o")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
