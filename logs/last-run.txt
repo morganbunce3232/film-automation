@@ -1,6 +1,4 @@
-6.9000244140625, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
-[2026-12-31 10:59:22] Intercut targets: [{'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1094, 'y': 806.9000244140625, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
-[2026-12-31 10:59:23] Intercut targets after scroll: [{'x': 1164.4000244140625, 'y': 396.69999408721924, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1185.4000244140625, 'y': 419.69999408721924, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+a - CWF vs. Regina @ Manitoba SL muse'}]
 [2026-12-31 10:59:26] Multi-select clips check: True
 [2026-12-31 10:59:26] Screenshot: 20261231-105926-intercut-selected.png
 [2026-12-31 10:59:28] Intercut link: {'x': 1561.6625728607178, 'y': 397.20001220703125, 'w': 38.67499923706055, 'h': 12, 'left': 1542.3250732421875, 'top': 391.20001220703125}
@@ -651,3 +649,11 @@ Call log:
 [2026-12-31 17:36:50] Manage Library muse rows selected: 0
 [2026-12-31 17:36:53] Screenshot: 20261231-173652-move-selected.png
 [2026-12-31 17:37:24] film_automation.py v2027-01-01x
+[2026-12-31 17:37:26] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 17:37:28] Uploaded logs/last-png
+[2026-12-31 17:37:30] Uploaded logs/last-png
+[2026-12-31 17:37:38] Uploaded logs/last-webm
+[2026-12-31 17:56:27] film_automation.py v2027-01-01y
+[2026-12-31 17:56:28] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 17:56:45] 227 row rect: {'x': 695.7000122070312, 'y': 492.375, 'width': 98.0374984741211, 'height': 16, 'text': '227 Hardy Cup'}
+[2026-12-31 17:56:49] film_automation.py v2027-01-01y
