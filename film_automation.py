@@ -2148,7 +2148,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01b")
+    log("film_automation.py v2027-01-01c")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2213,7 +2213,7 @@ def main():
                     (here/"film_automation.py").write_bytes(z.read(name))
         else:
             (here/"film_automation.py").write_bytes(data)
-        log("Script updated in place")
+        import re as _re; m=_re.search(rb"v20\d\d-\d\d-\d\d[a-z]", data); log(f"Script updated in place -> {m.group().decode() if m else 'unknown'}")
         return
     ensure_desktop_client(cfg)
     ensure_season_logs(cfg)
