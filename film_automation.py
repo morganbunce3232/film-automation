@@ -2117,7 +2117,7 @@ def split_process(cfg, game_key):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("mode", choices=["login", "recon", "check", "run-once",
-                                     "watch", "validate-xchange", "validate-odk", "make-logs", "test-email", "split-download", "split-process", "split-upload", "import-odk", "intercut", "update",
+                                     "watch", "validate-xchange", "validate-odk", "make-logs", "test-email", "split-download", "split-process", "split-upload", "import-odk", "intercut", "update", "upload-log",
                                      "self-test"])
     ap.add_argument("file", nargs="?", help="for validate-xchange")
     ap.add_argument("--execute", action="store_true",
@@ -2134,7 +2134,7 @@ def main():
     ap.add_argument("--allow-duplicate", action="store_true",
                     help="upload even if placeholder already has film (testing)")
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31r")
+    log("film_automation.py v2026-12-31s")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2159,6 +2159,22 @@ def main():
             if not args.league or league["key"] == args.league:
                 make_log_file(cfg, league, season)
         return
+    if args.mode == "upload-log":
+        import urllib.request, base64, os
+        token = os.environ.get("GITHUB_TOKEN") or cfg.get("github_token","")
+        if not token: log("Set GITHUB_TOKEN env var first (setx GITHUB_TOKEN <token>)"); return
+        logs = sorted(LOG_DIR.glob("*.log"))
+        data = logs[-1].read_bytes()[-60000:] if logs else b"no log"
+        url="https://api.github.com/repos/morganbunce3232/film-automation/contents/logs/last-run.txt"
+        def call(method, body=None):
+            req=urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body else None,
+                headers={"Authorization":f"Bearer {token}","Accept":"application/vnd.github+json"})
+            with urllib.request.urlopen(req) as r: return json.load(r)
+        try: sha=call("GET")["sha"]
+        except Exception: sha=None
+        body={"message":"Last run log","content":base64.b64encode(data).decode(),"branch":"main"}
+        if sha: body["sha"]=sha
+        call("PUT", body); log("Log uploaded to GitHub logs/last-run.txt"); return
     if args.mode == "update":
         import urllib.request, zipfile, io
         data = urllib.request.urlopen(args.url or "https://raw.githubusercontent.com/morganbunce3232/film-automation/main/film_automation.py").read()
