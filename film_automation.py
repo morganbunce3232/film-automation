@@ -1877,6 +1877,8 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
           if (r.width && r.height) return {x:r.left+r.width/2,y:r.top+r.height/2,text:t};
         }
       } return null; }""")
+    if "Imported Data" in page.evaluate("() => document.body.innerText"):
+        log("Imported Data playlist already present; skipping ODK import"); return True
     log(f"SL playlist match: {sl}")
     if sl:
         page.mouse.click(sl["x"], sl["y"]); page.wait_for_timeout(3000)
@@ -2132,7 +2134,7 @@ def main():
     ap.add_argument("--allow-duplicate", action="store_true",
                     help="upload even if placeholder already has film (testing)")
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31q")
+    log("film_automation.py v2026-12-31r")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
