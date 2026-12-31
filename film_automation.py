@@ -2165,7 +2165,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01g")
+    log("film_automation.py v2027-01-01h")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2220,7 +2220,7 @@ def main():
             call2("PUT", b2); log(f"Screenshot uploaded: logs/{shot_path.name}")
         return
     if args.mode == "update":
-        import urllib.request, zipfile, io
+        import urllib.request, zipfile, io, os
         req=urllib.request.Request(args.url or "https://api.github.com/repos/morganbunce3232/film-automation/contents/film_automation.py", headers={"Accept":"application/vnd.github.raw", **({"Authorization":f"Bearer {os.environ['GITHUB_TOKEN']}"} if os.environ.get("GITHUB_TOKEN") else {})}); data=urllib.request.urlopen(req).read()
         here = pathlib.Path(__file__).parent
         if data[:2]==b"PK":
