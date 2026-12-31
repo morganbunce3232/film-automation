@@ -2185,7 +2185,7 @@ def split_process(cfg, game_key):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("mode", choices=["login", "recon", "check", "run-once",
-                                     "watch", "validate-xchange", "validate-odk", "make-logs", "test-email", "split-download", "split-process", "split-upload", "import-odk", "intercut", "update", "upload-log", "go",
+                                     "watch", "validate-xchange", "validate-odk", "make-logs", "test-email", "split-download", "split-process", "split-upload", "import-odk", "move-muse", "intercut", "update", "upload-log", "go",
                                      "self-test"])
     ap.add_argument("file", nargs="?", help="for validate-xchange")
     ap.add_argument("--execute", action="store_true",
