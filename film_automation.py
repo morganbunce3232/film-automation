@@ -1887,7 +1887,7 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
         sl2 = page.evaluate(r"""() => { for (const el of document.querySelectorAll('*')) { const t=(el.innerText||'').trim();
           if (t.length<90 && /SL muse/.test(t)) { const r=el.getBoundingClientRect(); if(r.width&&r.height) return {x:r.left+r.width/2,y:r.top+r.height/2,text:t}; } } return null; }""")
         log(f"SL after scroll: {sl2}")
-        page.get_by_text("CWF vs. Regina @ Manitoba SL muse").first.click()
+        page.get_by_text(re.compile(re.escape(f"{away} @ {home} SL"))).first.click()
         page.wait_for_timeout(5000)
     for _ in range(10):
         if "Clips 1-" in page.evaluate("() => document.body.innerText"): break
