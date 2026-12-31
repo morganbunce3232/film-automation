@@ -1818,7 +1818,7 @@ def hudl_move_muse(page, league, away, home):
             const t=(el.innerText||'').trim();
             if (t.startsWith('227 Hardy Cup') && t.length<40) {
               const r=el.getBoundingClientRect();
-              if (r.width && (!best || r.width<best.width)) best={x:r.left,y:r.top,width:r.width,height:r.height,text:t};
+              if (r.width && (!best || r.width<best.width)) { el.scrollIntoView({block:'center'}); const r2=el.getBoundingClientRect(); best={x:r2.left,y:r2.top,width:r2.width,height:r2.height,text:t}; }
             } } return best; }""")
         log(f"227 row rect: {rect}")
         page.mouse.click(rect["x"]-15, rect["y"]+rect["height"]/2)
@@ -2225,7 +2225,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01x")
+    log("film_automation.py v2027-01-01y")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
