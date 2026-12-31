@@ -1,28 +1,4 @@
-7, 120, 125, 128, 135, 136]
-[2026-12-31 10:18:06] Intercut video rows: [{'x': 1094, 'y': 737.9000244140625, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
-[2026-12-31 10:18:06] Intercut targets: [{'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
-[2026-12-31 10:18:07] Intercut targets after scroll: [{'x': 1164.4000244140625, 'y': 260.9000062942505, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 283.8999938964844, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
-[2026-12-31 10:18:10] Multi-select clips check: False
-[2026-12-31 10:18:10] Screenshot: 20261231-101810-intercut-selected.png
-[2026-12-31 10:18:12] Intercut link: None
-[2026-12-31 10:27:16] film_automation.py v2026-12-31m
-[2026-12-31 10:27:16] Script updated in place
-[2026-12-31 10:27:36] film_automation.py v2026-12-31n
-[2026-12-31 10:27:36] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 10:27:46] Video rows visible: 29
-[2026-12-31 10:27:46] Video row match: {'x': 1339.4000091552734, 'y': 474.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
-[2026-12-31 10:27:50] SL playlist match: {'x': 1339.4000091552734, 'y': 497.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
-[2026-12-31 10:27:53] ... menu button: None
-[2026-12-31 10:27:58] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 10:27:58] ... fallback coords: {'x': 1580, 'y': 684.0000123977661}
-[2026-12-31 10:28:00] Import Data item: {'x': 1530, 'y': 743.4000368118286, 'w': 140, 'h': 25.600000381469727, 'left': 1460, 'top': 730.6000366210938}
-[2026-12-31 10:28:02] Screenshot: 20261231-102802-import-dialog.png
-[2026-12-31 10:28:02] Selected ODK.csv for import
-[2026-12-31 10:28:09] Screenshot: 20261231-102809-import-done.png
-[2026-12-31 10:28:09] After import: ['Hudl', 'Home', 'Watch Now', 'Upload', 'Morgan Bunce', 'morganbunce@gmail.com', 'Canada West Football Officials', 'Library', 'Exchanges', 'Play Tools', 'Team', 'Highlights', 'PLAY #', '1', 'Loading', "Your selected angles aren't available. Playing angle instead.", 'Undo', '00:18.42', '/', '00:27.69', 'Playback Mode', 'Play All Clips', 'Play Clip Once', 'Loop Clip', 'Options', 'Audio', 'Annotations', 'HD Quality', 'Snap Detection', 'Set up a Hudl Remote']
+d.", 'Undo', '00:18.42', '/', '00:27.69', 'Playback Mode', 'Play All Clips', 'Play Clip Once', 'Loop Clip', 'Options', 'Audio', 'Annotations', 'HD Quality', 'Snap Detection', 'Set up a Hudl Remote']
 [2026-12-31 10:28:09] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
 [2026-12-31 10:28:16] Intercut video rows: [{'x': 1094, 'y': 737.9000244140625, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
 [2026-12-31 10:28:16] Intercut targets: [{'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
@@ -665,3 +641,25 @@ Call log:
 [2026-12-31 12:29:25] Screenshot: 20261231-122925-intercut-selected.png
 [2026-12-31 12:29:26] Intercut link: None
 [2026-12-31 12:29:27] film_automation.py v2027-01-01r
+[2026-12-31 12:29:29] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 12:29:31] Uploaded logs/last-png
+[2026-12-31 12:29:34] Uploaded logs/last-png
+[2026-12-31 12:29:39] Uploaded logs/last-webm
+[2026-12-31 12:31:31] film_automation.py v2027-01-01s
+[2026-12-31 12:31:31] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 12:31:32] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2026-12-31 12:31:39] Intercut video rows: [{'x': 1094, 'y': 737.9000244140625, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 12:31:39] Intercut targets: [{'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 12:31:40] Intercut targets after scroll: [{'x': 1094, 'y': 411.1000061035156, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1094, 'y': 388.1000061035156, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2026-12-31 12:31:40] Circle click CWF vs. Regina @ Manitoba SL muse at 1144,411.1000061035156 element=svg.[object SVGAnimatedString]
+[2026-12-31 12:31:42] Circle click CWF vs. Regina @ Manitoba EZ muse at 1144,388.1000061035156 element=svg.[object SVGAnimatedString]
+[2026-12-31 12:31:44] Multi-select clips check: True
+[2026-12-31 12:31:44] Screenshot: 20261231-123144-intercut-selected.png
+[2026-12-31 12:31:45] Intercut link: {'x': 1556.9937992095947, 'y': 411.6000061035156, 'w': 48.01250076293945, 'h': 12, 'left': 1532.987548828125, 'top': 405.6000061035156}
+[2026-12-31 12:31:52] Screenshot: 20261231-123151-intercut-editor.png
+[2026-12-31 12:31:52] Angles set for stage: SL+EZ
+[2026-12-31 12:31:54] Screenshot: 20261231-123154-intercut-renamed.png
+[2026-12-31 12:31:54] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
+[2026-12-31 12:32:02] Screenshot: 20261231-123202-intercut-saved.png
+[2026-12-31 12:32:02] Intercut saved (url after Save: https://app.hudl.com/watch/team/185157/analyze?v=103492921)
+[2026-12-31 12:32:03] film_automation.py v2027-01-01s
