@@ -2000,7 +2000,8 @@ def hudl_intercut(page, league, away, home, base, execute):
     targets=named[-2:] if len(named)>=2 else rows[-2:]
     log(f"Intercut targets: {targets}")
     # Scroll right panel so rows sit upper, then re-read positions
-    page.evaluate("() => { for (const el of document.querySelectorAll('* ')) if ((el.innerText||'').includes('muse')) el.scrollIntoView({block:'center'}); }"); page.wait_for_timeout(1200)
+    page.evaluate(r"""() => { for (const el of document.querySelectorAll('*')) { const t=(el.innerText||'').trim();
+      if (t.length<90 && /SL muse/.test(t)) { let a=el; while(a){ if(a.scrollHeight>a.clientHeight+50){ a.scrollTop += el.getBoundingClientRect().top-400; break;} a=a.parentElement; } break; } } }"""); page.wait_for_timeout(1200)
     rows2 = page.evaluate(r"""(away) => {
       const rows=[];
       for (const el of document.querySelectorAll('*')) {
@@ -2017,6 +2018,12 @@ def hudl_intercut(page, league, away, home, base, execute):
     log(f"Intercut targets after scroll: {targets}")
     for row in targets:
         page.mouse.click(min(r["x"] for r in targets)-16, row["y"]); page.wait_for_timeout(1500)
+    if "276" not in page.evaluate("() => document.body.innerText"):
+        log("Multi-select missed, retrying circle offsets")
+        for off in (-24,-8,-32):
+            for row in targets:
+                page.mouse.click(min(r["x"] for r in targets)+off, row["y"]); page.wait_for_timeout(1200)
+            if "276" in page.evaluate("() => document.body.innerText"): break
     body=page.evaluate("() => document.body.innerText")
     log(f"Multi-select clips check: {'276' in body}")
     shot(page, "intercut-selected")
@@ -2158,7 +2165,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01e")
+    log("film_automation.py v2027-01-01f")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
