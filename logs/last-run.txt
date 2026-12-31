@@ -1,33 +1,4 @@
-ing angle instead.", 'Undo', '00:26.84', '/', '00:27.69', 'Playback Mode', 'Play All Clips', 'Play Clip Once', 'Loop Clip', 'Options', 'Audio', 'Annotations', 'HD Quality', 'Snap Detection', 'Set up a Hudl Remote']
-[2026-12-31 07:51:42] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
-[2026-12-31 07:51:51] Intercut video rows: [{'x': 1094, 'y': 738.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 761.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 784.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}]
-[2026-12-31 07:51:55] Multi-select clips check: False
-[2026-12-31 07:51:55] Screenshot: 20261231-075155-intercut-selected.png
-[2026-12-31 07:51:57] Intercut link: None
-[2026-12-31 07:54:07] film_automation.py v2026-12-31e
-[2026-12-31 07:54:07] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 07:54:16] Video rows visible: 29
-[2026-12-31 07:54:16] Video row match: {'x': 1339.5, 'y': 442.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}
-[2026-12-31 07:54:20] SL playlist match: None
-[2026-12-31 07:54:20] ... menu button: None
-[2026-12-31 07:54:25] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 07:54:25] ... fallback coords: {'x': 1580, 'y': 620}
-[2026-12-31 07:54:26] Import Data item: {'x': 1530, 'y': 680, 'w': 140, 'h': 26, 'left': 1460, 'top': 667}
-[2026-12-31 07:54:28] Screenshot: 20261231-075428-import-dialog.png
-[2026-12-31 07:54:29] Selected ODK.csv for import
-[2026-12-31 07:54:36] Screenshot: 20261231-075436-import-done.png
-[2026-12-31 07:54:36] After import: ['Hudl', 'Home', 'Watch Now', 'Upload', 'Morgan Bunce', 'morganbunce@gmail.com', 'Canada West Football Officials', 'Library', 'Exchanges', 'Play Tools', 'Team', 'Highlights', 'PLAY #', '1', 'Loading', "Your selected angles aren't available. Playing angle instead.", 'Undo', '00:26.02', '/', '00:27.69', 'Playback Mode', 'Play All Clips', 'Play Clip Once', 'Loop Clip', 'Options', 'Audio', 'Annotations', 'HD Quality', 'Snap Detection', 'Set up a Hudl Remote']
-[2026-12-31 07:54:36] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
-[2026-12-31 07:54:43] Intercut video rows: [{'x': 1094, 'y': 738.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 761.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 784.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}]
-[2026-12-31 07:54:43] Row locator count: 29
-[2026-12-31 07:57:43] film_automation.py v2026-12-31f
-[2026-12-31 07:57:44] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 07:58:00] SL: selected 138 clips
-[2026-12-31 07:58:04] Screenshot: 20261231-075804-split-upload-SL-selected.png
-[2026-12-31 07:58:04] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
+'41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
 [2026-12-31 07:58:04] SL: Upload clicked
 [2026-12-31 07:58:12] SL scheduled event option: None
 [2026-12-31 07:58:12] SL: Playlist Name set to 'CWF vs. Regina @ Manitoba SL'
@@ -655,3 +626,48 @@ Call log:
 [2026-12-31 11:37:44] Screenshot: 20261231-113744-intercut-selected.png
 [2026-12-31 11:37:45] Intercut link: None
 [2026-12-31 11:37:46] film_automation.py v2027-01-01n
+[2026-12-31 11:37:48] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 11:37:49] Uploaded logs/last-png
+[2026-12-31 11:37:52] Uploaded logs/last-png
+[2026-12-31 11:37:54] Uploaded logs/last-webm
+[2026-12-31 11:39:57] film_automation.py v2027-01-01o
+[2026-12-31 11:39:58] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 11:40:10] Video rows visible: 29
+[2026-12-31 11:40:10] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
+[2026-12-31 11:40:14] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:40:15] SL after scroll: {'x': 1339.4000091552734, 'y': 444.70001220703125, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:40:20] SL ODK populated check: 100 O/D/K values in grid
+[2026-12-31 11:40:20] HARD STOP import: SL already has ODK, go to SL+EZ Match
+[2026-12-31 11:40:20] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2026-12-31 11:40:27] Intercut video rows: [{'x': 1094, 'y': 737.9000244140625, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 11:40:27] Intercut targets: [{'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 11:40:28] Intercut targets after scroll: [{'x': 1094, 'y': 388.1000061035156, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 411.1000061035156, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 11:40:31] Multi-select clips check: True
+[2026-12-31 11:40:32] Screenshot: 20261231-114031-intercut-selected.png
+[2026-12-31 11:40:33] Intercut link: {'x': 1556.9937992095947, 'y': 388.6000061035156, 'w': 48.01250076293945, 'h': 12, 'left': 1532.987548828125, 'top': 382.6000061035156}
+[2026-12-31 11:40:39] Screenshot: 20261231-114039-intercut-editor.png
+[2026-12-31 11:40:39] Angle dropdowns: 6
+[2026-12-31 11:40:39] Angle 0 renamed End Zone
+[2026-12-31 11:40:42] Angle rename Sideline failed: Locator.select_option: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("select").nth(1)
+    - locator resolved to <select title="Rewind Speed" class="hp-rw-speed-select">…</select>
+  - attempting select option action
+    2 × waiting for element to be visible and enabled
+      - did not find some options
+    - retrying select option action
+    - waiting 20ms
+    2 × waiting for element to be visible and enabled
+      - did not find some options
+    - retrying select option action
+      - waiting 100ms
+    6 × waiting for element to be visible and enabled
+      - did not find some options
+    - retrying select option action
+      - waiting 500ms
+
+[2026-12-31 11:40:45] Screenshot: 20261231-114044-intercut-renamed.png
+[2026-12-31 11:40:45] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
+[2026-12-31 11:40:53] Screenshot: 20261231-114053-intercut-saved.png
+[2026-12-31 11:40:53] Intercut saved
+[2026-12-31 11:40:53] film_automation.py v2027-01-01o
