@@ -1807,6 +1807,37 @@ def hudl_wait_upload(page, angle):
     shot(page, f"split-upload-{angle}-finished")
 
 
+def hudl_move_muse(page, league, away, home):
+    """Move muse playlists to correct event via Manage Library."""
+    lib_id=league["hudl_library_url"].rstrip("/").split("/")[-1]
+    page.goto(f"https://www.hudl.com/manage/library/{lib_id}", wait_until="networkidle")
+    page.wait_for_timeout(3000)
+    selected=page.evaluate(r"""() => {
+      let n=0;
+      for (const el of document.querySelectorAll('*')) {
+        const t=(el.innerText||'').trim();
+        if (t.length<90 && /muse/.test(t)) {
+          const r=el.getBoundingClientRect();
+          if (r.width && r.height) {
+            const c=document.elementFromPoint(r.left-30, r.top+r.height/2);
+            if (c) { c.click(); n++; }
+          }
+        }
+      } return n; }""")
+    log(f"Manage Library muse rows selected: {selected}")
+    page.wait_for_timeout(2000); shot(page,"move-selected")
+    page.get_by_role("button", name=re.compile(r"^Move$",re.I)).first.click()
+    page.wait_for_timeout(2000); shot(page,"move-dialog")
+    page.get_by_text(re.compile(re.escape(f"{away} @ {home}"))).last.click()
+    page.wait_for_timeout(1000)
+    page.get_by_text("Game Footage").last.click()
+    page.wait_for_timeout(1000)
+    page.get_by_role("button", name=re.compile(r"^Save$",re.I)).first.click()
+    page.wait_for_timeout(4000); shot(page,"move-saved")
+    log(f"Moved muse playlists to {away} @ {home} Game Footage")
+    return True
+
+
 def hudl_import_odk_csv(page, league, away, home, csv_path):
     """Open game playlist, ... -> Import Data, upload ODK.csv."""
     page.goto(league["hudl_library_url"], wait_until="networkidle")
@@ -2179,7 +2210,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01t")
+    log("film_automation.py v2027-01-01u")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2261,10 +2292,19 @@ def main():
                               "EZ", args.away, args.home, args.date_label, wait=False)
             hudl_wait_upload(page, "SL")
             hudl_wait_upload(page2, "EZ")
+            hudl_move_muse(page, league, args.away, args.home)
             hudl_import_odk_csv(page, league, args.away, args.home, base / "ODK.csv")
             hudl_intercut(page, league, args.away, args.home, base, execute=True)
             hudl_intercut(page, league, args.away, args.home, base, execute=True)
             log("Split upload complete: SL, EZ, ODK.csv into SL, intercut saved.")
+        finally:
+            context.close(); pw.stop()
+        return
+    if args.mode == "move-muse":
+        league = next(l for l in cfg["leagues"] if l["key"] == args.league)
+        pw, context, page = open_browser(cfg, headed=True)
+        try:
+            hudl_move_muse(page, league, args.away, args.home)
         finally:
             context.close(); pw.stop()
         return
