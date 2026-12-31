@@ -1,12 +1,4 @@
-button: None
-[2026-12-31 07:32:04] ... fallback coords: {'x': 1580, 'y': 670}
-[2026-12-31 07:32:06] Import Data item: None
-[2026-12-31 07:32:06] Screenshot: 20261231-073206-import-no-item.png
-[2026-12-31 07:37:48] film_automation.py v2026-12-31b
-[2026-12-31 07:37:48] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 07:37:58] Video rows visible: 29
-[2026-12-31 07:37:58] Video row match: {'x': 1339.5, 'y': 431.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}
-[2026-12-31 07:38:02] SL playlist match: None
+02] SL playlist match: None
 [2026-12-31 07:38:02] ... menu button: None
 [2026-12-31 07:38:32] ... xpath click failed: Locator.click: Timeout 30000ms exceeded.
 Call log:
@@ -659,3 +651,10 @@ Call log:
 [2026-12-31 11:32:17] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
 [2026-12-31 11:32:18] SL after scroll: {'x': 1339.4000091552734, 'y': 439.1000061035156, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
 [2026-12-31 11:32:49] film_automation.py v2027-01-01j
+[2026-12-31 11:32:50] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 11:32:53] Screenshot uploaded: logs/20261231-112024-intercut-selected.png
+[2026-12-31 11:32:56] Screenshot uploaded: logs/20261231-112608-intercut-selected.png
+[2026-12-31 11:32:58] Screenshot uploaded: logs/20261231-112949-import-no-item.png
+[2026-12-31 11:34:09] film_automation.py v2027-01-01k
+[2026-12-31 11:34:09] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 11:34:10] film_automation.py v2027-01-01k
