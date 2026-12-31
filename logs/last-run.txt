@@ -567,3 +567,38 @@ Call log:
 [2026-12-31 11:15:53] Import Data item: None
 [2026-12-31 11:15:54] Screenshot: 20261231-111553-import-no-item.png
 [2026-12-31 11:15:54] film_automation.py v2027-01-01c
+[2026-12-31 11:15:56] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 11:15:58] Screenshot uploaded: logs/20261231-111038-import-no-item.png
+[2026-12-31 11:16:00] Screenshot uploaded: logs/20261231-111255-import-no-item.png
+[2026-12-31 11:16:02] Screenshot uploaded: logs/20261231-111553-import-no-item.png
+[2026-12-31 11:16:33] film_automation.py v2027-01-01d
+[2026-12-31 11:16:34] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 11:16:46] Video rows visible: 29
+[2026-12-31 11:16:46] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
+[2026-12-31 11:16:50] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:16:51] SL after scroll: {'x': 1339.4000091552734, 'y': 428.70001220703125, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:16:56] SL ODK populated check: 1 O/D/K values in grid
+[2026-12-31 11:16:56] ... menu button: None
+[2026-12-31 11:17:01] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
+
+[2026-12-31 11:17:01] ... fallback coords: {'x': 1580, 'y': 730.0000123977661}
+[2026-12-31 11:17:03] Import Data item: {'x': 1530, 'y': 789.4000368118286, 'w': 140, 'h': 25.600000381469727, 'left': 1460, 'top': 776.6000366210938}
+[2026-12-31 11:17:05] Screenshot: 20261231-111705-import-dialog.png
+[2026-12-31 11:17:05] Selected ODK.csv for import
+[2026-12-31 11:17:08] Import dialog after file: ['ODK', 'ODK', 'Import Breakdown Data', 'Cancel Import Breakdown Data']
+[2026-12-31 11:17:08] Clicked Import Breakdown Data finish button
+[2026-12-31 11:17:11] Screenshot: 20261231-111711-import-mapping.png
+[2026-12-31 11:17:11] Clicked Import Data into Hudl
+[2026-12-31 11:17:16] Import processing finished, Imported Data playlist present
+[2026-12-31 11:17:17] Screenshot: 20261231-111716-import-done.png
+[2026-12-31 11:17:17] After import: ['Hudl', 'Home', 'Watch Now', 'Upload', 'Morgan Bunce', 'morganbunce@gmail.com', 'Canada West Football Officials', 'Library', 'Exchanges', 'Play Tools', 'Team', 'Highlights', "We're importing your data.", 'PLAY #', '1', 'ODK', 'K', 'Same formation.', 'Faster game prep.', 'The Classic layout and workflows you know—now with easier ways to find, watch and organize video.', 'Classic is still one click away.', 'Browse while you watch. Find your clips without losing your place.', 'Stay organized. View video by schedule or drag it into folders.', 'Run Classic reports. Choose from all 12 with the filters you expect.', 'Get Started', 'Loading', "Your selected angles aren't available. Playing angle instead.", 'Undo', '00:19.62', '/']
+[2026-12-31 11:17:17] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2026-12-31 11:17:25] Intercut video rows: [{'x': 1094, 'y': 737.9000244140625, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1094, 'y': 806.9000244140625, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 11:17:25] Intercut targets: [{'x': 1094, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1094, 'y': 806.9000244140625, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 11:17:26] Intercut targets after scroll: [{'x': 1094, 'y': 407.1000061035156, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1094, 'y': 430.1000061035156, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2026-12-31 11:17:29] Multi-select clips check: False
+[2026-12-31 11:17:30] Screenshot: 20261231-111729-intercut-selected.png
+[2026-12-31 11:17:31] Intercut link: None
+[2026-12-31 11:17:31] film_automation.py v2027-01-01d
