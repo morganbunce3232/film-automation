@@ -2158,14 +2158,14 @@ def main():
                     help="upload even if placeholder already has film (testing)")
     # go: update self, run rest of args, upload log
     if len(sys.argv)>1 and sys.argv[1]=="go":
-        import subprocess, urllib.request
+        import subprocess, urllib.request, os
         req=urllib.request.Request("https://api.github.com/repos/morganbunce3232/film-automation/contents/film_automation.py", headers={"Accept":"application/vnd.github.raw", **({"Authorization":f"Bearer {os.environ['GITHUB_TOKEN']}"} if os.environ.get("GITHUB_TOKEN") else {})}); data=urllib.request.urlopen(req).read()
         pathlib.Path(__file__).write_bytes(data)
         subprocess.run([sys.executable, __file__]+sys.argv[2:])
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01f")
+    log("film_automation.py v2027-01-01g")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
