@@ -1922,14 +1922,18 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
         except Exception as e:
             log(f"Import finish attempt {attempt}: {e}")
         page.wait_for_timeout(2000)
-    # Wait dialog closes / processing finishes
-    for _ in range(30):
-        page.wait_for_timeout(2000)
-        txt = page.evaluate("() => document.body.innerText")
-        if "Upload an Excel or CSV file" not in txt:
-            log("Import dialog closed"); break
+    # Column mapping step: click Import Data into Hudl
+    page.wait_for_timeout(3000); shot(page,"import-mapping")
+    btn2 = page.get_by_role("button", name=re.compile("Import Data into Hudl", re.I)).first
+    btn2.click(); log("Clicked Import Data into Hudl")
     page.wait_for_timeout(5000)
-    page.reload(wait_until="networkidle"); page.wait_for_timeout(4000)
+    # Wait Processing to finish, reloading
+    for _ in range(30):
+        txt = page.evaluate("() => document.body.innerText")
+        if "Processing" not in txt and "Imported Data" in txt:
+            log("Import processing finished, Imported Data playlist present"); break
+        page.wait_for_timeout(10000)
+        page.reload(wait_until="domcontentloaded"); page.wait_for_timeout(4000)
     shot(page, "import-done")
     body = page.evaluate("() => document.body.innerText")
     log(f"After import: {[l.strip() for l in body.splitlines() if l.strip()][:30]}")
@@ -1990,7 +1994,7 @@ def hudl_intercut(page, league, away, home, base, execute):
       }
       rows.sort((a,b)=>a.y-b.y);
       return rows.filter((r,i)=>i===0||Math.abs(r.y-rows[i-1].y)>5); }""", away)
-    named2=[r for r in rows2 if "muse" in r["text"]]
+    named2=[r for r in rows2 if ("SL muse" in r["text"] or "Imported Data" in r["text"])]
     if len(named2)>=2: targets=named2[-2:]
     log(f"Intercut targets after scroll: {targets}")
     for row in targets:
@@ -2000,9 +2004,9 @@ def hudl_intercut(page, league, away, home, base, execute):
     shot(page, "intercut-selected")
     # Intercut is hover-only on a selected row
     page.mouse.move(targets[-2]["x"]+200, targets[-2]["y"]); page.wait_for_timeout(1500)
-    link=_visible_text_pos(page,"Intercut")
+    link=_visible_text_pos(page,"Match") or _visible_text_pos(page,"Intercut")
     log(f"Intercut link: {link}")
-    if not link: raise RuntimeError("Intercut link not found")
+    if not link: raise RuntimeError("Match link not found")
     page.mouse.click(link["x"],link["y"]); page.wait_for_timeout(6000)
     shot(page,"intercut-editor")
     # Rename angles: left EZ -> End Zone, right SL -> Sideline
@@ -2128,7 +2132,7 @@ def main():
     ap.add_argument("--allow-duplicate", action="store_true",
                     help="upload even if placeholder already has film (testing)")
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31o")
+    log("film_automation.py v2026-12-31p")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
