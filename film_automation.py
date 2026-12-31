@@ -1813,7 +1813,8 @@ def hudl_move_muse(page, league, away, home):
     page.goto(f"https://www.hudl.com/manage/library/{lib_id}", wait_until="networkidle")
     page.wait_for_timeout(3000)
     try:
-        page.get_by_text(re.compile(r"227 Hardy Cup")).first.click()
+        box=page.get_by_text(re.compile(r"227 Hardy Cup")).first.bounding_box()
+        page.mouse.click(box["x"]-15, box["y"]+box["height"]/2)
         page.wait_for_timeout(2000)
         page.evaluate("() => window.scrollTo(0, document.body.scrollHeight)")
         page.wait_for_timeout(1500)
@@ -2217,7 +2218,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01v")
+    log("film_automation.py v2027-01-01w")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
