@@ -2142,13 +2142,13 @@ def main():
     # go: update self, run rest of args, upload log
     if len(sys.argv)>1 and sys.argv[1]=="go":
         import subprocess, urllib.request
-        data=urllib.request.urlopen(f"https://raw.githubusercontent.com/morganbunce3232/film-automation/main/film_automation.py?v={int(dt.datetime.now().timestamp())}").read()
+        req=urllib.request.Request("https://api.github.com/repos/morganbunce3232/film-automation/contents/film_automation.py", headers={"Accept":"application/vnd.github.raw"}); data=urllib.request.urlopen(req).read()
         pathlib.Path(__file__).write_bytes(data)
         subprocess.run([sys.executable, __file__]+sys.argv[2:])
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01a")
+    log("film_automation.py v2027-01-01b")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2204,7 +2204,7 @@ def main():
         return
     if args.mode == "update":
         import urllib.request, zipfile, io
-        data = urllib.request.urlopen(args.url or f"https://raw.githubusercontent.com/morganbunce3232/film-automation/main/film_automation.py?v={int(dt.datetime.now().timestamp())}").read()
+        req=urllib.request.Request(args.url or "https://api.github.com/repos/morganbunce3232/film-automation/contents/film_automation.py", headers={"Accept":"application/vnd.github.raw"}); data=urllib.request.urlopen(req).read()
         here = pathlib.Path(__file__).parent
         if data[:2]==b"PK":
             z = zipfile.ZipFile(io.BytesIO(data))
