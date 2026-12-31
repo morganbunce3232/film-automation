@@ -1996,7 +1996,7 @@ def hudl_intercut(page, league, away, home, base, execute):
       }
       rows.sort((a,b)=>a.y-b.y);
       return rows.filter((r,i)=>i===0||Math.abs(r.y-rows[i-1].y)>5); }""", away)
-    named2=[r for r in rows2 if ("SL muse" in r["text"] or "Imported Data" in r["text"])]
+    named2=[r for r in rows2 if ("SL muse" in r["text"] or "Imported Data" in r["text"] or "EZ muse" in r["text"])][-2:]
     if len(named2)>=2: targets=named2[-2:]
     log(f"Intercut targets after scroll: {targets}")
     for row in targets:
@@ -2142,7 +2142,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31w")
+    log("film_automation.py v2026-12-31x")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
