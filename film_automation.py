@@ -1882,7 +1882,13 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
         log("Imported Data playlist already present; skipping ODK import"); return True
     log(f"SL playlist match: {sl}")
     if sl:
-        page.mouse.click(sl["x"], sl["y"]); page.wait_for_timeout(4000)
+        page.evaluate("() => { for (const el of document.querySelectorAll('*')) if ((el.innerText||'').includes('SL muse')) el.scrollIntoView({block:'center'}); }")
+        page.wait_for_timeout(1500)
+        sl2 = page.evaluate(r"""() => { for (const el of document.querySelectorAll('*')) { const t=(el.innerText||'').trim();
+          if (t.length<90 && /SL muse/.test(t)) { const r=el.getBoundingClientRect(); if(r.width&&r.height) return {x:r.left+r.width/2,y:r.top+r.height/2,text:t}; } } return null; }""")
+        log(f"SL after scroll: {sl2}")
+        if sl2: page.mouse.click(sl2["x"], sl2["y"])
+        page.wait_for_timeout(5000)
     odk_vals = page.evaluate(r"""() => { const lines=document.body.innerText.split('\n').map(x=>x.trim());
       return lines.filter(x=>['O','D','K'].includes(x)).length; }""")
     log(f"SL ODK populated check: {odk_vals} O/D/K values in grid")
@@ -2148,7 +2154,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01c")
+    log("film_automation.py v2027-01-01d")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
