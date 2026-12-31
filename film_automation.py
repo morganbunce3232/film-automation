@@ -2003,7 +2003,7 @@ def hudl_intercut(page, league, away, home, base, execute):
     log(f"Intercut video rows: {rows}")
     if len(rows)<2: raise RuntimeError("SL/EZ playlists not found")
     named=[r for r in rows if r["text"].rstrip().endswith((" SL"," EZ"))]
-    targets=named[-2:] if len(named)>=2 else rows[-2:]
+    targets=sorted(named[-2:], key=lambda r: 0 if "SL" in r["text"] else 1) if len(named)>=2 else rows[-2:]
     log(f"Intercut targets: {targets}")
     # Scroll right panel so rows sit upper, then re-read positions
     page.evaluate(r"""() => { for (const el of document.querySelectorAll('*')) { const t=(el.innerText||'').trim();
@@ -2020,7 +2020,7 @@ def hudl_intercut(page, league, away, home, base, execute):
       rows.sort((a,b)=>a.y-b.y);
       return rows.filter((r,i)=>i===0||Math.abs(r.y-rows[i-1].y)>5); }""", away)
     named2=[r for r in rows2 if ("SL muse" in r["text"] or "Imported Data" in r["text"] or "EZ muse" in r["text"])][-2:]
-    if len(named2)>=2: targets=named2[-2:]
+    if len(named2)>=2: targets=sorted(named2[-2:], key=lambda r: 0 if "SL" in r["text"] else 1)
     log(f"Intercut targets after scroll: {targets}")
     for row in targets:
         page.mouse.click(min(r["x"] for r in targets)+50, row["y"]); page.wait_for_timeout(1500)
@@ -2041,13 +2041,11 @@ def hudl_intercut(page, league, away, home, base, execute):
     page.mouse.click(link["x"],link["y"]); page.wait_for_timeout(6000)
     shot(page,"intercut-editor")
     # Rename angles: left EZ -> End Zone, right SL -> Sideline
-    selects=page.locator("select")
-    log(f"Angle dropdowns: {selects.count()}")
-    for idx,label in ((0,"End Zone"),(1,"Sideline")):
-        try:
-            if selects.count()>idx:
-                selects.nth(idx).select_option(label=label, timeout=3000); log(f"Angle {idx} renamed {label}")
-        except Exception as e: log(f"Angle rename {label} failed: {e}")
+    page.evaluate(r"""() => { const sels=[...document.querySelectorAll('select')].filter(s=>[...s.options].some(o=>o.text.trim()==='Sideline'));
+      sels.sort((a,b)=>a.getBoundingClientRect().left-b.getBoundingClientRect().left);
+      const set=(s,label)=>{ if(s){ s.value=[...s.options].find(o=>o.text.trim()===label).value; s.dispatchEvent(new Event('change',{bubbles:true})); } };
+      set(sels[0],'Sideline'); set(sels[1],'End Zone'); }""")
+    log("Angles set: left Sideline, right End Zone")
     page.wait_for_timeout(2000); shot(page,"intercut-renamed")
     log(f"K clips to verify against EZ: {k_clips} (alignment 100% by sequence)")
     if execute:
@@ -2171,7 +2169,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01o")
+    log("film_automation.py v2027-01-01p")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
