@@ -1,12 +1,3 @@
- {'x': 1580, 'y': 706.0000123977661}
-[2026-12-31 10:47:39] Import Data item: None
-[2026-12-31 10:47:39] Screenshot: 20261231-104739-import-no-item.png
-[2026-12-31 10:52:33] film_automation.py v2026-12-31q
-[2026-12-31 10:52:33] Script updated in place
-[2026-12-31 10:52:46] film_automation.py v2026-12-31s
-[2026-12-31 10:52:46] Set GITHUB_TOKEN env var first (setx GITHUB_TOKEN <token>)
-[2026-12-31 10:53:49] film_automation.py v2026-12-31s
-[2026-12-31 10:53:50] Log uploaded to GitHub logs/last-run.txt
 [2026-12-31 10:56:32] film_automation.py v2026-12-31s
 [2026-12-31 10:56:32] Script updated in place
 [2026-12-31 10:57:25] film_automation.py v2026-12-31s
@@ -644,3 +635,12 @@ Call log:
 [2026-12-31 17:16:12] Manage Library muse rows selected: 0
 [2026-12-31 17:16:14] Screenshot: 20261231-171614-move-selected.png
 [2026-12-31 17:16:46] film_automation.py v2027-01-01u
+[2026-12-31 17:16:47] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 17:16:50] Uploaded logs/last-png
+[2026-12-31 17:16:52] Uploaded logs/last-png
+[2026-12-31 17:17:01] Uploaded logs/last-webm
+[2026-12-31 17:22:25] film_automation.py v2027-01-01v
+[2026-12-31 17:22:25] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 17:22:42] Manage Library muse rows selected: 0
+[2026-12-31 17:22:44] Screenshot: 20261231-172244-move-selected.png
+[2026-12-31 17:23:15] film_automation.py v2027-01-01v
