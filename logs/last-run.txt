@@ -1,11 +1,4 @@
-552734, 'y': 778.2999877929688, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
-[2026-12-31 10:47:29] SL playlist match: {'x': 1339.4000091552734, 'y': 778.2999877929688, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
-[2026-12-31 10:47:32] ... menu button: None
-[2026-12-31 10:47:37] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 10:47:37] ... fallback coords: {'x': 1580, 'y': 706.0000123977661}
+ {'x': 1580, 'y': 706.0000123977661}
 [2026-12-31 10:47:39] Import Data item: None
 [2026-12-31 10:47:39] Screenshot: 20261231-104739-import-no-item.png
 [2026-12-31 10:52:33] film_automation.py v2026-12-31q
@@ -642,3 +635,12 @@ Call log:
 [2026-12-31 17:06:26] Screenshot: 20261231-170625-intercut-editor.png
 [2026-12-31 17:06:26] Editor did not open; url=https://www.hudl.com/library/185157 banner=["Some of the selected playlists can't be intercut because they are currently publishing. Try again when they are finished."]
 [2026-12-31 17:06:27] film_automation.py v2027-01-01t
+[2026-12-31 17:06:28] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 17:06:30] Uploaded logs/last-png
+[2026-12-31 17:06:32] Uploaded logs/last-png
+[2026-12-31 17:06:38] Uploaded logs/last-webm
+[2026-12-31 17:16:05] film_automation.py v2027-01-01u
+[2026-12-31 17:16:05] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 17:16:12] Manage Library muse rows selected: 0
+[2026-12-31 17:16:14] Screenshot: 20261231-171614-move-selected.png
+[2026-12-31 17:16:46] film_automation.py v2027-01-01u
