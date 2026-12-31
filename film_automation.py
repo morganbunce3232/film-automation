@@ -2171,7 +2171,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01l")
+    log("film_automation.py v2027-01-01m")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2214,7 +2214,7 @@ def main():
         call("PUT", body); log("Log uploaded to GitHub logs/last-run.txt")
         shots=sorted(SHOT_DIR.glob("*.png"))+sorted((BASE/"videos").glob("*.webm"))[-1:]
         for shot_path in shots[-3:]:
-            url2=f"https://api.github.com/repos/morganbunce3232/film-automation/contents/logs/{shot_path.name}"
+            url2=f"https://api.github.com/repos/morganbunce3232/film-automation/contents/logs/last-{shot_path.suffix[1:]}.{shot_path.suffix[1:]}"
             def call2(method, body=None, url=url2):
                 req=urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body else None,
                     headers={"Authorization":f"Bearer {token}","Accept":"application/vnd.github+json"})
@@ -2223,7 +2223,7 @@ def main():
             except Exception: sha2=None
             b2={"message":"screenshot","content":base64.b64encode(shot_path.read_bytes()).decode(),"branch":"main"}
             if sha2: b2["sha"]=sha2
-            call2("PUT", b2); log(f"Screenshot uploaded: logs/{shot_path.name}")
+            call2("PUT", b2); log(f"Uploaded logs/last-{shot_path.suffix[1:]}")
         return
     if args.mode == "update":
         import urllib.request, zipfile, io, os
