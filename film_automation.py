@@ -1877,8 +1877,11 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
           if (r.width && r.height) return {x:r.left+r.width/2,y:r.top+r.height/2,text:t};
         }
       } return null; }""")
-    if "Imported Data" in page.evaluate("() => document.body.innerText"):
+    body_txt = page.evaluate("() => document.body.innerText")
+    if "Imported Data" in body_txt:
         log("Imported Data playlist already present; skipping ODK import"); return True
+    if "EZ muse" in body_txt and "SL muse" in body_txt:
+        log("SL+EZ present, no Imported Data; ODK already merged, skipping import"); return True
     log(f"SL playlist match: {sl}")
     if sl:
         page.mouse.click(sl["x"], sl["y"]); page.wait_for_timeout(3000)
@@ -2142,7 +2145,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31x")
+    log("film_automation.py v2026-12-31y")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
