@@ -1928,12 +1928,12 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
     btn2.click(); log("Clicked Import Data into Hudl")
     page.wait_for_timeout(5000)
     # Wait Processing to finish, reloading
-    for _ in range(30):
+    for _ in range(60):
         txt = page.evaluate("() => document.body.innerText")
-        if "Processing" not in txt and "Imported Data" in txt:
+        if "Processing - Imported" not in txt and "Imported Data" in txt:
             log("Import processing finished, Imported Data playlist present"); break
+        log("Waiting for Imported Data processing...")
         page.wait_for_timeout(10000)
-        page.reload(wait_until="domcontentloaded"); page.wait_for_timeout(4000)
     shot(page, "import-done")
     body = page.evaluate("() => document.body.innerText")
     log(f"After import: {[l.strip() for l in body.splitlines() if l.strip()][:30]}")
@@ -2132,7 +2132,7 @@ def main():
     ap.add_argument("--allow-duplicate", action="store_true",
                     help="upload even if placeholder already has film (testing)")
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31p")
+    log("film_automation.py v2026-12-31q")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
