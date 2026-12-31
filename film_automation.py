@@ -2206,7 +2206,7 @@ def main():
         body={"message":"Last run log","content":base64.b64encode(data).decode(),"branch":"main"}
         if sha: body["sha"]=sha
         call("PUT", body); log("Log uploaded to GitHub logs/last-run.txt")
-        shots=sorted(SHOT_DIR.glob("*.png"))
+        shots=sorted(SHOT_DIR.glob("*.png"))+sorted((BASE/"videos").glob("*.webm"))[-1:]
         for shot_path in shots[-3:]:
             url2=f"https://api.github.com/repos/morganbunce3232/film-automation/contents/logs/{shot_path.name}"
             def call2(method, body=None, url=url2):
