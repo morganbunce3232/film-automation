@@ -1963,7 +1963,7 @@ def hudl_intercut(page, league, away, home, base, execute):
     targets=named[-2:] if len(named)>=2 else rows[-2:]
     log(f"Intercut targets: {targets}")
     # Scroll right panel so rows sit upper, then re-read positions
-    page.mouse.move(1300,400); page.mouse.wheel(0,500); page.wait_for_timeout(1200)
+    page.evaluate("() => { for (const el of document.querySelectorAll('* ')) if ((el.innerText||'').includes('muse')) el.scrollIntoView({block:'center'}); }"); page.wait_for_timeout(1200)
     rows2 = page.evaluate(r"""(away) => {
       const rows=[];
       for (const el of document.querySelectorAll('*')) {
@@ -2113,7 +2113,7 @@ def main():
     ap.add_argument("--allow-duplicate", action="store_true",
                     help="upload even if placeholder already has film (testing)")
     args = ap.parse_args()
-    log("film_automation.py v2026-12-31m")
+    log("film_automation.py v2026-12-31n")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
