@@ -1,28 +1,4 @@
-02] SL playlist match: None
-[2026-12-31 07:38:02] ... menu button: None
-[2026-12-31 07:38:32] ... xpath click failed: Locator.click: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 07:38:32] ... fallback coords: {'x': 1580, 'y': 670}
-[2026-12-31 07:38:33] Import Data item: None
-[2026-12-31 07:38:34] Screenshot: 20261231-073833-import-no-item.png
-[2026-12-31 07:44:08] film_automation.py v2026-12-31c
-[2026-12-31 07:44:08] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 07:44:24] Video rows visible: 29
-[2026-12-31 07:44:24] Video row match: {'x': 1339.5, 'y': 434, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}
-[2026-12-31 07:44:28] SL playlist match: None
-[2026-12-31 07:44:28] ... menu button: None
-[2026-12-31 07:44:33] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 07:44:33] ... fallback coords: {'x': 1580, 'y': 603}
-[2026-12-31 07:44:35] Import Data item: {'x': 1530, 'y': 663, 'w': 140, 'h': 26, 'left': 1460, 'top': 650}
-[2026-12-31 07:44:37] Screenshot: 20261231-074437-import-dialog.png
-[2026-12-31 07:44:37] Selected ODK.csv for import
-[2026-12-31 07:44:44] Screenshot: 20261231-074444-import-done.png
-[2026-12-31 07:44:44] After import: ['Hudl', 'Home', 'Watch Now', 'Upload', 'Morgan Bunce', 'morganbunce@gmail.com', 'Canada West Football Officials', 'Library', 'Exchanges', 'Play Tools', 'Team', 'Highlights', 'PLAY #', '1', 'Loading', "Your selected angles aren't available. Playing angle instead.", 'Undo', '00:24.55', '/', '00:27.69', 'Playback Mode', 'Play All Clips', 'Play Clip Once', 'Loop Clip', 'Options', 'Audio', 'Annotations', 'HD Quality', 'Snap Detection', 'Set up a Hudl Remote']
+ow', 'Upload', 'Morgan Bunce', 'morganbunce@gmail.com', 'Canada West Football Officials', 'Library', 'Exchanges', 'Play Tools', 'Team', 'Highlights', 'PLAY #', '1', 'Loading', "Your selected angles aren't available. Playing angle instead.", 'Undo', '00:24.55', '/', '00:27.69', 'Playback Mode', 'Play All Clips', 'Play Clip Once', 'Loop Clip', 'Options', 'Audio', 'Annotations', 'HD Quality', 'Snap Detection', 'Set up a Hudl Remote']
 [2026-12-31 07:44:44] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
 [2026-12-31 07:44:51] Intercut video rows: [{'x': 1094, 'y': 738.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 761.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1094, 'y': 784.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}]
 [2026-12-31 07:44:53] Screenshot: 20261231-074453-intercut-selected.png
@@ -658,3 +634,23 @@ Call log:
 [2026-12-31 11:34:09] film_automation.py v2027-01-01k
 [2026-12-31 11:34:09] Desktop client running: Dvsport360.xchange.WPF
 [2026-12-31 11:34:10] film_automation.py v2027-01-01k
+[2026-12-31 11:34:12] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 11:34:14] Screenshot uploaded: logs/20261231-112024-intercut-selected.png
+[2026-12-31 11:34:16] Screenshot uploaded: logs/20261231-112608-intercut-selected.png
+[2026-12-31 11:34:18] Screenshot uploaded: logs/20261231-112949-import-no-item.png
+[2026-12-31 11:34:51] film_automation.py v2027-01-01l
+[2026-12-31 11:34:52] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 11:35:03] Video rows visible: 29
+[2026-12-31 11:35:03] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
+[2026-12-31 11:35:07] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:35:09] SL after scroll: {'x': 1339.4000091552734, 'y': 440.70001220703125, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2026-12-31 11:35:34] SL ODK populated check: 0 O/D/K values in grid
+[2026-12-31 11:35:34] ... menu button: None
+[2026-12-31 11:35:39] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
+
+[2026-12-31 11:35:39] ... fallback coords: {'x': 1580, 'y': 754.0000123977661}
+[2026-12-31 11:35:41] Import Data item: None
+[2026-12-31 11:35:41] Screenshot: 20261231-113541-import-no-item.png
+[2026-12-31 11:35:41] film_automation.py v2027-01-01l
