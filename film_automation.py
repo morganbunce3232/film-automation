@@ -1821,7 +1821,10 @@ def hudl_move_muse(page, league, away, home):
               if (r.width && (!best || r.width<best.width)) { el.scrollIntoView({block:'center'}); const r2=el.getBoundingClientRect(); best={x:r2.left,y:r2.top,width:r2.width,height:r2.height,text:t}; }
             } } return best; }""")
         log(f"227 row rect: {rect}"); shot(page,"move-before-expand")
-        page.mouse.click(rect["x"]-11, rect["y"]+rect["height"]/2)
+        clicked=page.evaluate(r"""([x,y]) => { const el=document.elementFromPoint(x,y);
+          if(el){ el.click(); return el.tagName+'.'+el.className; } return null; }""",
+          [rect["x"]-12, rect["y"]+rect["height"]/2])
+        log(f"227 plus element clicked: {clicked}")
         page.wait_for_timeout(2000)
         page.evaluate("() => window.scrollTo(0, document.body.scrollHeight)")
         page.wait_for_timeout(1500); shot(page,"move-after-expand")
@@ -2230,7 +2233,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02b")
+    log("film_automation.py v2027-01-02c")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
