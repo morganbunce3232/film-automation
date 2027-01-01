@@ -1764,7 +1764,8 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     # Video Details panel: Scheduled event dropdown defaults to last event
     # (e.g. Hardy Cup) - must select this game; Playlist Name denotes angle.
     # Native select hidden 1x1 under custom UI (Morgan xpath container).
-    sel=page.locator("xpath=/html/body/hudl-layout/div[2]/div/section/div/div/section/div[1]/form/div[1]/div//select").first
+    log(f"{angle} selects debug: {page.evaluate(chr(34)+'() => [...document.querySelectorAll(\'select\')].map(el=>({opts:el.options.length,cur:el.options[el.selectedIndex]?.text,rect:el.getBoundingClientRect().toJSON()}))'+chr(34))}")
+    sel=page.locator("select").filter(has_text="Hardy Cup").first
     opts=sel.evaluate("el => [...el.options].map(o=>({value:o.value,text:o.text}))")
     log(f"{angle} scheduled event options: {opts}")
     match=[o for o in opts if f"{away} @ {home}" in o["text"]]
@@ -2314,7 +2315,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03o")
+    log("film_automation.py v2027-01-03p")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
