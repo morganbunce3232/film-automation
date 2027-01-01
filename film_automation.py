@@ -1724,8 +1724,12 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         # Playwright intercepts file chooser; must handle via expect_file_chooser.
         with page.expect_file_chooser(timeout=15000) as fc:
             page.get_by_role("button", name=re.compile(r"Select Files|Add More Files", re.I)).first.click()
+        log(f"{angle}: chooser is_multiple={fc.value.is_multiple()}")
         fc.value.set_files([str(c) for c in clips])
         log(f"{angle}: file chooser set {len(clips)} files")
+        page.wait_for_timeout(2000)
+        dbg=page.evaluate("() => [...document.querySelectorAll('input[type=file]')].map(i=>({cls:i.className,files:i.files.length,accept:i.accept}))")
+        log(f"{angle}: input debug after chooser {dbg}")
         log(f"{angle}: selected {len(clips)} clips (attempt {sel_attempt}) first={clips[0] if clips else None} size={clips[0].stat().st_size if clips and clips[0].exists() else None}")
         body0=""
         for _ in range(10):
@@ -2340,7 +2344,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03a")
+    log("film_automation.py v2027-01-03b")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
