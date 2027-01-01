@@ -1725,25 +1725,20 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         folder=str(clips[0].parent)
         page.get_by_role("button", name=re.compile(r"Select Files|Add More Files", re.I)).first.click()
         page.wait_for_timeout(5000)
-        # OS-level keys so focus in native dialog receives them.
-        import ctypes, time as _t
-        user32=ctypes.windll.user32
-        def key(vk,up=False): user32.keybd_event(vk,0,2 if up else 0,0)
-        def chord(vk):
-            key(0x11); key(vk); key(vk,True); key(0x11,True); _t.sleep(0.5)
-        def tap(vk): key(vk); key(vk,True); _t.sleep(0.5)
-        # filename field focused by default
-        for ch in folder:
-            vk=user32.VkKeyScanW(ch)
-            if vk==-1: continue
-            shift=(vk>>8)&1
-            if shift: key(0x10)
-            key(vk&0xff); key(vk&0xff,True)
-            if shift: key(0x10,True)
-            _t.sleep(0.03)
-        tap(0x0D); _t.sleep(2)
-        chord(0x41)  # Ctrl+A
-        tap(0x0D); _t.sleep(2)
+        # OS-level SendKeys to native dialog.
+        import subprocess as _sp
+        ps=f"""
+        $w=New-Object -ComObject WScript.Shell
+        Start-Sleep -Milliseconds 500
+        $w.SendKeys('{folder}')
+        Start-Sleep -Milliseconds 500
+        $w.SendKeys('{{ENTER}}')
+        Start-Sleep -Seconds 2
+        $w.SendKeys('^a')
+        Start-Sleep -Milliseconds 500
+        $w.SendKeys('{{ENTER}}')
+        """
+        _sp.run(["powershell","-NoProfile","-Command",ps], timeout=30)
         log(f"{angle}: Windows picker Ctrl+A Open in {folder}")
         log(f"{angle}: selected {len(clips)} clips (attempt {sel_attempt}) first={clips[0] if clips else None} size={clips[0].stat().st_size if clips and clips[0].exists() else None}")
         page.wait_for_timeout(4000)
@@ -2354,7 +2349,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02r")
+    log("film_automation.py v2027-01-02s")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
