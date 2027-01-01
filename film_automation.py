@@ -1763,50 +1763,20 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     _b=page.evaluate("() => document.body.innerText"); log(f"{angle} after Upload body={[l.strip() for l in _b.splitlines() if l.strip()][:25]} scheduled={[l.strip() for l in _b.splitlines() if "cheduled" in l or "Playlist" in l or "Video Details" in l or "vs." in l][:15]}")
     # Video Details panel: Scheduled event dropdown defaults to last event
     # (e.g. Hardy Cup) - must select this game; Playlist Name denotes angle.
-    try:
-        # Custom dropdown: click current event text, then fixture option.
-        # Visible candidates only: 2026-12-31 run matched a hidden 1x1
-        # element at (-1,-1), clicked offscreen, dropdown never opened,
-        # and the upload landed under the Hardy Cup default.
-        def _event_candidates(pattern_args):
-            return page.evaluate(r"""([mode,away,home]) => { const out=[];
-              for (const el of document.querySelectorAll('*')) {
-                const t=(el.innerText||'').trim();
-                const hit = mode==='current' ? (/^vs\./.test(t) && t.length<60)
-                                             : (t.includes(away+' @ '+home) && t.length<60);
-                if (!hit) continue;
-                const r=el.getBoundingClientRect();
-                if (r.width>0 && r.height>0)
-                  out.push({x:r.left,y:r.top,width:r.width,height:r.height,text:t});
-              }
-              out.sort((a,b)=>a.width-b.width);
-              return out.slice(0,8); }""", pattern_args)
-        cands=_event_candidates(["current",away,home])
-        log(f"{angle} scheduled event candidates: {cands}")
-        cur=cands[0] if cands else None
-        log(f"{angle} scheduled event current: {cur}")
-        if not cur:
-            raise RuntimeError(f"{angle}: no visible scheduled-event dropdown; stopping before Save")
-        if f"{away} @ {home}" not in cur["text"]:
-            page.mouse.click(cur["x"]+cur["width"]/2, cur["y"]+cur["height"]/2)
-            page.wait_for_timeout(2000); shot(page,f"{angle}-event-dropdown")
-            opts=_event_candidates(["option",away,home])
-            log(f"{angle} scheduled event options: {opts}")
-            opt=opts[0] if opts else None
-            log(f"{angle} scheduled event option: {opt}")
-            if not opt:
-                raise RuntimeError(f"{angle}: scheduled-event option {away} @ {home} not visible after opening dropdown; stopping before Save")
-            page.mouse.click(opt["x"]+opt["width"]/2, opt["y"]+opt["height"]/2)
-            page.wait_for_timeout(2000); shot(page,f"{angle}-event-selected")
-            after=_event_candidates(["current",away,home])
-            log(f"{angle} scheduled event after select: {after}")
-            if not any(f"{away} @ {home}" in c["text"] for c in after):
-                raise RuntimeError(f"{angle}: scheduled event did not change to {away} @ {home}; stopping before Save")
-            log(f"{angle} scheduled event set to {away} @ {home}")
-    except RuntimeError:
-        raise
-    except Exception as e:
-        raise RuntimeError(f"{angle} scheduled event select failed: {e}")
+    # Native select hidden 1x1 under custom UI (Morgan xpath container).
+    sel=page.locator("xpath=/html/body/hudl-layout/div[2]/div/section/div/div/section/div[1]/form/div[1]/div//select").first
+    opts=sel.evaluate("el => [...el.options].map(o=>({value:o.value,text:o.text}))")
+    log(f"{angle} scheduled event options: {opts}")
+    match=[o for o in opts if f"{away} @ {home}" in o["text"]]
+    log(f"{angle} scheduled event match: {match}")
+    if not match:
+        raise RuntimeError(f"{angle}: scheduled-event option {away} @ {home} not in native select")
+    sel.select_option(value=match[0]["value"], force=True)
+    page.wait_for_timeout(2000)
+    cur=sel.evaluate("el => el.options[el.selectedIndex].text")
+    log(f"{angle} scheduled event set: {cur}")
+    if f"{away} @ {home}" not in cur:
+        raise RuntimeError(f"{angle}: scheduled event did not change; stopping before Save")
     page.wait_for_timeout(3000)  # let event change settle before rename
     try:
         field = page.get_by_label(re.compile("Playlist Name", re.I)).first
@@ -2344,7 +2314,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03n")
+    log("film_automation.py v2027-01-03o")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
