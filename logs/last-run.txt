@@ -152,3 +152,25 @@
 [2027-01-01 08:15:15] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
 [2027-01-01 08:15:19] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
 [2027-01-01 08:15:19] film_automation.py v2027-01-02y
+[2027-01-01 08:15:20] Log uploaded to GitHub logs/last-run.txt
+[2027-01-01 08:15:22] Uploaded logs/last-png
+[2027-01-01 08:15:24] Uploaded logs/last-png
+[2027-01-01 08:15:28] Uploaded logs/last-webm
+[2027-01-01 08:19:20] film_automation.py v2027-01-03b
+[2027-01-01 08:19:20] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-01 08:19:38] SL: chooser is_multiple=True
+[2027-01-01 08:19:38] SL: file chooser set 138 files
+[2027-01-01 08:19:40] SL: input debug after chooser [{'cls': 'upload-file-input', 'files': 0, 'accept': '.avi, .m2ts, .m4v, .mod, .mov, .mp4, .mpeg, .mpg, .mts, .scmov, .ts, .vob, .wmv, .xchange'}, {'cls': '', 'files': 0, 'accept': ''}]
+[2027-01-01 08:19:40] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
+[2027-01-01 08:20:10] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
+[2027-01-01 08:20:10] SL: chooser is_multiple=True
+[2027-01-01 08:20:10] SL: file chooser set 138 files
+[2027-01-01 08:20:12] SL: input debug after chooser [{'cls': 'upload-file-input', 'files': 0, 'accept': '.avi, .m2ts, .m4v, .mod, .mov, .mp4, .mpeg, .mpg, .mts, .scmov, .ts, .vob, .wmv, .xchange'}, {'cls': '', 'files': 0, 'accept': ''}]
+[2027-01-01 08:20:12] SL: selected 138 clips (attempt 2) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
+[2027-01-01 08:20:43] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
+[2027-01-01 08:20:43] SL: chooser is_multiple=True
+[2027-01-01 08:20:43] SL: file chooser set 138 files
+[2027-01-01 08:20:45] SL: input debug after chooser [{'cls': 'upload-file-input', 'files': 0, 'accept': '.avi, .m2ts, .m4v, .mod, .mov, .mp4, .mpeg, .mpg, .mts, .scmov, .ts, .vob, .wmv, .xchange'}, {'cls': '', 'files': 0, 'accept': ''}]
+[2027-01-01 08:20:45] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
+[2027-01-01 08:21:15] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
+[2027-01-01 08:21:16] film_automation.py v2027-01-03b
