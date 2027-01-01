@@ -1820,14 +1820,15 @@ def hudl_move_muse(page, league, away, home):
               const r=el.getBoundingClientRect();
               if (r.width && (!best || r.width<best.width)) { el.scrollIntoView({block:'center'}); const r2=el.getBoundingClientRect(); best={x:r2.left,y:r2.top,width:r2.width,height:r2.height,text:t}; }
             } } return best; }""")
-        log(f"227 row rect: {rect}")
+        log(f"227 row rect: {rect}"); shot(page,"move-before-expand")
         page.mouse.click(rect["x"]-11, rect["y"]+rect["height"]/2)
         page.wait_for_timeout(2000)
         page.evaluate("() => window.scrollTo(0, document.body.scrollHeight)")
-        page.wait_for_timeout(1500)
+        page.wait_for_timeout(1500); shot(page,"move-after-expand")
     except Exception as e:
         log(f"Expand Hardy Cup in Manage failed: {e}")
-    selected=page.evaluate(r"""() => {
+    try:
+        selected=page.evaluate(r"""() => {
       const seen=new Set(); let n=0;
       const els=[...document.querySelectorAll('*')].filter(el=>{
         const t=(el.innerText||'').trim();
@@ -1841,6 +1842,8 @@ def hudl_move_muse(page, league, away, home):
         const c=document.elementFromPoint(r.left-18, r.top+r.height/2);
         if (c) { c.click(); n++; }
       } return n; }""")
+    except Exception as e:
+        log(f"muse selection failed: {e}"); selected=0; shot(page,"move-select-failed")
     log(f"Manage Library muse rows selected: {selected}")
     page.wait_for_timeout(2000); shot(page,"move-selected")
     page.get_by_role("button", name=re.compile(r"^Move$",re.I)).first.click()
@@ -2227,7 +2230,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02a")
+    log("film_automation.py v2027-01-02b")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
