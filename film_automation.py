@@ -1722,9 +1722,17 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     if "Uploading Help" in page.evaluate("() => document.body.innerText"):
         page.keyboard.press("Escape"); page.wait_for_timeout(1000)
         log(f"{angle}: dismissed Uploading Help modal")
-    page.locator("input[type=file]").first.set_input_files([str(c) for c in clips])
-    log(f"{angle}: selected {len(clips)} clips")
-    page.wait_for_timeout(4000)
+    for sel_attempt in range(1,4):
+        page.locator("input[type=file]").first.set_input_files([str(c) for c in clips])
+        log(f"{angle}: selected {len(clips)} clips (attempt {sel_attempt})")
+        page.wait_for_timeout(4000)
+        body0=page.evaluate("() => document.body.innerText")
+        if f"{len(clips)} files" in body0:
+            log(f"{angle}: file count validated {len(clips)}")
+            break
+        log(f"{angle}: file count not validated, retrying selection")
+    else:
+        raise RuntimeError(f"{angle} file selection failed")
     shot(page, f"split-upload-{angle}-selected")
     body = page.evaluate("() => document.body.innerText")
     log(f"{angle} after selection: {[l.strip() for l in body.splitlines() if l.strip()][:30]}")
@@ -2325,7 +2333,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02f")
+    log("film_automation.py v2027-01-02g")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
