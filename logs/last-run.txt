@@ -1,17 +1,4 @@
-00:22] Screenshot uploaded: logs/20261231-110014-intercut-saved.png
-[2026-12-31 11:03:17] film_automation.py v2026-12-31v
-[2026-12-31 11:03:17] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 11:03:27] Video rows visible: 29
-[2026-12-31 11:03:27] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
-[2026-12-31 11:03:31] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
-[2026-12-31 11:03:34] ... menu button: None
-[2026-12-31 11:03:39] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 11:03:39] ... fallback coords: {'x': 1580, 'y': 715.0000123977661}
-[2026-12-31 11:03:41] Import Data item: None
-[2026-12-31 11:03:41] Screenshot: 20261231-110341-import-no-item.png
+231-110341-import-no-item.png
 [2026-12-31 11:03:42] film_automation.py v2026-12-31v
 [2026-12-31 11:03:43] Log uploaded to GitHub logs/last-run.txt
 [2026-12-31 11:03:45] Screenshot uploaded: logs/20261231-110006-intercut-renamed.png
@@ -654,3 +641,17 @@ Call log:
 [2026-12-31 18:37:54] Manage Library muse rows selected: 0
 [2026-12-31 18:37:56] Screenshot: 20261231-183756-move-selected.png
 [2026-12-31 18:38:27] film_automation.py v2027-01-02b
+[2026-12-31 18:38:29] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 18:38:30] Uploaded logs/last-png
+[2026-12-31 18:38:32] Uploaded logs/last-png
+[2026-12-31 18:46:35] film_automation.py v2027-01-02c
+[2026-12-31 18:46:35] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 18:46:51] 227 row rect: {'x': 696, 'y': 492, 'width': 98.046875, 'height': 16, 'text': '227 Hardy Cup'}
+[2026-12-31 18:46:51] Screenshot: 20261231-184651-move-before-expand.png
+[2026-12-31 18:46:51] Expand Hardy Cup in Manage failed: Page.evaluate: TypeError: el.click is not a function
+    at eval (eval at evaluate (:377:30), <anonymous>:2:22)
+    at UtilityScript.evaluate (<anonymous>:384:18)
+    at UtilityScript.<anonymous> (<anonymous>:1:47)
+[2026-12-31 18:46:51] Manage Library muse rows selected: 0
+[2026-12-31 18:46:53] Screenshot: 20261231-184653-move-selected.png
+[2026-12-31 18:47:24] film_automation.py v2027-01-02c
