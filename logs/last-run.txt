@@ -1,94 +1,4 @@
-231-110341-import-no-item.png
-[2026-12-31 11:03:42] film_automation.py v2026-12-31v
-[2026-12-31 11:03:43] Log uploaded to GitHub logs/last-run.txt
-[2026-12-31 11:03:45] Screenshot uploaded: logs/20261231-110006-intercut-renamed.png
-[2026-12-31 11:03:47] Screenshot uploaded: logs/20261231-110014-intercut-saved.png
-[2026-12-31 11:03:49] Screenshot uploaded: logs/20261231-110341-import-no-item.png
-[2026-12-31 11:09:02] film_automation.py v2026-12-31z
-[2026-12-31 11:09:02] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 11:09:16] Video rows visible: 29
-[2026-12-31 11:09:16] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
-[2026-12-31 11:09:20] SL ODK populated check: 0 O/D/K values in grid
-[2026-12-31 11:09:20] SL ODK empty; proceeding with import
-[2026-12-31 11:09:20] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
-[2026-12-31 11:09:23] ... menu button: None
-[2026-12-31 11:09:28] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 11:09:28] ... fallback coords: {'x': 1580, 'y': 718.0000123977661}
-[2026-12-31 11:09:29] Import Data item: None
-[2026-12-31 11:09:30] Screenshot: 20261231-110929-import-no-item.png
-[2026-12-31 11:09:30] film_automation.py v2026-12-31z
-[2026-12-31 11:09:32] Log uploaded to GitHub logs/last-run.txt
-[2026-12-31 11:09:33] Screenshot uploaded: logs/20261231-110014-intercut-saved.png
-[2026-12-31 11:09:35] Screenshot uploaded: logs/20261231-110341-import-no-item.png
-[2026-12-31 11:09:37] Screenshot uploaded: logs/20261231-110929-import-no-item.png
-[2026-12-31 11:10:12] film_automation.py v2026-12-31z
-[2026-12-31 11:10:12] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 11:10:25] Video rows visible: 29
-[2026-12-31 11:10:25] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
-[2026-12-31 11:10:29] SL ODK populated check: 0 O/D/K values in grid
-[2026-12-31 11:10:29] SL ODK empty; proceeding with import
-[2026-12-31 11:10:29] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
-[2026-12-31 11:10:32] ... menu button: None
-[2026-12-31 11:10:37] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 11:10:37] ... fallback coords: {'x': 1580, 'y': 721.0000123977661}
-[2026-12-31 11:10:38] Import Data item: None
-[2026-12-31 11:10:39] Screenshot: 20261231-111038-import-no-item.png
-[2026-12-31 11:10:39] film_automation.py v2026-12-31z
-[2026-12-31 11:10:40] Log uploaded to GitHub logs/last-run.txt
-[2026-12-31 11:10:43] Screenshot uploaded: logs/20261231-110341-import-no-item.png
-[2026-12-31 11:10:45] Screenshot uploaded: logs/20261231-110929-import-no-item.png
-[2026-12-31 11:10:47] Screenshot uploaded: logs/20261231-111038-import-no-item.png
-[2026-12-31 11:12:30] film_automation.py v2026-12-31z
-[2026-12-31 11:12:30] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 11:12:42] Video rows visible: 29
-[2026-12-31 11:12:42] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
-[2026-12-31 11:12:46] SL ODK populated check: 0 O/D/K values in grid
-[2026-12-31 11:12:46] SL ODK empty; proceeding with import
-[2026-12-31 11:12:46] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
-[2026-12-31 11:12:49] ... menu button: None
-[2026-12-31 11:12:54] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 11:12:54] ... fallback coords: {'x': 1580, 'y': 724.0000123977661}
-[2026-12-31 11:12:55] Import Data item: None
-[2026-12-31 11:12:56] Screenshot: 20261231-111255-import-no-item.png
-[2026-12-31 11:12:56] film_automation.py v2026-12-31z
-[2026-12-31 11:12:58] Log uploaded to GitHub logs/last-run.txt
-[2026-12-31 11:13:00] Screenshot uploaded: logs/20261231-110929-import-no-item.png
-[2026-12-31 11:13:02] Screenshot uploaded: logs/20261231-111038-import-no-item.png
-[2026-12-31 11:13:04] Screenshot uploaded: logs/20261231-111255-import-no-item.png
-[2026-12-31 11:14:00] film_automation.py v2026-12-31z
-[2026-12-31 11:14:01] Script updated in place
-[2026-12-31 11:14:06] film_automation.py v2026-12-31z
-[2026-12-31 11:14:06] Script updated in place
-[2026-12-31 11:15:17] film_automation.py v2027-01-01b
-[2026-12-31 11:15:18] Script updated in place
-[2026-12-31 11:15:21] film_automation.py v2027-01-01c
-[2026-12-31 11:15:21] Script updated in place -> v2027-01-01c
-[2026-12-31 11:15:30] film_automation.py v2027-01-01c
-[2026-12-31 11:15:31] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 11:15:39] Video rows visible: 29
-[2026-12-31 11:15:39] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
-[2026-12-31 11:15:43] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
-[2026-12-31 11:15:47] SL ODK populated check: 0 O/D/K values in grid
-[2026-12-31 11:15:47] ... menu button: None
-[2026-12-31 11:15:52] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
-
-[2026-12-31 11:15:52] ... fallback coords: {'x': 1580, 'y': 727.0000123977661}
-[2026-12-31 11:15:53] Import Data item: None
-[2026-12-31 11:15:54] Screenshot: 20261231-111553-import-no-item.png
-[2026-12-31 11:15:54] film_automation.py v2027-01-01c
-[2026-12-31 11:15:56] Log uploaded to GitHub logs/last-run.txt
-[2026-12-31 11:15:58] Screenshot uploaded: logs/20261231-111038-import-no-item.png
+t-no-item.png
 [2026-12-31 11:16:00] Screenshot uploaded: logs/20261231-111255-import-no-item.png
 [2026-12-31 11:16:02] Screenshot uploaded: logs/20261231-111553-import-no-item.png
 [2026-12-31 11:16:33] film_automation.py v2027-01-01d
@@ -655,3 +565,60 @@ Call log:
 [2026-12-31 18:46:51] Manage Library muse rows selected: 0
 [2026-12-31 18:46:53] Screenshot: 20261231-184653-move-selected.png
 [2026-12-31 18:47:24] film_automation.py v2027-01-02c
+[2026-12-31 18:47:26] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 18:47:27] Uploaded logs/last-png
+[2026-12-31 18:47:29] Uploaded logs/last-png
+[2026-12-31 18:47:37] Uploaded logs/last-webm
+[2026-12-31 18:50:55] film_automation.py v2027-01-02d
+[2026-12-31 18:50:55] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 18:51:25] SL: dismissed Uploading Help modal
+[2026-12-31 18:51:25] SL: selected 138 clips
+[2026-12-31 18:51:30] Screenshot: 20261231-185129-split-upload-SL-selected.png
+[2026-12-31 18:51:30] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
+[2026-12-31 18:51:30] SL: Upload clicked
+[2026-12-31 18:51:35] SL scheduled event current: {'x': -1, 'y': -1, 'width': 1, 'height': 1, 'text': 'vs. 227 Hardy Cup'}
+[2026-12-31 18:51:37] Screenshot: 20261231-185137-SL-event-dropdown.png
+[2026-12-31 18:51:37] SL scheduled event option: None
+[2026-12-31 18:51:48] SL Save click failed: Locator.dblclick: Timeout 8000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name=re.compile(r"^Save$", re.IGNORECASE)).first
+
+[2026-12-31 18:52:06] EZ: dismissed Uploading Help modal
+[2026-12-31 18:52:07] EZ: selected 138 clips
+[2026-12-31 18:52:11] Screenshot: 20261231-185211-split-upload-EZ-selected.png
+[2026-12-31 18:52:11] EZ after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_EZ.mp4', '41093_00002_EZ.mp4', '41093_00003_EZ.mp4', '41093_00004_EZ.mp4', '41093_00005_EZ.mp4', '41093_00006_EZ.mp4', '41093_00007_EZ.mp4', '41093_00008_EZ.mp4', '41093_00009_EZ.mp4', '41093_00010_EZ.mp4', '41093_00011_EZ.mp4', '41093_00012_EZ.mp4', '41093_00013_EZ.mp4', '41093_00014_EZ.mp4', '41093_00015_EZ.mp4', '41093_00016_EZ.mp4', '41093_00017_EZ.mp4', '41093_00018_EZ.mp4', '41093_00019_EZ.mp4', '41093_00020_EZ.mp4', '41093_00021_EZ.mp4', '41093_00022_EZ.mp4', '41093_00023_EZ.mp4', '41093_00024_EZ.mp4', '41093_00025_EZ.mp4', '41093_00026_EZ.mp4']
+[2026-12-31 18:52:11] EZ: Upload clicked
+[2026-12-31 18:52:16] EZ scheduled event current: {'x': -1, 'y': -1, 'width': 1, 'height': 1, 'text': 'vs. 227 Hardy Cup'}
+[2026-12-31 18:52:18] Screenshot: 20261231-185218-EZ-event-dropdown.png
+[2026-12-31 18:52:18] EZ scheduled event option: None
+[2026-12-31 18:52:29] EZ Save click failed: Locator.dblclick: Timeout 8000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name=re.compile(r"^Save$", re.IGNORECASE)).first
+
+[2026-12-31 18:52:29] SL upload no longer in progress
+[2026-12-31 18:52:29] Screenshot: 20261231-185229-split-upload-SL-finished.png
+[2026-12-31 18:52:29] EZ upload no longer in progress
+[2026-12-31 18:52:29] Screenshot: 20261231-185229-split-upload-EZ-finished.png
+[2026-12-31 18:52:45] Video rows visible: 27
+[2026-12-31 18:52:45] Video row match: {'x': 1339.5, 'y': 738.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}
+[2026-12-31 18:52:49] SL playlist match: None
+[2026-12-31 18:52:49] SL ODK populated check: 81 O/D/K values in grid
+[2026-12-31 18:52:49] HARD STOP import: SL already has ODK, go to SL+EZ Match
+[2026-12-31 18:52:49] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2026-12-31 18:52:51] Intercut video rows: [{'x': 1094, 'y': 347.5, 'text': 'CWF vs. 205 Manitoba @ Regin 09/11/2026'}, {'x': 1094, 'y': 830.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}]
+[2026-12-31 18:52:51] Intercut targets: [{'x': 1094, 'y': 347.5, 'text': 'CWF vs. 205 Manitoba @ Regin 09/11/2026'}, {'x': 1094, 'y': 830.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}]
+[2026-12-31 18:52:53] Intercut targets after scroll: [{'x': 1094, 'y': 347.5, 'text': 'CWF vs. 205 Manitoba @ Regin 09/11/2026'}, {'x': 1094, 'y': 830.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}]
+[2026-12-31 18:52:53] Circle click CWF vs. 205 Manitoba @ Regin 09/11/2026 at 1144,347.5 element=svg.[object SVGAnimatedString]
+[2026-12-31 18:52:54] Circle click CWF vs. 223 Regina @ Manitob 10/31/2026 at 1144,830.5 element=TH.
+[2026-12-31 18:52:56] Multi-select clips check: False
+[2026-12-31 18:52:56] Screenshot: 20261231-185256-intercut-selected.png
+[2026-12-31 18:52:58] Intercut link: {'x': 1556.9921875, 'y': 348, 'w': 48.015625, 'h': 12, 'left': 1532.984375, 'top': 342}
+[2026-12-31 18:53:04] Screenshot: 20261231-185304-intercut-editor.png
+[2026-12-31 18:53:04] Angles set for stage: SL+Imported (both Sideline)
+[2026-12-31 18:53:06] Screenshot: 20261231-185306-intercut-renamed.png
+[2026-12-31 18:53:06] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
+[2026-12-31 18:53:14] Screenshot: 20261231-185314-intercut-saved.png
+[2026-12-31 18:53:14] Intercut saved (url after Save: https://www.hudl.com/online-video-editor/185157/102139313,98255269/)
+[2026-12-31 18:53:14] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2026-12-31 18:53:31] Intercut video rows: [{'x': 1094, 'y': 738.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}]
+[2026-12-31 18:53:32] film_automation.py v2027-01-02d
