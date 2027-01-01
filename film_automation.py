@@ -1760,7 +1760,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     log(f"{angle}: Upload clicked")
     page.evaluate("() => window.scrollTo(0,0)")
     page.wait_for_timeout(15000)
-    _b=page.evaluate("() => document.body.innerText"); log(f"{angle} after Upload body={[l.strip() for l in _b.splitlines() if l.strip()][:25]}")
+    _b=page.evaluate("() => document.body.innerText"); log(f"{angle} after Upload body={[l.strip() for l in _b.splitlines() if l.strip()][:25]} scheduled={[l.strip() for l in _b.splitlines() if "cheduled" in l or "Playlist" in l or "Video Details" in l or "vs." in l][:15]}")
     # Video Details panel: Scheduled event dropdown defaults to last event
     # (e.g. Hardy Cup) - must select this game; Playlist Name denotes angle.
     try:
@@ -2345,7 +2345,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03j")
+    log("film_automation.py v2027-01-03k")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
