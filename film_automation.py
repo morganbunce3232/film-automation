@@ -1734,7 +1734,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         Start-Sleep -Milliseconds 500
         $w.SendKeys('{{ENTER}}')
         Start-Sleep -Seconds 2
-        $w.SendKeys('+{{TAB}}'); Start-Sleep -Milliseconds 300; $w.SendKeys('+{{TAB}}'); Start-Sleep -Milliseconds 500; $w.SendKeys('^a')
+        $w.SendKeys('+{{TAB}}'); Start-Sleep -Milliseconds 500; $w.SendKeys('^a')
         Start-Sleep -Milliseconds 500
         $w.SendKeys('{{ENTER}}')
         """
@@ -1746,7 +1746,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         if f"{len(clips)} files" in body0:
             log(f"{angle}: file count validated {len(clips)}")
             break
-        log(f"{angle}: file count not validated, retrying selection")
+        log(f"{angle}: file count not validated body={[l.strip() for l in body0.splitlines() if l.strip()][:15]}")
     else:
         raise RuntimeError(f"{angle} file selection failed")
     shot(page, f"split-upload-{angle}-selected")
@@ -1761,8 +1761,10 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
                 break
         except Exception:
             continue
+    page.evaluate("() => window.scrollTo(0, document.body.scrollHeight)")
+    page.wait_for_timeout(1000)
     btn = page.get_by_role("button", name=re.compile(r"^Upload$", re.I)).first
-    btn.click()
+    btn.scroll_into_view_if_needed(); btn.click()
     log(f"{angle}: Upload clicked")
     page.wait_for_timeout(5000)
     # Video Details panel: Scheduled event dropdown defaults to last event
@@ -2349,7 +2351,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02w")
+    log("film_automation.py v2027-01-02x")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
