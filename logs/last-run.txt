@@ -1,17 +1,4 @@
-t-no-item.png
-[2026-12-31 11:16:00] Screenshot uploaded: logs/20261231-111255-import-no-item.png
-[2026-12-31 11:16:02] Screenshot uploaded: logs/20261231-111553-import-no-item.png
-[2026-12-31 11:16:33] film_automation.py v2027-01-01d
-[2026-12-31 11:16:34] Desktop client running: Dvsport360.xchange.WPF
-[2026-12-31 11:16:46] Video rows visible: 29
-[2026-12-31 11:16:46] Video row match: {'x': 1339.4000091552734, 'y': 760.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
-[2026-12-31 11:16:50] SL playlist match: {'x': 1339.4000091552734, 'y': 783.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
-[2026-12-31 11:16:51] SL after scroll: {'x': 1339.4000091552734, 'y': 428.70001220703125, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
-[2026-12-31 11:16:56] SL ODK populated check: 1 O/D/K values in grid
-[2026-12-31 11:16:56] ... menu button: None
-[2026-12-31 11:17:01] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
+*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
 
 [2026-12-31 11:17:01] ... fallback coords: {'x': 1580, 'y': 730.0000123977661}
 [2026-12-31 11:17:03] Import Data item: {'x': 1530, 'y': 789.4000368118286, 'w': 140, 'h': 25.600000381469727, 'left': 1460, 'top': 776.6000366210938}
@@ -622,3 +609,17 @@ Call log:
 [2026-12-31 18:53:14] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
 [2026-12-31 18:53:31] Intercut video rows: [{'x': 1094, 'y': 738.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}]
 [2026-12-31 18:53:32] film_automation.py v2027-01-02d
+[2026-12-31 18:53:34] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 18:53:36] Uploaded logs/last-png
+[2026-12-31 18:53:38] Uploaded logs/last-png
+[2026-12-31 18:53:44] Uploaded logs/last-webm
+[2026-12-31 22:45:32] film_automation.py v2027-01-02f
+[2026-12-31 22:45:32] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 22:45:56] SL: dismissed Uploading Help modal
+[2026-12-31 22:45:56] SL: selected 138 clips
+[2026-12-31 22:46:00] Screenshot: 20261231-224600-split-upload-SL-selected.png
+[2026-12-31 22:46:00] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
+[2026-12-31 22:46:00] SL: Upload clicked
+[2026-12-31 22:46:05] SL scheduled event candidates: []
+[2026-12-31 22:46:05] SL scheduled event current: None
+[2026-12-31 22:46:06] film_automation.py v2027-01-02f
