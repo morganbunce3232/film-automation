@@ -259,3 +259,21 @@
 [2027-01-01 08:36:49] SL scheduled event candidates: []
 [2027-01-01 08:36:49] SL scheduled event current: None
 [2027-01-01 08:36:49] film_automation.py v2027-01-03i
+[2027-01-01 08:36:50] Log uploaded to GitHub logs/last-run.txt
+[2027-01-01 08:36:52] Uploaded logs/last-png
+[2027-01-01 08:36:53] Uploaded logs/last-png
+[2027-01-01 08:36:58] Uploaded logs/last-webm
+[2027-01-01 08:39:04] film_automation.py v2027-01-03j
+[2027-01-01 08:39:04] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-01 08:39:22] SL: batch 1 set 50 files
+[2027-01-01 08:39:24] SL: batch 2 set 50 files
+[2027-01-01 08:39:26] SL: batch 3 set 38 files
+[2027-01-01 08:39:26] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
+[2027-01-01 08:39:29] SL: file count validated 138
+[2027-01-01 08:39:29] Screenshot: 20270101-083929-split-upload-SL-selected.png
+[2027-01-01 08:39:29] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
+[2027-01-01 08:39:30] SL: Upload clicked
+[2027-01-01 08:39:45] SL after Upload body=['Upload in Progress', '5% ... 6 of 138 files uploaded', 'Upload Another Angle', 'Cancel Upload', 'Order by:File Name', '185.45 MB / 3.80 GB', '41093_00001_SL.mp4', 'Complete', '41093_00002_SL.mp4', 'Complete', '41093_00003_SL.mp4', 'Complete', '41093_00004_SL.mp4', 'Complete', '41093_00005_SL.mp4', 'Complete', '41093_00006_SL.mp4', 'Complete', '41093_00007_SL.mp4', 'Uploading', '41093_00008_SL.mp4', 'Ready', '41093_00009_SL.mp4', 'Ready', '41093_00010_SL.mp4']
+[2027-01-01 08:39:45] SL scheduled event candidates: []
+[2027-01-01 08:39:45] SL scheduled event current: None
+[2027-01-01 08:39:46] film_automation.py v2027-01-03j
