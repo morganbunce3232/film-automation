@@ -1758,6 +1758,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     btn = page.get_by_role("button", name=re.compile(r"^Upload$", re.I)).first
     btn.scroll_into_view_if_needed(); btn.click()
     log(f"{angle}: Upload clicked")
+    page.evaluate("() => window.scrollTo(0,0)")
     page.wait_for_timeout(15000)
     _b=page.evaluate("() => document.body.innerText"); log(f"{angle} after Upload body={[l.strip() for l in _b.splitlines() if l.strip()][:25]}")
     # Video Details panel: Scheduled event dropdown defaults to last event
@@ -2344,7 +2345,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03i")
+    log("film_automation.py v2027-01-03j")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
