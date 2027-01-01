@@ -1732,7 +1732,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         def chord(vk):
             key(0x11); key(vk); key(vk,True); key(0x11,True); _t.sleep(0.5)
         def tap(vk): key(vk); key(vk,True); _t.sleep(0.5)
-        chord(0x4C)  # Ctrl+L
+        # filename field focused by default
         for ch in folder:
             vk=user32.VkKeyScanW(ch)
             if vk==-1: continue
@@ -2354,7 +2354,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02p")
+    log("film_automation.py v2027-01-02q")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
