@@ -1776,7 +1776,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
                                              : (t.includes(away+' @ '+home) && t.length<60);
                 if (!hit) continue;
                 const r=el.getBoundingClientRect();
-                if (r.width>=80 && r.height>=12 && r.left>=0 && r.top>=0
+                if (r.width>=40 && r.height>=8 && r.left>=0 && r.top>=0
                     && r.left<window.innerWidth && r.top<window.innerHeight)
                   out.push({x:r.left,y:r.top,width:r.width,height:r.height,text:t});
               }
@@ -2345,7 +2345,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03l")
+    log("film_automation.py v2027-01-03m")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
