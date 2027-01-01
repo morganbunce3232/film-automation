@@ -1736,7 +1736,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         Start-Sleep -Seconds 2
         $w.SendKeys('+{{TAB}}'); Start-Sleep -Milliseconds 500; $w.SendKeys('^a')
         Start-Sleep -Milliseconds 500
-        $w.SendKeys('{{ENTER}}')
+        $w.SendKeys('%o')
         """
         _sp.run(["powershell","-NoProfile","-Command",ps], timeout=30)
         log(f"{angle}: Windows picker Ctrl+A Open in {folder}")
@@ -2351,7 +2351,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02x")
+    log("film_automation.py v2027-01-02y")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
