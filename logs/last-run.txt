@@ -277,3 +277,21 @@
 [2027-01-01 08:39:45] SL scheduled event candidates: []
 [2027-01-01 08:39:45] SL scheduled event current: None
 [2027-01-01 08:39:46] film_automation.py v2027-01-03j
+[2027-01-01 08:39:47] Log uploaded to GitHub logs/last-run.txt
+[2027-01-01 08:39:49] Uploaded logs/last-png
+[2027-01-01 08:39:50] Uploaded logs/last-png
+[2027-01-01 08:39:55] Uploaded logs/last-webm
+[2027-01-01 08:50:18] film_automation.py v2027-01-03l
+[2027-01-01 08:50:18] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-01 08:50:37] SL: batch 1 set 50 files
+[2027-01-01 08:50:39] SL: batch 2 set 50 files
+[2027-01-01 08:50:41] SL: batch 3 set 38 files
+[2027-01-01 08:50:41] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
+[2027-01-01 08:50:44] SL: file count validated 138
+[2027-01-01 08:50:44] Screenshot: 20270101-085044-split-upload-SL-selected.png
+[2027-01-01 08:50:44] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
+[2027-01-01 08:50:45] SL: Upload clicked
+[2027-01-01 08:51:00] SL after Upload body=['Upload in Progress', '4% ... 5 of 138 files uploaded', 'Upload Another Angle', 'Cancel Upload', 'Order by:File Name', '166.75 MB / 3.80 GB', '41093_00001_SL.mp4', 'Complete', '41093_00002_SL.mp4', 'Complete', '41093_00003_SL.mp4', 'Complete', '41093_00004_SL.mp4', 'Complete', '41093_00005_SL.mp4', 'Complete', '41093_00006_SL.mp4', 'Uploading', '41093_00007_SL.mp4', 'Ready', '41093_00008_SL.mp4', 'Ready', '41093_00009_SL.mp4', 'Ready', '41093_00010_SL.mp4'] scheduled=['Video Details', 'Scheduled event', 'vs. 201 UBC @ Calgary', 'vs. 202 Regina @ Alberta', 'vs. 203 Saskatchewan @ Manitoba', 'vs. 204 Alberta @ UBC', 'vs. 205 Manitoba @ Regina', 'vs. 206 Calgary @ Saskatchewan', 'vs. 207 Regina @ UBC', 'vs. 208 Saskatchewan @ Alberta', 'vs. 209 Calgary @ Manitoba', 'vs. 210 Alberta @ Calgary', 'vs. 211 Saskatchewan @ Regina', 'vs. 212 UBC @ Manitoba', 'vs. 213 Manitoba @ Alberta']
+[2027-01-01 08:51:00] SL scheduled event candidates: []
+[2027-01-01 08:51:00] SL scheduled event current: None
+[2027-01-01 08:51:01] film_automation.py v2027-01-03l
