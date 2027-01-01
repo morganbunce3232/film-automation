@@ -1720,7 +1720,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     except Exception:
         pass
     if "Uploading Help" in page.evaluate("() => document.body.innerText"):
-        page.keyboard.press("Escape"); page.wait_for_timeout(1000)
+        page.mouse.click(1550,80); page.wait_for_timeout(1000)
         log(f"{angle}: dismissed Uploading Help modal")
     for sel_attempt in range(1,4):
         page.locator("input[type=file]").first.set_input_files([str(c) for c in clips])
@@ -2333,7 +2333,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02g")
+    log("film_automation.py v2027-01-02h")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2408,13 +2408,11 @@ def main():
         league = next(l for l in cfg["leagues"] if l["key"] == args.league)
         pw, context, page = open_browser(cfg, headed=True)
         try:
-            page2 = context.new_page()
+            # Serialized per Morgan: SL first, validated, then EZ. Same tab.
             hudl_upload_angle(page, cfg, league, sorted((base/"SL").glob("*.mp4")),
-                              "SL", args.away, args.home, args.date_label, wait=False)
-            hudl_upload_angle(page2, cfg, league, sorted((base/"EZ").glob("*.mp4")),
-                              "EZ", args.away, args.home, args.date_label, wait=False)
-            hudl_wait_upload(page, "SL")
-            hudl_wait_upload(page2, "EZ")
+                              "SL", args.away, args.home, args.date_label, wait=True)
+            hudl_upload_angle(page, cfg, league, sorted((base/"EZ").glob("*.mp4")),
+                              "EZ", args.away, args.home, args.date_label, wait=True)
             hudl_import_odk_csv(page, league, args.away, args.home, base / "ODK.csv")
             hudl_intercut(page, league, args.away, args.home, base, execute=True)
             hudl_intercut(page, league, args.away, args.home, base, execute=True)
