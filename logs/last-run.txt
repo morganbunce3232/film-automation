@@ -1,13 +1,4 @@
-a - CWF vs. Regina @ Manitoba SL muse'}]
-[2026-12-31 10:59:26] Multi-select clips check: True
-[2026-12-31 10:59:26] Screenshot: 20261231-105926-intercut-selected.png
-[2026-12-31 10:59:28] Intercut link: {'x': 1561.6625728607178, 'y': 397.20001220703125, 'w': 38.67499923706055, 'h': 12, 'left': 1542.3250732421875, 'top': 391.20001220703125}
-[2026-12-31 10:59:34] Screenshot: 20261231-105934-intercut-editor.png
-[2026-12-31 10:59:34] Angle dropdowns: 3
-[2026-12-31 10:59:34] Angle 0 renamed End Zone
-[2026-12-31 11:00:04] Angle rename Sideline failed: Locator.select_option: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator("select").nth(1)
+nth(1)
     - locator resolved to <select title="Rewind Speed" class="hp-rw-speed-select">…</select>
   - attempting select option action
     2 × waiting for element to be visible and enabled
@@ -657,3 +648,13 @@ Call log:
 [2026-12-31 17:56:28] Desktop client running: Dvsport360.xchange.WPF
 [2026-12-31 17:56:45] 227 row rect: {'x': 695.7000122070312, 'y': 492.375, 'width': 98.0374984741211, 'height': 16, 'text': '227 Hardy Cup'}
 [2026-12-31 17:56:49] film_automation.py v2027-01-01y
+[2026-12-31 17:56:50] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 17:56:52] Uploaded logs/last-png
+[2026-12-31 17:56:54] Uploaded logs/last-png
+[2026-12-31 17:56:58] Uploaded logs/last-webm
+[2026-12-31 18:03:43] film_automation.py v2027-01-01z
+[2026-12-31 18:03:44] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 18:03:57] 227 row rect: {'x': 695.7000122070312, 'y': 492.375, 'width': 98.0374984741211, 'height': 16, 'text': '227 Hardy Cup'}
+[2026-12-31 18:04:01] Manage Library muse rows selected: 0
+[2026-12-31 18:04:03] Screenshot: 20261231-180403-move-selected.png
+[2026-12-31 18:04:34] film_automation.py v2027-01-01z
