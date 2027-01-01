@@ -1,16 +1,4 @@
-nth(1)
-    - locator resolved to <select title="Rewind Speed" class="hp-rw-speed-select">…</select>
-  - attempting select option action
-    2 × waiting for element to be visible and enabled
-      - did not find some options
-    - retrying select option action
-    - waiting 20ms
-    2 × waiting for element to be visible and enabled
-      - did not find some options
-    - retrying select option action
-      - waiting 100ms
-    59 × waiting for element to be visible and enabled
-       - did not find some options
+    - did not find some options
      - retrying select option action
        - waiting 500ms
 
@@ -658,3 +646,11 @@ Call log:
 [2026-12-31 18:04:01] Manage Library muse rows selected: 0
 [2026-12-31 18:04:03] Screenshot: 20261231-180403-move-selected.png
 [2026-12-31 18:04:34] film_automation.py v2027-01-01z
+[2026-12-31 18:04:35] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 18:04:37] Uploaded logs/last-png
+[2026-12-31 18:04:38] Uploaded logs/last-png
+[2026-12-31 18:04:43] Uploaded logs/last-webm
+[2026-12-31 18:25:45] film_automation.py v2027-01-02a
+[2026-12-31 18:25:45] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 18:25:57] 227 row rect: {'x': 696, 'y': 492, 'width': 98.046875, 'height': 16, 'text': '227 Hardy Cup'}
+[2026-12-31 18:26:01] film_automation.py v2027-01-02a
