@@ -1719,9 +1719,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         audio.uncheck() if not cfg.get("include_audio") else audio.check()
     except Exception:
         pass
-    if "Uploading Help" in page.evaluate("() => document.body.innerText"):
-        page.mouse.click(1550,80); page.wait_for_timeout(1000)
-        log(f"{angle}: dismissed Uploading Help modal")
+    # Uploading Help is a button, not an auto modal; do not click/Escape.
     for sel_attempt in range(1,4):
         page.locator("input[type=file]").first.set_input_files([str(c) for c in clips])
         log(f"{angle}: selected {len(clips)} clips (attempt {sel_attempt}) first={clips[0] if clips else None} size={clips[0].stat().st_size if clips and clips[0].exists() else None}")
@@ -2333,7 +2331,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02i")
+    log("film_automation.py v2027-01-02j")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
