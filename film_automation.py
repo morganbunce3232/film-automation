@@ -1721,10 +1721,15 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         pass
     # Uploading Help is a button, not an auto modal; do not click/Escape.
     for sel_attempt in range(1,4):
-        with page.expect_file_chooser(timeout=15000) as fc:
-            page.get_by_role("button", name=re.compile(r"Select Files|Add More Files", re.I)).first.click()
-        fc.value.set_files([str(c) for c in clips])
-        log(f"{angle}: file chooser set {len(clips)} files")
+        try:
+            with page.expect_file_chooser(timeout=15000) as fc:
+                page.get_by_role("button", name=re.compile(r"Select Files|Add More Files", re.I)).first.click()
+            fc.value.set_files([str(c) for c in clips])
+            log(f"{angle}: file chooser set {len(clips)} files")
+        except Exception as e:
+            log(f"{angle}: file chooser failed ({e}), falling back to input")
+            page.locator("input.upload-file-input").first.set_input_files([str(c) for c in clips])
+            page.evaluate("() => { const i=document.querySelector('input.upload-file-input'); i.dispatchEvent(new Event('change',{bubbles:true})); i.dispatchEvent(new Event('input',{bubbles:true})); }")
         log(f"{angle}: selected {len(clips)} clips (attempt {sel_attempt}) first={clips[0] if clips else None} size={clips[0].stat().st_size if clips and clips[0].exists() else None}")
         page.wait_for_timeout(4000)
         body0=page.evaluate("() => document.body.innerText")
@@ -2334,7 +2339,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02m")
+    log("film_automation.py v2027-01-02n")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
