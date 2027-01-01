@@ -1724,7 +1724,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         log(f"{angle}: dismissed Uploading Help modal")
     for sel_attempt in range(1,4):
         page.locator("input[type=file]").first.set_input_files([str(c) for c in clips])
-        log(f"{angle}: selected {len(clips)} clips (attempt {sel_attempt})")
+        log(f"{angle}: selected {len(clips)} clips (attempt {sel_attempt}) first={clips[0] if clips else None} size={clips[0].stat().st_size if clips and clips[0].exists() else None}")
         page.wait_for_timeout(4000)
         body0=page.evaluate("() => document.body.innerText")
         if f"{len(clips)} files" in body0:
@@ -2333,7 +2333,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02h")
+    log("film_automation.py v2027-01-02i")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
