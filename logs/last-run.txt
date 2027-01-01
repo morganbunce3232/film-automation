@@ -1,16 +1,4 @@
-    - did not find some options
-     - retrying select option action
-       - waiting 500ms
-
-[2026-12-31 11:00:06] Screenshot: 20261231-110006-intercut-renamed.png
-[2026-12-31 11:00:06] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
-[2026-12-31 11:00:14] Screenshot: 20261231-110014-intercut-saved.png
-[2026-12-31 11:00:14] Intercut saved
-[2026-12-31 11:00:15] film_automation.py v2026-12-31v
-[2026-12-31 11:00:16] Log uploaded to GitHub logs/last-run.txt
-[2026-12-31 11:00:19] Screenshot uploaded: logs/20261231-105934-intercut-editor.png
-[2026-12-31 11:00:21] Screenshot uploaded: logs/20261231-110006-intercut-renamed.png
-[2026-12-31 11:00:22] Screenshot uploaded: logs/20261231-110014-intercut-saved.png
+00:22] Screenshot uploaded: logs/20261231-110014-intercut-saved.png
 [2026-12-31 11:03:17] film_automation.py v2026-12-31v
 [2026-12-31 11:03:17] Desktop client running: Dvsport360.xchange.WPF
 [2026-12-31 11:03:27] Video rows visible: 29
@@ -654,3 +642,15 @@ Call log:
 [2026-12-31 18:25:45] Desktop client running: Dvsport360.xchange.WPF
 [2026-12-31 18:25:57] 227 row rect: {'x': 696, 'y': 492, 'width': 98.046875, 'height': 16, 'text': '227 Hardy Cup'}
 [2026-12-31 18:26:01] film_automation.py v2027-01-02a
+[2026-12-31 18:26:03] Log uploaded to GitHub logs/last-run.txt
+[2026-12-31 18:26:04] Uploaded logs/last-png
+[2026-12-31 18:26:06] Uploaded logs/last-png
+[2026-12-31 18:26:12] Uploaded logs/last-webm
+[2026-12-31 18:37:43] film_automation.py v2027-01-02b
+[2026-12-31 18:37:43] Desktop client running: Dvsport360.xchange.WPF
+[2026-12-31 18:37:50] 227 row rect: {'x': 696, 'y': 492, 'width': 98.046875, 'height': 16, 'text': '227 Hardy Cup'}
+[2026-12-31 18:37:50] Screenshot: 20261231-183750-move-before-expand.png
+[2026-12-31 18:37:54] Screenshot: 20261231-183754-move-after-expand.png
+[2026-12-31 18:37:54] Manage Library muse rows selected: 0
+[2026-12-31 18:37:56] Screenshot: 20261231-183756-move-selected.png
+[2026-12-31 18:38:27] film_automation.py v2027-01-02b
