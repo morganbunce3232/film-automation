@@ -1723,7 +1723,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     for sel_attempt in range(1,4):
         inputs=page.evaluate("() => [...document.querySelectorAll('input[type=file]')].map(i=>({accept:i.accept,multiple:i.multiple,id:i.id,cls:i.className}))")
         log(f"{angle}: file inputs {inputs}")
-        page.locator("input[type=file]").last.set_input_files([str(c) for c in clips])
+        page.locator("input.upload-file-input").first.set_input_files([str(c) for c in clips])
         log(f"{angle}: selected {len(clips)} clips (attempt {sel_attempt}) first={clips[0] if clips else None} size={clips[0].stat().st_size if clips and clips[0].exists() else None}")
         page.wait_for_timeout(4000)
         body0=page.evaluate("() => document.body.innerText")
@@ -2333,7 +2333,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02k")
+    log("film_automation.py v2027-01-02l")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
