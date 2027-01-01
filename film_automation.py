@@ -1741,8 +1741,11 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         _sp.run(["powershell","-NoProfile","-Command",ps], timeout=30)
         log(f"{angle}: Windows picker Ctrl+A Open in {folder}")
         log(f"{angle}: selected {len(clips)} clips (attempt {sel_attempt}) first={clips[0] if clips else None} size={clips[0].stat().st_size if clips and clips[0].exists() else None}")
-        page.wait_for_timeout(4000)
-        body0=page.evaluate("() => document.body.innerText")
+        body0=""
+        for _ in range(10):
+            page.wait_for_timeout(3000)
+            body0=page.evaluate("() => document.body.innerText")
+            if f"{len(clips)} files" in body0: break
         if f"{len(clips)} files" in body0:
             log(f"{angle}: file count validated {len(clips)}")
             break
@@ -2351,7 +2354,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02y")
+    log("film_automation.py v2027-01-02z")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
