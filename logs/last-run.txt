@@ -136,3 +136,19 @@
 [2027-01-01 08:10:57] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
 [2027-01-01 08:11:01] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
 [2027-01-01 08:11:02] film_automation.py v2027-01-02x
+[2027-01-01 08:11:03] Log uploaded to GitHub logs/last-run.txt
+[2027-01-01 08:11:05] Uploaded logs/last-png
+[2027-01-01 08:11:06] Uploaded logs/last-png
+[2027-01-01 08:11:11] Uploaded logs/last-webm
+[2027-01-01 08:14:28] film_automation.py v2027-01-02y
+[2027-01-01 08:14:28] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-01 08:14:51] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
+[2027-01-01 08:14:51] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
+[2027-01-01 08:14:55] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
+[2027-01-01 08:15:03] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
+[2027-01-01 08:15:03] SL: selected 138 clips (attempt 2) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
+[2027-01-01 08:15:07] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
+[2027-01-01 08:15:15] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
+[2027-01-01 08:15:15] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
+[2027-01-01 08:15:19] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
+[2027-01-01 08:15:19] film_automation.py v2027-01-02y
