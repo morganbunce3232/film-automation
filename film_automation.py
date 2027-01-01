@@ -1745,41 +1745,49 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     # (e.g. Hardy Cup) - must select this game; Playlist Name denotes angle.
     try:
         # Custom dropdown: click current event text, then fixture option.
-        cur=page.evaluate(r"""() => { let best=null;
-          for (const el of document.querySelectorAll('*')) {
-            const t=(el.innerText||'').trim();
-            if (/^vs\./.test(t) && t.length<60) {
-              const r=el.getBoundingClientRect();
-              if (r.width && (!best || r.width<best.width)) best={x:r.left,y:r.top,width:r.width,height:r.height,text:t};
-            } } return best; }""")
-        log(f"{angle} scheduled event current: {cur}")
-        if cur:
-            page.mouse.click(cur["x"]+cur["width"]/2, cur["y"]+cur["height"]/2)
-            page.wait_for_timeout(2000); shot(page,f"{angle}-event-dropdown")
-            opt=page.evaluate(r"""([away,home]) => { let best=null;
+        # Visible candidates only: 2026-12-31 run matched a hidden 1x1
+        # element at (-1,-1), clicked offscreen, dropdown never opened,
+        # and the upload landed under the Hardy Cup default.
+        def _event_candidates(pattern_args):
+            return page.evaluate(r"""([mode,away,home]) => { const out=[];
               for (const el of document.querySelectorAll('*')) {
                 const t=(el.innerText||'').trim();
-                if (t.includes(away+' @ '+home) && t.length<60) {
-                  const r=el.getBoundingClientRect();
-                  if (r.width && r.height && (!best || r.width<best.width)) best={x:r.left,y:r.top,width:r.width,height:r.height,text:t};
-                } } return best; }""", [away,home])
+                const hit = mode==='current' ? (/^vs\./.test(t) && t.length<60)
+                                             : (t.includes(away+' @ '+home) && t.length<60);
+                if (!hit) continue;
+                const r=el.getBoundingClientRect();
+                if (r.width>=80 && r.height>=12 && r.left>=0 && r.top>=0
+                    && r.left<window.innerWidth && r.top<window.innerHeight)
+                  out.push({x:r.left,y:r.top,width:r.width,height:r.height,text:t});
+              }
+              out.sort((a,b)=>a.width-b.width);
+              return out.slice(0,8); }""", pattern_args)
+        cands=_event_candidates(["current",away,home])
+        log(f"{angle} scheduled event candidates: {cands}")
+        cur=cands[0] if cands else None
+        log(f"{angle} scheduled event current: {cur}")
+        if not cur:
+            raise RuntimeError(f"{angle}: no visible scheduled-event dropdown; stopping before Save")
+        if f"{away} @ {home}" not in cur["text"]:
+            page.mouse.click(cur["x"]+cur["width"]/2, cur["y"]+cur["height"]/2)
+            page.wait_for_timeout(2000); shot(page,f"{angle}-event-dropdown")
+            opts=_event_candidates(["option",away,home])
+            log(f"{angle} scheduled event options: {opts}")
+            opt=opts[0] if opts else None
             log(f"{angle} scheduled event option: {opt}")
-            if opt:
-                opt_el=opt
-                if opt_el["y"]>900:
-                    page.mouse.wheel(0, opt_el["y"]-500); page.wait_for_timeout(1000)
-                    opt=page.evaluate(r"""([away,home]) => { let best=null;
-                      for (const el of document.querySelectorAll('*')) {
-                        const t=(el.innerText||'').trim();
-                        if (t.includes(away+' @ '+home) && t.length<60) {
-                          const r=el.getBoundingClientRect();
-                          if (r.width && r.height && (!best || r.width<best.width)) best={x:r.left,y:r.top,width:r.width,height:r.height,text:t};
-                        } } return best; }""", [away,home])
-                page.mouse.click(opt["x"]+opt["width"]/2, opt["y"]+opt["height"]/2)
-                page.wait_for_timeout(2000); shot(page,f"{angle}-event-selected")
-                log(f"{angle} scheduled event set to {opt['text']}")
+            if not opt:
+                raise RuntimeError(f"{angle}: scheduled-event option {away} @ {home} not visible after opening dropdown; stopping before Save")
+            page.mouse.click(opt["x"]+opt["width"]/2, opt["y"]+opt["height"]/2)
+            page.wait_for_timeout(2000); shot(page,f"{angle}-event-selected")
+            after=_event_candidates(["current",away,home])
+            log(f"{angle} scheduled event after select: {after}")
+            if not any(f"{away} @ {home}" in c["text"] for c in after):
+                raise RuntimeError(f"{angle}: scheduled event did not change to {away} @ {home}; stopping before Save")
+            log(f"{angle} scheduled event set to {away} @ {home}")
+    except RuntimeError:
+        raise
     except Exception as e:
-        log(f"{angle} scheduled event select failed: {e}")
+        raise RuntimeError(f"{angle} scheduled event select failed: {e}")
     page.wait_for_timeout(3000)  # let event change settle before rename
     try:
         field = page.get_by_label(re.compile("Playlist Name", re.I)).first
@@ -1793,7 +1801,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         log(f"{angle}: Video Details saved")
         page.wait_for_timeout(2000)
     except Exception as e:
-        log(f"{angle} Save click failed: {e}")
+        raise RuntimeError(f"{angle} Save click failed: {e}")
     if not wait:
         return title
     deadline = time.time() + 3600
@@ -1940,10 +1948,14 @@ def hudl_import_odk_csv(page, league, away, home, csv_path):
           if (r.width && r.height) return {x:r.left+r.width/2,y:r.top+r.height/2,text:t};
         }
       } return null; }""")
+    log(f"SL playlist match: {sl}")
+    if not sl:
+        # 2026-12-31: SL muse was under Hardy Cup, match was None, and the
+        # ODK check ran against the existing FULL playlist instead.
+        raise RuntimeError("SL muse playlist not found under target event; not importing ODK into whatever playlist is open")
     body_txt = page.evaluate("() => document.body.innerText")
     if "Imported Data" in body_txt:
         log("Imported Data playlist already present; skipping ODK import"); return True
-    log(f"SL playlist match: {sl}")
     if sl:
         page.evaluate("() => { for (const el of document.querySelectorAll('*')) if ((el.innerText||'').includes('SL muse')) el.scrollIntoView({block:'center'}); }")
         page.wait_for_timeout(1500)
@@ -2078,8 +2090,17 @@ def hudl_intercut(page, league, away, home, base, execute):
             shutil.rmtree(base); log(f"Cleaned {base}")
         return True
     if len(rows)<2: raise RuntimeError("SL/EZ playlists not found")
-    named=[r for r in rows if r["text"].rstrip().endswith((" SL"," EZ"))]
-    targets=sorted(named[-2:], key=lambda r: 0 if "SL" in r["text"] else 1) if len(named)>=2 else rows[-2:]
+    # Named muse playlists only. 2026-12-31 fallback took the last two
+    # rows (205 Manitoba @ Regina + 223 FULL) and saved that intercut.
+    def _named_targets(rs):
+        sl=[r for r in rs if "SL muse" in r["text"]]
+        other=[r for r in rs if "EZ muse" in r["text"] or "Imported Data" in r["text"]]
+        if sl and other:
+            return [sl[-1], other[-1]]
+        return None
+    targets=_named_targets(rows)
+    if not targets:
+        raise RuntimeError(f"Intercut refused: SL muse + EZ muse/Imported Data not both present; rows={[r['text'] for r in rows]}")
     log(f"Intercut targets: {targets}")
     # Scroll right panel so rows sit upper, then re-read positions
     page.evaluate(r"""() => { for (const el of document.querySelectorAll('*')) { const t=(el.innerText||'').trim();
@@ -2095,8 +2116,10 @@ def hudl_intercut(page, league, away, home, base, execute):
       }
       rows.sort((a,b)=>a.y-b.y);
       return rows.filter((r,i)=>i===0||Math.abs(r.y-rows[i-1].y)>5); }""", away)
-    named2=[r for r in rows2 if ("SL muse" in r["text"] or "Imported Data" in r["text"] or "EZ muse" in r["text"])][-2:]
-    if len(named2)>=2: targets=sorted(named2[-2:], key=lambda r: 0 if "SL" in r["text"] else 1)
+    targets2=_named_targets(rows2)
+    if not targets2:
+        raise RuntimeError(f"Intercut refused after scroll: named muse playlists lost; rows={[r['text'] for r in rows2]}")
+    targets=targets2
     log(f"Intercut targets after scroll: {targets}")
     for row in targets:
         cx=min(r["x"] for r in targets)+50
@@ -2256,7 +2279,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02d")
+    log("film_automation.py v2027-01-02e")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
