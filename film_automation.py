@@ -1828,16 +1828,18 @@ def hudl_move_muse(page, league, away, home):
     except Exception as e:
         log(f"Expand Hardy Cup in Manage failed: {e}")
     selected=page.evaluate(r"""() => {
-      let n=0;
-      for (const el of document.querySelectorAll('*')) {
+      const seen=new Set(); let n=0;
+      const els=[...document.querySelectorAll('*')].filter(el=>{
         const t=(el.innerText||'').trim();
-        if (t.length<90 && /muse/.test(t)) {
-          const r=el.getBoundingClientRect();
-          if (r.width && r.height) {
-            const c=document.elementFromPoint(r.left-18, r.top+r.height/2);
-            if (c) { c.click(); n++; }
-          }
-        }
+        return t.length<90 && /muse/.test(t) && el.getBoundingClientRect().width;
+      }).sort((a,b)=>a.getBoundingClientRect().width-b.getBoundingClientRect().width);
+      for (const el of els) {
+        const t=(el.innerText||'').trim();
+        if (seen.has(t)) continue; seen.add(t);
+        el.scrollIntoView({block:'center'});
+        const r=el.getBoundingClientRect();
+        const c=document.elementFromPoint(r.left-18, r.top+r.height/2);
+        if (c) { c.click(); n++; }
       } return n; }""")
     log(f"Manage Library muse rows selected: {selected}")
     page.wait_for_timeout(2000); shot(page,"move-selected")
@@ -2225,7 +2227,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-01y")
+    log("film_automation.py v2027-01-01z")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
