@@ -199,3 +199,10 @@
 [2027-01-01 08:25:32] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
 [2027-01-01 08:26:02] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
 [2027-01-01 08:26:03] film_automation.py v2027-01-03c
+[2027-01-01 08:26:04] Log uploaded to GitHub logs/last-run.txt
+[2027-01-01 08:26:06] Uploaded logs/last-png
+[2027-01-01 08:26:07] Uploaded logs/last-png
+[2027-01-01 08:26:12] Uploaded logs/last-webm
+[2027-01-01 08:28:37] film_automation.py v2027-01-03e
+[2027-01-01 08:28:38] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-01 08:28:39] film_automation.py v2027-01-03e
