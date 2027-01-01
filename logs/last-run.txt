@@ -90,3 +90,10 @@
 [2027-01-01 07:58:52] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
 [2027-01-01 07:58:56] SL: file count not validated, retrying selection
 [2027-01-01 07:58:56] film_automation.py v2027-01-02r
+[2027-01-01 07:58:58] Log uploaded to GitHub logs/last-run.txt
+[2027-01-01 07:59:00] Uploaded logs/last-png
+[2027-01-01 07:59:01] Uploaded logs/last-png
+[2027-01-01 07:59:06] Uploaded logs/last-webm
+[2027-01-01 08:01:44] film_automation.py v2027-01-02t
+[2027-01-01 08:01:44] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-01 08:02:26] film_automation.py v2027-01-02t
