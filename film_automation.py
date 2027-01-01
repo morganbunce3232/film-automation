@@ -1724,7 +1724,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         # Option 5 per Morgan: real Windows picker, type folder, Ctrl+A, Open.
         folder=str(clips[0].parent)
         page.get_by_role("button", name=re.compile(r"Select Files|Add More Files", re.I)).first.click()
-        page.wait_for_timeout(10000)
+        page.wait_for_timeout(3000)
         # OS-level SendKeys to native dialog.
         import subprocess as _sp
         ps=f"""
@@ -1734,7 +1734,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         Start-Sleep -Milliseconds 500
         $w.SendKeys('{{ENTER}}')
         Start-Sleep -Seconds 2
-        $w.SendKeys('+{TAB}'); Start-Sleep -Milliseconds 300; $w.SendKeys('+{TAB}'); Start-Sleep -Milliseconds 500; $w.SendKeys('^a')
+        $w.SendKeys('+{{TAB}}'); Start-Sleep -Milliseconds 300; $w.SendKeys('+{{TAB}}'); Start-Sleep -Milliseconds 500; $w.SendKeys('^a')
         Start-Sleep -Milliseconds 500
         $w.SendKeys('{{ENTER}}')
         """
@@ -2349,7 +2349,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02v")
+    log("film_automation.py v2027-01-02w")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
