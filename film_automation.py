@@ -1724,7 +1724,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         # Option 5 per Morgan: real Windows picker, type folder, Ctrl+A, Open.
         folder=str(clips[0].parent)
         page.get_by_role("button", name=re.compile(r"Select Files|Add More Files", re.I)).first.click()
-        page.wait_for_timeout(2000)
+        page.wait_for_timeout(5000)
         # OS-level keys so focus in native dialog receives them.
         import ctypes, time as _t
         user32=ctypes.windll.user32
@@ -2354,7 +2354,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02q")
+    log("film_automation.py v2027-01-02r")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
