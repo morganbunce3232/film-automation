@@ -1744,17 +1744,40 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     # Video Details panel: Scheduled event dropdown defaults to last event
     # (e.g. Hardy Cup) - must select this game; Playlist Name denotes angle.
     try:
-        sel = page.evaluate(r"""
-        ([away, home]) => {
-          for (const s of document.querySelectorAll('select')) {
-            const opt=[...s.options].find(o=>o.text.includes(away+' @ '+home));
-            if (opt) { s.value=opt.value; s.dispatchEvent(new Event('change',{bubbles:true}));
-                       s.dispatchEvent(new Event('input',{bubbles:true}));
-                       return {selected: opt.text, options: s.options.length}; }
-          }
-          return {selected: null, selects: [...document.querySelectorAll('select')].map(s=>[...s.options].slice(0,3).map(o=>o.text))}; }""", [away, home])
-        log(f"{angle} scheduled event select: {sel}")
-        page.wait_for_timeout(3000)
+        # Custom dropdown: click current event text, then fixture option.
+        cur=page.evaluate(r"""() => { let best=null;
+          for (const el of document.querySelectorAll('*')) {
+            const t=(el.innerText||'').trim();
+            if (/^vs\./.test(t) && t.length<60) {
+              const r=el.getBoundingClientRect();
+              if (r.width && (!best || r.width<best.width)) best={x:r.left,y:r.top,width:r.width,height:r.height,text:t};
+            } } return best; }""")
+        log(f"{angle} scheduled event current: {cur}")
+        if cur:
+            page.mouse.click(cur["x"]+cur["width"]/2, cur["y"]+cur["height"]/2)
+            page.wait_for_timeout(2000); shot(page,f"{angle}-event-dropdown")
+            opt=page.evaluate(r"""([away,home]) => { let best=null;
+              for (const el of document.querySelectorAll('*')) {
+                const t=(el.innerText||'').trim();
+                if (t.includes(away+' @ '+home) && t.length<60) {
+                  const r=el.getBoundingClientRect();
+                  if (r.width && r.height && (!best || r.width<best.width)) best={x:r.left,y:r.top,width:r.width,height:r.height,text:t};
+                } } return best; }""", [away,home])
+            log(f"{angle} scheduled event option: {opt}")
+            if opt:
+                opt_el=opt
+                if opt_el["y"]>900:
+                    page.mouse.wheel(0, opt_el["y"]-500); page.wait_for_timeout(1000)
+                    opt=page.evaluate(r"""([away,home]) => { let best=null;
+                      for (const el of document.querySelectorAll('*')) {
+                        const t=(el.innerText||'').trim();
+                        if (t.includes(away+' @ '+home) && t.length<60) {
+                          const r=el.getBoundingClientRect();
+                          if (r.width && r.height && (!best || r.width<best.width)) best={x:r.left,y:r.top,width:r.width,height:r.height,text:t};
+                        } } return best; }""", [away,home])
+                page.mouse.click(opt["x"]+opt["width"]/2, opt["y"]+opt["height"]/2)
+                page.wait_for_timeout(2000); shot(page,f"{angle}-event-selected")
+                log(f"{angle} scheduled event set to {opt['text']}")
     except Exception as e:
         log(f"{angle} scheduled event select failed: {e}")
     page.wait_for_timeout(3000)  # let event change settle before rename
@@ -2233,7 +2256,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02c")
+    log("film_automation.py v2027-01-02d")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2315,7 +2338,6 @@ def main():
                               "EZ", args.away, args.home, args.date_label, wait=False)
             hudl_wait_upload(page, "SL")
             hudl_wait_upload(page2, "EZ")
-            hudl_move_muse(page, league, args.away, args.home)
             hudl_import_odk_csv(page, league, args.away, args.home, base / "ODK.csv")
             hudl_intercut(page, league, args.away, args.home, base, execute=True)
             hudl_intercut(page, league, args.away, args.home, base, execute=True)
