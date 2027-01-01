@@ -2102,6 +2102,9 @@ def hudl_intercut(page, league, away, home, base, execute):
     if not targets:
         raise RuntimeError(f"Intercut refused: SL muse + EZ muse/Imported Data not both present; rows={[r['text'] for r in rows]}")
     log(f"Intercut targets: {targets}")
+    if not targets or not all("muse" in t["text"] for t in targets):
+        log("HARD STOP intercut: targets are not muse playlists, refusing to Match")
+        return False
     # Scroll right panel so rows sit upper, then re-read positions
     page.evaluate(r"""() => { for (const el of document.querySelectorAll('*')) { const t=(el.innerText||'').trim();
       if (t.length<90 && /SL muse/.test(t)) { let a=el; while(a){ if(a.scrollHeight>a.clientHeight+50){ a.scrollTop += el.getBoundingClientRect().top-400; break;} a=a.parentElement; } break; } } }"""); page.wait_for_timeout(1200)
