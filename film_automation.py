@@ -1797,11 +1797,51 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     except Exception as e:
         log(f"{angle} playlist name failed: {e}")
     try:
-        page.get_by_role("button", name=re.compile(r"^Save$", re.I)).first.dblclick(force=True, timeout=8000)
+        page.get_by_role("button", name=re.compile(r"^Save$", re.I)).first.click(force=True, timeout=8000)
         log(f"{angle}: Video Details saved")
-        page.wait_for_timeout(2000)
+        page.wait_for_timeout(3000)
     except Exception as e:
-        raise RuntimeError(f"{angle} Save click failed: {e}")
+        log(f"{angle} Save click failed: {e}")
+    for attempt in range(1,4):
+        body=page.evaluate("() => document.body.innerText")
+        ok_event=(f"{away} @ {home}" in body and "Hardy Cup" not in body.split("Scheduled event")[-1][:80])
+        ok_name=(title in body)
+        log(f"{angle} upload path validate attempt {attempt}: event_ok={ok_event} name_ok={ok_name}")
+        shot(page,f"{angle}-validate-{attempt}")
+        if ok_event and ok_name:
+            break
+        # retry: reopen dropdown, pick fixture, rename, save
+        try:
+            cur=page.evaluate(r"""() => { let best=null;
+              for (const el of document.querySelectorAll('*')) {
+                const t=(el.innerText||'').trim();
+                if (/^vs\./.test(t) && t.length<60) {
+                  const r=el.getBoundingClientRect();
+                  if (r.width>50 && (!best || r.width<best.width)) best={x:r.left,y:r.top,width:r.width,height:r.height,text:t};
+                } } return best; }""")
+            log(f"{angle} retry {attempt} current event: {cur}")
+            if cur:
+                page.mouse.click(cur["x"]+cur["width"]/2, cur["y"]+cur["height"]/2)
+                page.wait_for_timeout(2000)
+                opt=page.evaluate(r"""([away,home]) => { let best=null;
+                  for (const el of document.querySelectorAll('*')) {
+                    const t=(el.innerText||'').trim();
+                    if (t.includes(away+' @ '+home) && t.length<60) {
+                      const r=el.getBoundingClientRect();
+                      if (r.width>50 && r.height>5 && (!best || r.width<best.width)) best={x:r.left,y:r.top,width:r.width,height:r.height,text:t};
+                    } } return best; }""", [away,home])
+                log(f"{angle} retry {attempt} option: {opt}")
+                if opt:
+                    page.mouse.click(opt["x"]+opt["width"]/2, opt["y"]+opt["height"]/2)
+                    page.wait_for_timeout(3000)
+            field=page.get_by_label(re.compile("Playlist Name",re.I)).first
+            if field.is_visible(): field.fill(title)
+            page.get_by_role("button",name=re.compile(r"^Save$",re.I)).first.click(force=True,timeout=8000)
+            page.wait_for_timeout(3000)
+        except Exception as e:
+            log(f"{angle} retry {attempt} failed: {e}")
+        if attempt==3:
+            raise RuntimeError(f"{angle} upload path validation failed after retries")
     if not wait:
         return title
     deadline = time.time() + 3600
@@ -1813,7 +1853,8 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
             log(f"{angle} upload finished: {fm.group(0)}"); break
         if m and int(m.group(1)) >= 100:
             log(f"{angle} upload progress 100%"); break
-        if "Upload in Progress" not in body and "Uploading" not in body:
+        if m or fm: seen=True
+        if "Upload in Progress" not in body and "Uploading" not in body and seen and time.time()-started>60:
             log(f"{angle} upload no longer in progress"); break
         log(f"{angle} upload progress: {m.group(1) if m else '?'}%")
         page.wait_for_timeout(15000)
@@ -1823,6 +1864,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
 
 def hudl_wait_upload(page, angle):
     deadline = time.time() + 3600
+    started=time.time(); seen=False
     while time.time() < deadline:
         body = page.evaluate("() => document.body.innerText")
         m = re.search(r"(\d+)%", body)
@@ -1831,7 +1873,8 @@ def hudl_wait_upload(page, angle):
             log(f"{angle} upload finished: {fm.group(0)}"); break
         if m and int(m.group(1)) >= 100:
             log(f"{angle} upload progress 100%"); break
-        if "Upload in Progress" not in body and "Uploading" not in body:
+        if m or fm: seen=True
+        if "Upload in Progress" not in body and "Uploading" not in body and seen and time.time()-started>60:
             log(f"{angle} upload no longer in progress"); break
         log(f"{angle} upload progress: {m.group(1) if m else '?'}%")
         page.wait_for_timeout(15000)
@@ -2282,7 +2325,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-02e")
+    log("film_automation.py v2027-01-02f")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
