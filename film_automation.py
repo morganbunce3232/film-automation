@@ -2126,7 +2126,7 @@ def hudl_intercut(page, league, away, home, base, execute):
     # Named muse playlists only. 2026-12-31 fallback took the last two
     # rows (205 Manitoba @ Regina + 223 FULL) and saved that intercut.
     def _named_targets(rs):
-        sl=[r for r in rs if "SL muse" in r["text"]]
+        sl=[r for r in rs if "SL muse" in r["text"] and "Imported Data" not in r["text"]]
         other=[r for r in rs if "EZ muse" in r["text"] or "Imported Data" in r["text"]]
         if sl and other:
             return [sl[-1], other[-1]]
@@ -2315,7 +2315,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03z")
+    log("film_automation.py v2027-01-04a")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
