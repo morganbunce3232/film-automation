@@ -1444,6 +1444,8 @@ def process_game(page, cfg, league, card, execute, share, allow_duplicate=False)
     ledger = load_ledger()
     key = card["game_key"]
     entry = ledger["games"].get(key, {})
+    if entry.get("status") in ("split-ready","split-publishing","split-matched"):
+        log(f"Game Key {key}: split stage {entry['status']}; skipping FULL path"); return entry["status"]
     if entry.get("status") == "shared" and not allow_duplicate:
         return "already-done"
     if entry.get("status") == "done" and not share and not allow_duplicate:
@@ -2359,7 +2361,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04q")
+    log("film_automation.py v2027-01-04r")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
