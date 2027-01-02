@@ -2200,7 +2200,7 @@ def hudl_intercut(page, league, away, home, base, execute):
                 const t=(el.innerText||'').trim(); const r=el.getBoundingClientRect();
                 return ['O','D','K'].includes(t) && r.width && r.height && r.left<350; });
               const el=rows[k-1]; if(!el) return null;
-              el.scrollIntoView({block:'center'}); el.click();
+              el.scrollIntoView({block:'center'}); const row=el.closest('li')||el.parentElement; row.click(); row.dispatchEvent(new MouseEvent('dblclick',{bubbles:true}));
               return (el.innerText||'').trim(); }""", k)
             page.wait_for_timeout(2500); shot(page, f"kclip-{k}")
             log(f"K clip {k} editor check: row ODK={clicked} screenshot saved")
@@ -2343,7 +2343,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04i")
+    log("film_automation.py v2027-01-04j")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
