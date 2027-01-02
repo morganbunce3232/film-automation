@@ -1,56 +1,4 @@
-09:08:32] Screenshot: 20270101-090832-split-upload-SL-selected.png
-[2027-01-01 09:08:32] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
-[2027-01-01 09:08:33] SL: Upload clicked
-[2027-01-01 09:08:48] SL after Upload body=['Upload in Progress', '5% ... 7 of 138 files uploaded', 'Upload Another Angle', 'Cancel Upload', 'Order by:File Name', '211.41 MB / 3.80 GB', '41093_00001_SL.mp4', 'Complete', '41093_00002_SL.mp4', 'Complete', '41093_00003_SL.mp4', 'Complete', '41093_00004_SL.mp4', 'Complete', '41093_00005_SL.mp4', 'Complete', '41093_00006_SL.mp4', 'Complete', '41093_00007_SL.mp4', 'Complete', '41093_00008_SL.mp4', 'Uploading', '41093_00009_SL.mp4', 'Ready', '41093_00010_SL.mp4'] scheduled=['Video Details', 'Scheduled event', 'vs. 201 UBC @ Calgary', 'vs. 202 Regina @ Alberta', 'vs. 203 Saskatchewan @ Manitoba', 'vs. 204 Alberta @ UBC', 'vs. 205 Manitoba @ Regina', 'vs. 206 Calgary @ Saskatchewan', 'vs. 207 Regina @ UBC', 'vs. 208 Saskatchewan @ Alberta', 'vs. 209 Calgary @ Manitoba', 'vs. 210 Alberta @ Calgary', 'vs. 211 Saskatchewan @ Regina', 'vs. 212 UBC @ Manitoba', 'vs. 213 Manitoba @ Alberta']
-[2027-01-01 09:08:48] SL selects debug: () => [...document.querySelectorAll('select')].map(el=>({opts:el.options.length,cur:el.options[el.selectedIndex]?.text,rect:el.getBoundingClientRect().toJSON()}))
-[2027-01-01 09:09:18] film_automation.py v2027-01-03q
-[2027-01-01 09:09:20] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 09:09:21] Uploaded logs/last-png
-[2027-01-01 09:09:23] Uploaded logs/last-png
-[2027-01-01 09:09:25] Uploaded logs/last-webm
-[2027-01-01 18:00:30] film_automation.py v2027-01-03r
-[2027-01-01 18:00:30] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 18:00:49] SL: batch 1 set 50 files
-[2027-01-01 18:00:51] SL: batch 2 set 50 files
-[2027-01-01 18:00:53] SL: batch 3 set 38 files
-[2027-01-01 18:00:53] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 18:00:56] SL: file count validated 138
-[2027-01-01 18:00:56] Screenshot: 20270101-180056-split-upload-SL-selected.png
-[2027-01-01 18:00:56] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
-[2027-01-01 18:00:57] SL: Upload clicked
-[2027-01-01 18:01:12] SL after Upload body=['Upload in Progress', '5% ... 7 of 138 files uploaded', 'Upload Another Angle', 'Cancel Upload', 'Order by:File Name', '193.30 MB / 3.80 GB', '41093_00001_SL.mp4', 'Complete', '41093_00002_SL.mp4', 'Complete', '41093_00003_SL.mp4', 'Complete', '41093_00004_SL.mp4', 'Complete', '41093_00005_SL.mp4', 'Complete', '41093_00006_SL.mp4', 'Complete', '41093_00007_SL.mp4', 'Complete', '41093_00008_SL.mp4', 'Ready', '41093_00009_SL.mp4', 'Ready', '41093_00010_SL.mp4'] scheduled=['Video Details', 'Scheduled event', 'vs. 201 UBC @ Calgary', 'vs. 202 Regina @ Alberta', 'vs. 203 Saskatchewan @ Manitoba', 'vs. 204 Alberta @ UBC', 'vs. 205 Manitoba @ Regina', 'vs. 206 Calgary @ Saskatchewan', 'vs. 207 Regina @ UBC', 'vs. 208 Saskatchewan @ Alberta', 'vs. 209 Calgary @ Manitoba', 'vs. 210 Alberta @ Calgary', 'vs. 211 Saskatchewan @ Regina', 'vs. 212 UBC @ Manitoba', 'vs. 213 Manitoba @ Alberta']
-[2027-01-01 18:01:12] SL selects debug: () => [...document.querySelectorAll('select')].map(el=>({opts:el.options.length,cur:el.options[el.selectedIndex]?.text,rect:el.getBoundingClientRect().toJSON()}))
-[2027-01-01 18:01:42] film_automation.py v2027-01-03r
-[2027-01-01 18:01:44] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 18:01:45] Uploaded logs/last-png
-[2027-01-01 18:01:47] Uploaded logs/last-png
-[2027-01-01 18:01:49] Uploaded logs/last-webm
-[2027-01-01 18:04:36] film_automation.py v2027-01-03t
-[2027-01-01 18:04:36] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 18:04:54] SL: batch 1 set 50 files
-[2027-01-01 18:04:56] SL: batch 2 set 50 files
-[2027-01-01 18:04:58] SL: batch 3 set 38 files
-[2027-01-01 18:04:58] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 18:05:01] SL: file count validated 138
-[2027-01-01 18:05:01] Screenshot: 20270101-180501-split-upload-SL-selected.png
-[2027-01-01 18:05:01] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
-[2027-01-01 18:05:02] SL: Upload clicked
-[2027-01-01 18:05:17] SL after Upload body=['Upload in Progress', '5% ... 6 of 138 files uploaded', 'Upload Another Angle', 'Cancel Upload', 'Order by:File Name', '193.30 MB / 3.80 GB', '41093_00001_SL.mp4', 'Complete', '41093_00002_SL.mp4', 'Complete', '41093_00003_SL.mp4', 'Complete', '41093_00004_SL.mp4', 'Complete', '41093_00005_SL.mp4', 'Complete', '41093_00006_SL.mp4', 'Complete', '41093_00007_SL.mp4', 'Uploading', '41093_00008_SL.mp4', 'Ready', '41093_00009_SL.mp4', 'Ready', '41093_00010_SL.mp4'] scheduled=['Video Details', 'Scheduled event', 'vs. 201 UBC @ Calgary', 'vs. 202 Regina @ Alberta', 'vs. 203 Saskatchewan @ Manitoba', 'vs. 204 Alberta @ UBC', 'vs. 205 Manitoba @ Regina', 'vs. 206 Calgary @ Saskatchewan', 'vs. 207 Regina @ UBC', 'vs. 208 Saskatchewan @ Alberta', 'vs. 209 Calgary @ Manitoba', 'vs. 210 Alberta @ Calgary', 'vs. 211 Saskatchewan @ Regina', 'vs. 212 UBC @ Manitoba', 'vs. 213 Manitoba @ Alberta']
-[2027-01-01 18:05:17] SL selects debug: []
-[2027-01-01 18:05:48] film_automation.py v2027-01-03t
-[2027-01-01 18:05:49] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 18:05:51] Uploaded logs/last-png
-[2027-01-01 18:05:52] Uploaded logs/last-png
-[2027-01-01 18:05:55] Uploaded logs/last-webm
-[2027-01-01 18:09:46] film_automation.py v2027-01-03u
-[2027-01-01 18:09:46] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 18:10:23] SL: batch 1 set 50 files
-[2027-01-01 18:10:25] SL: batch 2 set 50 files
-[2027-01-01 18:10:27] SL: batch 3 set 38 files
-[2027-01-01 18:10:27] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 18:10:30] SL: file count validated 138
-[2027-01-01 18:10:30] Screenshot: 20270101-181030-split-upload-SL-selected.png
-[2027-01-01 18:10:30] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
+L.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
 [2027-01-01 18:10:31] SL: Upload clicked
 [2027-01-01 18:10:46] SL after Upload body=['Upload in Progress', '3% ... 4 of 138 files uploaded', 'Upload Another Angle', 'Cancel Upload', 'Order by:File Name', '123.61 MB / 3.80 GB', '41093_00001_SL.mp4', 'Complete', '41093_00002_SL.mp4', 'Complete', '41093_00003_SL.mp4', 'Complete', '41093_00004_SL.mp4', 'Complete', '41093_00005_SL.mp4', 'Uploading', '41093_00006_SL.mp4', 'Ready', '41093_00007_SL.mp4', 'Ready', '41093_00008_SL.mp4', 'Ready', '41093_00009_SL.mp4', 'Ready', '41093_00010_SL.mp4'] scheduled=['Video Details', 'Scheduled event', 'vs. 201 UBC @ Calgary', 'vs. 202 Regina @ Alberta', 'vs. 203 Saskatchewan @ Manitoba', 'vs. 204 Alberta @ UBC', 'vs. 205 Manitoba @ Regina', 'vs. 206 Calgary @ Saskatchewan', 'vs. 207 Regina @ UBC', 'vs. 208 Saskatchewan @ Alberta', 'vs. 209 Calgary @ Manitoba', 'vs. 210 Alberta @ Calgary', 'vs. 211 Saskatchewan @ Regina', 'vs. 212 UBC @ Manitoba', 'vs. 213 Manitoba @ Alberta']
 [2027-01-01 18:10:46] SL scheduled event current value: vs. 227 Hardy Cup 
@@ -371,3 +319,75 @@ Call log:
 [2027-01-01 18:50:23] EZ upload progress: ?%
 [2027-01-01 18:50:38] EZ upload progress: ?%
 [2027-01-01 18:50:52] film_automation.py v2027-01-04h
+[2027-01-01 18:50:54] Log uploaded to GitHub logs/last-run.txt
+[2027-01-01 18:50:57] Uploaded logs/last-png
+[2027-01-01 18:50:58] Uploaded logs/last-png
+[2027-01-01 18:51:02] Uploaded logs/last-webm
+[2027-01-01 21:59:08] film_automation.py v2027-01-04i
+[2027-01-01 21:59:08] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-01 21:59:09] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2027-01-01 21:59:18] Intercut video rows: [{'x': 1414, 'y': 346.8999938964844, 'text': 'CWF vs. 205 Manitoba @ Regin 09/11/2026'}, {'x': 1414, 'y': 829.9000244140625, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1414, 'y': 852.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1414, 'y': 875.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 898.9000244140625, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-01 21:59:18] Intercut targets: [{'x': 1414, 'y': 875.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 898.9000244140625, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-01 21:59:20] Intercut targets after scroll: [{'x': 1414, 'y': 411.1000061035156, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 434.1000061035156, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-01 21:59:20] Circle click CWF vs. Regina @ Manitoba SL muse at 1464,411.1000061035156 element=svg.[object SVGAnimatedString]
+[2027-01-01 21:59:21] Circle click Imported Data - CWF vs. Regina @ Manitoba SL muse at 1464,434.1000061035156 element=svg.[object SVGAnimatedString]
+[2027-01-01 21:59:23] Multi-select clips check: True
+[2027-01-01 21:59:23] Screenshot: 20270101-215923-intercut-selected.png
+[2027-01-01 21:59:24] Intercut link: {'x': 1881.6625728607178, 'y': 411.6000061035156, 'w': 38.67499923706055, 'h': 12, 'left': 1862.3250732421875, 'top': 405.6000061035156}
+[2027-01-01 21:59:31] Screenshot: 20270101-215931-intercut-editor.png
+[2027-01-01 21:59:31] Angles set for stage: SL+Imported (both Sideline)
+[2027-01-01 21:59:33] Screenshot: 20270101-215933-intercut-renamed.png
+[2027-01-01 21:59:33] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
+[2027-01-01 21:59:41] Screenshot: 20270101-215941-intercut-saved.png
+[2027-01-01 21:59:41] Intercut saved (url after Save: https://app.hudl.com/watch/team/185157/analyze?v=103496530)
+[2027-01-01 21:59:41] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2027-01-01 21:59:46] Intercut video rows: [{'x': 1414, 'y': 346.8999938964844, 'text': 'CWF vs. 205 Manitoba @ Regin 09/11/2026'}, {'x': 1414, 'y': 829.9000244140625, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1414, 'y': 852.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1414, 'y': 875.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-01 21:59:46] Intercut targets: [{'x': 1414, 'y': 875.9000244140625, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 852.9000244140625, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2027-01-01 21:59:47] Intercut targets after scroll: [{'x': 1414, 'y': 411.1000061035156, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 388.1000061035156, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2027-01-01 21:59:47] Circle click CWF vs. Regina @ Manitoba SL muse at 1464,411.1000061035156 element=svg.[object SVGAnimatedString]
+[2027-01-01 21:59:49] Circle click CWF vs. Regina @ Manitoba EZ muse at 1464,388.1000061035156 element=svg.[object SVGAnimatedString]
+[2027-01-01 21:59:50] Multi-select clips check: True
+[2027-01-01 21:59:51] Screenshot: 20270101-215950-intercut-selected.png
+[2027-01-01 21:59:52] Intercut link: {'x': 1876.9937992095947, 'y': 411.6000061035156, 'w': 48.01250076293945, 'h': 12, 'left': 1852.987548828125, 'top': 405.6000061035156}
+[2027-01-01 21:59:59] Screenshot: 20270101-215958-intercut-editor.png
+[2027-01-01 21:59:59] Angles set for stage: SL+EZ
+[2027-01-01 22:00:01] Screenshot: 20270101-220001-intercut-renamed.png
+[2027-01-01 22:00:01] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
+[2027-01-01 22:00:04] Screenshot: 20270101-220003-kclip-1.png
+[2027-01-01 22:00:04] K clip 1 editor check: row ODK=None screenshot saved
+[2027-01-01 22:00:07] Screenshot: 20270101-220006-kclip-13.png
+[2027-01-01 22:00:07] K clip 13 editor check: row ODK=None screenshot saved
+[2027-01-01 22:00:09] Screenshot: 20270101-220009-kclip-14.png
+[2027-01-01 22:00:09] K clip 14 editor check: row ODK=None screenshot saved
+[2027-01-01 22:00:12] Screenshot: 20270101-220012-kclip-23.png
+[2027-01-01 22:00:12] K clip 23 editor check: row ODK=None screenshot saved
+[2027-01-01 22:00:15] Screenshot: 20270101-220015-kclip-26.png
+[2027-01-01 22:00:15] K clip 26 editor check: row ODK=None screenshot saved
+[2027-01-01 22:00:18] Screenshot: 20270101-220017-kclip-29.png
+[2027-01-01 22:00:18] K clip 29 editor check: row ODK=None screenshot saved
+[2027-01-01 22:00:20] Screenshot: 20270101-220020-kclip-35.png
+[2027-01-01 22:00:20] K clip 35 editor check: row ODK=None screenshot saved
+[2027-01-01 22:00:23] Screenshot: 20270101-220023-kclip-43.png
+[2027-01-01 22:00:23] K clip 43 editor check: row ODK=None screenshot saved
+[2027-01-01 22:00:26] Screenshot: 20270101-220026-kclip-48.png
+[2027-01-01 22:00:26] K clip 48 editor check: row ODK=None screenshot saved
+[2027-01-01 22:00:29] Screenshot: 20270101-220029-kclip-51.png
+[2027-01-01 22:00:29] K clip 51 editor check: row ODK=None screenshot saved
+[2027-01-01 22:00:37] Screenshot: 20270101-220037-intercut-saved.png
+[2027-01-01 22:00:37] Intercut saved (url after Save: https://app.hudl.com/watch/team/185157/analyze?v=103497359)
+[2027-01-01 22:00:37] Split matching resumed and completed for 41093
+[2027-01-01 22:00:56] Week tiles seen: [('Week 0', '8.29.2026'), ('Week 1', '9.5.2026'), ('Week 2', '9.12.2026'), ('Week 3', '9.19.2026'), ('Week 4', '9.26.2026'), ('Week 5', '10.3.2026'), ('Week 6', '10.10.2026'), ('Week 7', '10.17.2026'), ('Week 8', '10.24.2026'), ('Week 9', '10.31.2026'), ('Week 10', '11.7.2026'), ('Week 11', '11.14.2026'), ('Week 12', '11.21.2026'), ('Week 13', '11.28.2026'), ('Week 14', '12.5.2026'), ('Week 15', '12.12.2026'), ('Week 16', '12.19.2026'), ('Week 17', '12.26.2026'), ('Week 18', '1.2.2027'), ('Week 19', '1.9.2027'), ('Week 20', '1.16.2027'), ('Week 21', '1.23.2027'), ('Week 22', '1.30.2027'), ('Week 23', '2.6.2027'), ('Week 24', '2.13.2027')]
+[2027-01-01 22:00:56] Opening week tile: Week 18 1.2.2027
+[2027-01-01 22:01:01] Conference filter clicked: OUA
+[2027-01-01 22:01:03] FilmRoom reports 0 game(s) in this filtered week view
+[2027-01-01 22:01:10] OUA: 0 game cards in week view
+[2027-01-01 22:01:10] Screenshot: 20270101-220110-filmroom-zero-cards-OUA.png
+[2027-01-01 22:01:10] Page dump saved: C:\Users\Morgan\Downloads\film-automation\script\logs\filmroom-zero-cards-OUA.txt
+[2027-01-01 22:01:20] Week tiles seen: [('Week 0', '8.29.2026'), ('Week 1', '9.5.2026'), ('Week 2', '9.12.2026'), ('Week 3', '9.19.2026'), ('Week 4', '9.26.2026'), ('Week 5', '10.3.2026'), ('Week 6', '10.10.2026'), ('Week 7', '10.17.2026'), ('Week 8', '10.24.2026'), ('Week 9', '10.31.2026'), ('Week 10', '11.7.2026'), ('Week 11', '11.14.2026'), ('Week 12', '11.21.2026'), ('Week 13', '11.28.2026'), ('Week 14', '12.5.2026'), ('Week 15', '12.12.2026'), ('Week 16', '12.19.2026'), ('Week 17', '12.26.2026'), ('Week 18', '1.2.2027'), ('Week 19', '1.9.2027'), ('Week 20', '1.16.2027'), ('Week 21', '1.23.2027'), ('Week 22', '1.30.2027'), ('Week 23', '2.6.2027'), ('Week 24', '2.13.2027')]
+[2027-01-01 22:01:20] Opening week tile: Week 18 1.2.2027
+[2027-01-01 22:01:25] Conference filter clicked: CW
+[2027-01-01 22:01:27] FilmRoom reports 0 game(s) in this filtered week view
+[2027-01-01 22:01:34] CW: 0 game cards in week view
+[2027-01-01 22:01:34] Screenshot: 20270101-220134-filmroom-zero-cards-CW.png
+[2027-01-01 22:01:34] Page dump saved: C:\Users\Morgan\Downloads\film-automation\script\logs\filmroom-zero-cards-CW.txt
+[2027-01-01 22:01:35] film_automation.py v2027-01-04i
