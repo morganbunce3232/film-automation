@@ -1843,6 +1843,10 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
         body = page.evaluate("() => document.body.innerText")
         m = re.search(r"(\d+)%", body)
         fm = re.search(r"(\d+) of (\d+) files uploaded", body)
+        if "Upload Complete" in body:
+            log(f"{angle} upload finished: Upload Complete"); break
+        if "Upload Complete" in body:
+            log(f"{angle} upload finished: Upload Complete"); break
         if fm and fm.group(1) == fm.group(2):
             log(f"{angle} upload finished: {fm.group(0)}"); break
         if m and int(m.group(1)) >= 100:
@@ -1863,6 +1867,8 @@ def hudl_wait_upload(page, angle):
         body = page.evaluate("() => document.body.innerText")
         m = re.search(r"(\d+)%", body)
         fm = re.search(r"(\d+) of (\d+) files uploaded", body)
+        if "Upload Complete" in body:
+            log(f"{angle} upload finished: Upload Complete"); break
         if fm and fm.group(1) == fm.group(2):
             log(f"{angle} upload finished: {fm.group(0)}"); break
         if m and int(m.group(1)) >= 100:
@@ -2337,7 +2343,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04h")
+    log("film_automation.py v2027-01-04i")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
