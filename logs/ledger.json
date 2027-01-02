@@ -2,7 +2,7 @@
   "games": {
     "41093": {
       "full_plays": 138,
-      "status": "done",
+      "status": "split-publishing",
       "league": "CW",
       "updated": "2027-01-01T22:28:07.117441",
       "schedule": {
@@ -16,7 +16,7 @@
       "note": "already-in-hudl",
       "away": "Regina",
       "home": "Manitoba",
-      "date_label": "Oct 31"
+      "date_label": ""
     }
   },
   "dvsport_schedule": {
