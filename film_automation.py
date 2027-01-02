@@ -2198,11 +2198,11 @@ def hudl_intercut(page, league, away, home, base, execute):
     if any("EZ" in t["text"] for t in targets):
         for k in k_clips[:10]:
             clicked=page.evaluate(r"""(k) => {
-              const rows=[...document.querySelectorAll('*')].filter(el=>{
+              const els=[...document.querySelectorAll('*')].filter(el=>{
                 const t=(el.innerText||'').trim(); const r=el.getBoundingClientRect();
-                return ['O','D','K'].includes(t) && r.width && r.height && r.left<350; });
-              const el=rows[k-1]; if(!el) return null;
-              el.scrollIntoView({block:'center'}); const row=el.closest('li')||el.parentElement; row.click(); row.dispatchEvent(new MouseEvent('dblclick',{bubbles:true}));
+                return t===String(k) && r.width && r.height && r.left<350; });
+              const el=els[0]; if(!el) return null;
+              el.scrollIntoView({block:'center'}); el.click();
               return (el.innerText||'').trim(); }""", k)
             page.wait_for_timeout(2500); shot(page, f"kclip-{k}")
             log(f"K clip {k} editor check: row ODK={clicked} screenshot saved")
@@ -2361,7 +2361,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04r")
+    log("film_automation.py v2027-01-04s")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
