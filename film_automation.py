@@ -1763,18 +1763,18 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     _b=page.evaluate("() => document.body.innerText"); log(f"{angle} after Upload body={[l.strip() for l in _b.splitlines() if l.strip()][:25]} scheduled={[l.strip() for l in _b.splitlines() if "cheduled" in l or "Playlist" in l or "Video Details" in l or "vs." in l][:15]}")
     # Video Details panel: Scheduled event dropdown defaults to last event
     # (e.g. Hardy Cup) - must select this game; Playlist Name denotes angle.
-    # Native select hidden 1x1 under custom UI (Morgan xpath container).
-    _sd=page.evaluate("() => [...document.querySelectorAll('select')].map(el=>({opts:el.options.length,cur:el.options[el.selectedIndex]&&el.options[el.selectedIndex].text}))"); log(f"{angle} selects debug: {_sd}")
-    sel=page.locator("select").filter(has_text="Hardy Cup").first
-    opts=sel.evaluate("el => [...el.options].map(o=>({value:o.value,text:o.text}))")
-    log(f"{angle} scheduled event options: {opts}")
-    match=[o for o in opts if f"{away} @ {home}" in o["text"]]
-    log(f"{angle} scheduled event match: {match}")
-    if not match:
-        raise RuntimeError(f"{angle}: scheduled-event option {away} @ {home} not in native select")
-    sel.select_option(value=match[0]["value"], force=True)
-    page.wait_for_timeout(2000)
-    cur=sel.evaluate("el => el.options[el.selectedIndex].text")
+    # uni-select combobox (Morgan DOM tree): readonly input + ul options.
+    combo=page.locator("input.uni-select__input").first
+    log(f"{angle} scheduled event current value: {combo.input_value()}")
+    if f"{away} @ {home}" not in combo.input_value():
+        combo.click()
+        page.wait_for_timeout(2000)
+        opts=page.evaluate("() => [...document.querySelectorAll('ul.uni-select__items li')].map(li=>li.innerText.trim())")
+        log(f"{angle} scheduled event options: {opts}")
+        opt=page.locator("ul.uni-select__items li").filter(has_text=f"{away} @ {home}").first
+        opt.scroll_into_view_if_needed(); opt.click()
+        page.wait_for_timeout(2000)
+    cur=combo.input_value()
     log(f"{angle} scheduled event set: {cur}")
     if f"{away} @ {home}" not in cur:
         raise RuntimeError(f"{angle}: scheduled event did not change; stopping before Save")
@@ -2315,7 +2315,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03t")
+    log("film_automation.py v2027-01-03u")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
