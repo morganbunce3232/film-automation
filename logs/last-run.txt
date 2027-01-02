@@ -57,3 +57,51 @@
 [2027-01-02 06:10:11] K clip 1 editor check: row ODK=None screenshot saved
 [2027-01-02 06:10:11] Intercut not ready (K clip 1 navigation failed; discrepancy, email Morgan, do not share); ledger stage=split-publishing, next tick will resume
 [2027-01-02 06:10:11] film_automation.py v2027-01-04s
+[2027-01-02 06:10:13] Log uploaded to GitHub logs/last-run.txt
+[2027-01-02 06:10:14] Uploaded logs/last-json
+[2027-01-02 06:10:16] Uploaded logs/last-png
+[2027-01-02 06:10:18] Uploaded logs/last-png
+[2027-01-02 06:10:20] Uploaded logs/last-png
+[2027-01-02 06:10:22] Uploaded logs/last-webm
+[2027-01-02 06:11:25] film_automation.py v2027-01-04t
+[2027-01-02 06:11:25] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-02 06:11:26] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2027-01-02 06:11:35] Intercut video rows: [{'x': 1414, 'y': 347.5, 'text': 'CWF vs. 205 Manitoba @ Regin 09/11/2026'}, {'x': 1414, 'y': 830.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1414, 'y': 853.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1414, 'y': 876.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-02 06:11:35] Intercut targets: [{'x': 1414, 'y': 876.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 853.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2027-01-02 06:11:37] Intercut targets after scroll: [{'x': 1414, 'y': 411.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 388.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2027-01-02 06:11:37] Circle click CWF vs. Regina @ Manitoba SL muse at 1464,411.5 element=svg.[object SVGAnimatedString]
+[2027-01-02 06:11:38] Circle click CWF vs. Regina @ Manitoba EZ muse at 1464,388.5 element=svg.[object SVGAnimatedString]
+[2027-01-02 06:11:40] Multi-select clips check: True
+[2027-01-02 06:11:40] Screenshot: 20270102-061140-intercut-selected.png
+[2027-01-02 06:11:41] Intercut link: {'x': 1876.99609375, 'y': 412, 'w': 48.0078125, 'h': 12, 'left': 1852.9921875, 'top': 406}
+[2027-01-02 06:11:48] Screenshot: 20270102-061148-intercut-editor.png
+[2027-01-02 06:11:48] Angles set for stage: SL+EZ
+[2027-01-02 06:11:50] Screenshot: 20270102-061150-intercut-renamed.png
+[2027-01-02 06:11:50] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
+[2027-01-02 06:11:53] Screenshot: 20270102-061153-kclip-13.png
+[2027-01-02 06:11:53] K clip 13 editor check: row ODK=13 screenshot saved
+[2027-01-02 06:11:56] Screenshot: 20270102-061155-kclip-14.png
+[2027-01-02 06:11:56] K clip 14 editor check: row ODK=14 screenshot saved
+[2027-01-02 06:11:59] Screenshot: 20270102-061158-kclip-23.png
+[2027-01-02 06:11:59] K clip 23 editor check: row ODK=23 screenshot saved
+[2027-01-02 06:12:01] Screenshot: 20270102-061201-kclip-26.png
+[2027-01-02 06:12:01] K clip 26 editor check: row ODK=26 screenshot saved
+[2027-01-02 06:12:04] Screenshot: 20270102-061204-kclip-29.png
+[2027-01-02 06:12:04] K clip 29 editor check: row ODK=29 screenshot saved
+[2027-01-02 06:12:07] Screenshot: 20270102-061207-kclip-35.png
+[2027-01-02 06:12:07] K clip 35 editor check: row ODK=35 screenshot saved
+[2027-01-02 06:12:10] Screenshot: 20270102-061210-kclip-43.png
+[2027-01-02 06:12:10] K clip 43 editor check: row ODK=43 screenshot saved
+[2027-01-02 06:12:13] Screenshot: 20270102-061212-kclip-48.png
+[2027-01-02 06:12:13] K clip 48 editor check: row ODK=48 screenshot saved
+[2027-01-02 06:12:15] Screenshot: 20270102-061215-kclip-51.png
+[2027-01-02 06:12:15] K clip 51 editor check: row ODK=51 screenshot saved
+[2027-01-02 06:12:18] Screenshot: 20270102-061218-kclip-56.png
+[2027-01-02 06:12:18] K clip 56 editor check: row ODK=56 screenshot saved
+[2027-01-02 06:12:18] Intercut dry run: not saving (add --execute to Save)
+[2027-01-02 06:12:18] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2027-01-02 06:12:18] Intercut not ready (Page.goto: net::ERR_ABORTED at https://www.hudl.com/library/185157
+Call log:
+  - navigating to "https://www.hudl.com/library/185157", waiting until "domcontentloaded"
+); ledger stage=split-publishing, next tick will resume
+[2027-01-02 06:12:19] film_automation.py v2027-01-04t
