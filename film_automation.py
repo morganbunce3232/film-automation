@@ -2337,7 +2337,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04g")
+    log("film_automation.py v2027-01-04h")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2432,11 +2432,13 @@ def main():
                 hudl_intercut(page3, league, args.away, args.home, base, execute=True)
                 hudl_intercut(page3, league, args.away, args.home, base, execute=True)
             except Exception as e:
+                hudl_wait_upload(page,"SL"); hudl_wait_upload(page2,"EZ")
                 ledger=load_ledger(); entry=ledger["games"].get(str(args.game_key),{})
                 entry.update({"status":"split-publishing","league":args.league,"away":args.away,"home":args.home,"date_label":args.date_label})
                 ledger["games"][str(args.game_key)]=entry; save_ledger(ledger)
                 log(f"Intercut not ready ({e}); ledger stage=split-publishing, next 15-min tick will resume matching")
                 return
+            hudl_wait_upload(page,"SL"); hudl_wait_upload(page2,"EZ")
             log("Split upload complete: SL, EZ, ODK.csv into SL, intercut saved.")
         finally:
             context.close(); pw.stop()
