@@ -1,140 +1,4 @@
-[2027-01-01 07:18:48] film_automation.py v2027-01-02k
-[2027-01-01 07:18:48] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 07:19:14] SL: file inputs [{'accept': '.avi, .m2ts, .m4v, .mod, .mov, .mp4, .mpeg, .mpg, .mts, .scmov, .ts, .vob, .wmv, .xchange', 'multiple': True, 'id': '', 'cls': 'upload-file-input'}, {'accept': '', 'multiple': True, 'id': '', 'cls': ''}]
-[2027-01-01 07:19:14] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:19:18] SL: file count not validated, retrying selection
-[2027-01-01 07:19:18] SL: file inputs [{'accept': '.avi, .m2ts, .m4v, .mod, .mov, .mp4, .mpeg, .mpg, .mts, .scmov, .ts, .vob, .wmv, .xchange', 'multiple': True, 'id': '', 'cls': 'upload-file-input'}, {'accept': '', 'multiple': True, 'id': '', 'cls': ''}]
-[2027-01-01 07:19:18] SL: selected 138 clips (attempt 2) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:19:22] SL: file count not validated, retrying selection
-[2027-01-01 07:19:22] SL: file inputs [{'accept': '.avi, .m2ts, .m4v, .mod, .mov, .mp4, .mpeg, .mpg, .mts, .scmov, .ts, .vob, .wmv, .xchange', 'multiple': True, 'id': '', 'cls': 'upload-file-input'}, {'accept': '', 'multiple': True, 'id': '', 'cls': ''}]
-[2027-01-01 07:19:22] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:19:26] SL: file count not validated, retrying selection
-[2027-01-01 07:19:26] film_automation.py v2027-01-02k
-[2027-01-01 07:19:28] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 07:19:30] Uploaded logs/last-png
-[2027-01-01 07:19:31] Uploaded logs/last-png
-[2027-01-01 07:19:36] Uploaded logs/last-webm
-[2027-01-01 07:24:09] film_automation.py v2027-01-02m
-[2027-01-01 07:24:09] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 07:24:22] SL: file chooser set 138 files
-[2027-01-01 07:24:22] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:24:26] SL: file count not validated, retrying selection
-[2027-01-01 07:24:26] SL: file chooser set 138 files
-[2027-01-01 07:24:26] SL: selected 138 clips (attempt 2) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:24:30] SL: file count not validated, retrying selection
-[2027-01-01 07:24:30] SL: file chooser set 138 files
-[2027-01-01 07:24:30] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:24:34] SL: file count not validated, retrying selection
-[2027-01-01 07:24:34] film_automation.py v2027-01-02m
-[2027-01-01 07:24:36] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 07:24:37] Uploaded logs/last-png
-[2027-01-01 07:24:39] Uploaded logs/last-png
-[2027-01-01 07:24:45] Uploaded logs/last-webm
-[2027-01-01 07:27:52] film_automation.py v2027-01-02o
-[2027-01-01 07:27:52] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 07:28:18] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:28:18] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:28:22] SL: file count not validated, retrying selection
-[2027-01-01 07:28:29] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:28:29] SL: selected 138 clips (attempt 2) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:28:33] SL: file count not validated, retrying selection
-[2027-01-01 07:28:41] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:28:41] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:28:45] SL: file count not validated, retrying selection
-[2027-01-01 07:28:46] film_automation.py v2027-01-02o
-[2027-01-01 07:28:47] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 07:28:49] Uploaded logs/last-png
-[2027-01-01 07:28:50] Uploaded logs/last-png
-[2027-01-01 07:28:55] Uploaded logs/last-webm
-[2027-01-01 07:52:33] film_automation.py v2027-01-02p
-[2027-01-01 07:52:33] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 07:52:55] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:52:55] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:52:59] SL: file count not validated, retrying selection
-[2027-01-01 07:53:07] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:53:07] SL: selected 138 clips (attempt 2) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:53:11] SL: file count not validated, retrying selection
-[2027-01-01 07:53:19] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:53:19] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:53:23] SL: file count not validated, retrying selection
-[2027-01-01 07:53:24] film_automation.py v2027-01-02p
-[2027-01-01 07:53:25] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 07:53:27] Uploaded logs/last-png
-[2027-01-01 07:53:29] Uploaded logs/last-png
-[2027-01-01 07:53:34] Uploaded logs/last-webm
-[2027-01-01 07:55:29] film_automation.py v2027-01-02q
-[2027-01-01 07:55:29] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 07:56:12] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:56:12] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:56:16] SL: file count not validated, retrying selection
-[2027-01-01 07:56:23] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:56:23] SL: selected 138 clips (attempt 2) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:56:27] SL: file count not validated, retrying selection
-[2027-01-01 07:56:35] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:56:35] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:56:39] SL: file count not validated, retrying selection
-[2027-01-01 07:56:40] film_automation.py v2027-01-02q
-[2027-01-01 07:56:41] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 07:56:43] Uploaded logs/last-png
-[2027-01-01 07:56:44] Uploaded logs/last-png
-[2027-01-01 07:56:50] Uploaded logs/last-webm
-[2027-01-01 07:57:56] film_automation.py v2027-01-02r
-[2027-01-01 07:57:56] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 07:58:22] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:58:22] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:58:27] SL: file count not validated, retrying selection
-[2027-01-01 07:58:37] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:58:37] SL: selected 138 clips (attempt 2) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:58:41] SL: file count not validated, retrying selection
-[2027-01-01 07:58:52] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 07:58:52] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 07:58:56] SL: file count not validated, retrying selection
-[2027-01-01 07:58:56] film_automation.py v2027-01-02r
-[2027-01-01 07:58:58] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 07:59:00] Uploaded logs/last-png
-[2027-01-01 07:59:01] Uploaded logs/last-png
-[2027-01-01 07:59:06] Uploaded logs/last-webm
-[2027-01-01 08:01:44] film_automation.py v2027-01-02t
-[2027-01-01 08:01:44] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 08:02:26] film_automation.py v2027-01-02t
-[2027-01-01 08:02:27] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 08:02:29] Uploaded logs/last-png
-[2027-01-01 08:02:30] Uploaded logs/last-png
-[2027-01-01 08:02:35] Uploaded logs/last-webm
-[2027-01-01 08:04:55] film_automation.py v2027-01-02v
-[2027-01-01 08:04:55] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 08:05:20] film_automation.py v2027-01-02v
-[2027-01-01 08:05:21] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 08:05:23] Uploaded logs/last-png
-[2027-01-01 08:05:24] Uploaded logs/last-png
-[2027-01-01 08:05:29] Uploaded logs/last-webm
-[2027-01-01 08:06:13] film_automation.py v2027-01-02w
-[2027-01-01 08:06:13] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 08:06:41] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 08:06:41] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 08:06:45] SL: file count not validated, retrying selection
-[2027-01-01 08:06:53] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 08:06:53] SL: selected 138 clips (attempt 2) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 08:06:57] SL: file count not validated, retrying selection
-[2027-01-01 08:07:05] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 08:07:05] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 08:07:09] SL: file count not validated, retrying selection
-[2027-01-01 08:07:09] film_automation.py v2027-01-02w
-[2027-01-01 08:07:11] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 08:07:12] Uploaded logs/last-png
-[2027-01-01 08:07:14] Uploaded logs/last-png
-[2027-01-01 08:07:20] Uploaded logs/last-webm
-[2027-01-01 08:09:51] film_automation.py v2027-01-02x
-[2027-01-01 08:09:51] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 08:10:34] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 08:10:34] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 08:10:38] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
-[2027-01-01 08:10:45] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 08:10:45] SL: selected 138 clips (attempt 2) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 08:10:49] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
-[2027-01-01 08:10:57] SL: Windows picker Ctrl+A Open in C:\XCHANGE\split-41093\SL
-[2027-01-01 08:10:57] SL: selected 138 clips (attempt 3) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 08:11:01] SL: file count not validated body=['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
+['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '0 files', 'Add More Files', 'Upload']
 [2027-01-01 08:11:02] film_automation.py v2027-01-02x
 [2027-01-01 08:11:03] Log uploaded to GitHub logs/last-run.txt
 [2027-01-01 08:11:05] Uploaded logs/last-png
@@ -490,3 +354,70 @@
 [2027-01-01 18:18:28] SL upload progress: 39%
 [2027-01-01 18:18:43] SL upload progress: 44%
 [2027-01-01 18:18:51] film_automation.py v2027-01-03w
+[2027-01-01 18:18:54] Log uploaded to GitHub logs/last-run.txt
+[2027-01-01 18:18:56] Uploaded logs/last-png
+[2027-01-01 18:18:58] Uploaded logs/last-png
+[2027-01-01 18:19:03] Uploaded logs/last-webm
+[2027-01-01 18:21:21] film_automation.py v2027-01-03z
+[2027-01-01 18:21:21] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-01 18:21:34] SL: batch 1 set 100 files
+[2027-01-01 18:21:36] SL: batch 2 set 38 files
+[2027-01-01 18:21:36] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
+[2027-01-01 18:21:39] SL: file count validated 138
+[2027-01-01 18:21:39] Screenshot: 20270101-182139-split-upload-SL-selected.png
+[2027-01-01 18:21:39] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
+[2027-01-01 18:21:41] SL: Upload clicked
+[2027-01-01 18:21:56] SL after Upload body=['Upload in Progress', '5% ... 6 of 138 files uploaded', 'Upload Another Angle', 'Cancel Upload', 'Order by:File Name', '182.97 MB / 3.80 GB', '41093_00001_SL.mp4', 'Complete', '41093_00002_SL.mp4', 'Complete', '41093_00003_SL.mp4', 'Complete', '41093_00004_SL.mp4', 'Complete', '41093_00005_SL.mp4', 'Complete', '41093_00006_SL.mp4', 'Complete', '41093_00007_SL.mp4', 'Uploading', '41093_00008_SL.mp4', 'Ready', '41093_00009_SL.mp4', 'Ready', '41093_00010_SL.mp4'] scheduled=['Video Details', 'Scheduled event', 'vs. 201 UBC @ Calgary', 'vs. 202 Regina @ Alberta', 'vs. 203 Saskatchewan @ Manitoba', 'vs. 204 Alberta @ UBC', 'vs. 205 Manitoba @ Regina', 'vs. 206 Calgary @ Saskatchewan', 'vs. 207 Regina @ UBC', 'vs. 208 Saskatchewan @ Alberta', 'vs. 209 Calgary @ Manitoba', 'vs. 210 Alberta @ Calgary', 'vs. 211 Saskatchewan @ Regina', 'vs. 212 UBC @ Manitoba', 'vs. 213 Manitoba @ Alberta']
+[2027-01-01 18:21:56] SL scheduled event current value: vs. 227 Hardy Cup 
+[2027-01-01 18:21:58] SL scheduled event options: ['vs. 201 UBC @ Calgary\nSeptember 4, 2026', 'vs. 202 Regina @ Alberta\nSeptember 4, 2026', 'vs. 203 Saskatchewan @ Manitoba\nSeptember 5, 2026', 'vs. 204 Alberta @ UBC\nSeptember 11, 2026', 'vs. 205 Manitoba @ Regina\nSeptember 11, 2026', 'vs. 206 Calgary @ Saskatchewan\nSeptember 11, 2026', 'vs. 207 Regina @ UBC\nSeptember 18, 2026', 'vs. 208 Saskatchewan @ Alberta\nSeptember 18, 2026', 'vs. 209 Calgary @ Manitoba\nSeptember 19, 2026', 'vs. 210 Alberta @ Calgary\nSeptember 25, 2026', 'vs. 211 Saskatchewan @ Regina\nSeptember 26, 2026', 'vs. 212 UBC @ Manitoba\nSeptember 26, 2026', 'vs. 213 Manitoba @ Alberta\nOctober 2, 2026', 'vs. 214 Regina @ Calgary\nOctober 3, 2026', 'vs. 215 UBC @ Saskatchewan\nOctober 3, 2026', 'vs. 216 Alberta @ Regina\nOctober 15, 2026', 'vs. 217 Calgary @ UBC\nOctober 16, 2026', 'vs. 218 Manitoba @ Saskatchewan\nOctober 16, 2026', 'vs. 219 UBC @ Regina\nOctober 23, 2026', 'vs. 220 Alberta @ Saskatchewan\nOctober 23, 2026', 'vs. 221 Manitoba @ Calgary\nOctober 24, 2026', 'vs. 222 Saskatchewan @ UBC\nOctober 30, 2026', 'vs. 223 Regina @ Manitoba\nOctober 31, 2026', 'vs. 224 Calgary @ Alberta\nOctober 31, 2026', 'vs. 225 Semi FInal #1\nNovember 7, 2026', 'vs. 226 Semi Final #2\nNovember 7, 2026', 'vs. 227 Hardy Cup\nNovember 14, 2026']
+[2027-01-01 18:22:00] SL scheduled event set: vs. 223 Regina @ Manitoba
+[2027-01-01 18:22:03] SL: Playlist Name set to 'CWF vs. Regina @ Manitoba SL muse'
+[2027-01-01 18:22:03] SL: Video Details saved
+[2027-01-01 18:22:06] SL upload path validate attempt 1: event_ok=True name_ok=True
+[2027-01-01 18:22:06] Screenshot: 20270101-182206-SL-validate-1.png
+[2027-01-01 18:22:17] EZ: batch 1 set 100 files
+[2027-01-01 18:22:19] EZ: batch 2 set 38 files
+[2027-01-01 18:22:19] EZ: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\EZ\41093_00001_EZ.mp4 size=20256765
+[2027-01-01 18:22:22] EZ: file count validated 138
+[2027-01-01 18:22:22] Screenshot: 20270101-182222-split-upload-EZ-selected.png
+[2027-01-01 18:22:22] EZ after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_EZ.mp4', '41093_00002_EZ.mp4', '41093_00003_EZ.mp4', '41093_00004_EZ.mp4', '41093_00005_EZ.mp4', '41093_00006_EZ.mp4', '41093_00007_EZ.mp4', '41093_00008_EZ.mp4', '41093_00009_EZ.mp4', '41093_00010_EZ.mp4', '41093_00011_EZ.mp4', '41093_00012_EZ.mp4', '41093_00013_EZ.mp4', '41093_00014_EZ.mp4', '41093_00015_EZ.mp4', '41093_00016_EZ.mp4', '41093_00017_EZ.mp4', '41093_00018_EZ.mp4', '41093_00019_EZ.mp4', '41093_00020_EZ.mp4', '41093_00021_EZ.mp4', '41093_00022_EZ.mp4', '41093_00023_EZ.mp4', '41093_00024_EZ.mp4', '41093_00025_EZ.mp4', '41093_00026_EZ.mp4']
+[2027-01-01 18:22:23] EZ: Upload clicked
+[2027-01-01 18:22:38] EZ after Upload body=['Upload in Progress', '4% ... 5 of 138 files uploaded', 'Upload Another Angle', 'Cancel Upload', 'Order by:File Name', '90.07 MB / 2.14 GB', '41093_00001_EZ.mp4', 'Complete', '41093_00002_EZ.mp4', 'Complete', '41093_00003_EZ.mp4', 'Complete', '41093_00004_EZ.mp4', 'Complete', '41093_00005_EZ.mp4', 'Complete', '41093_00006_EZ.mp4', 'Uploading', '41093_00007_EZ.mp4', 'Ready', '41093_00008_EZ.mp4', 'Ready', '41093_00009_EZ.mp4', 'Ready', '41093_00010_EZ.mp4'] scheduled=['Video Details', 'Scheduled event', 'vs. 201 UBC @ Calgary', 'vs. 202 Regina @ Alberta', 'vs. 203 Saskatchewan @ Manitoba', 'vs. 204 Alberta @ UBC', 'vs. 205 Manitoba @ Regina', 'vs. 206 Calgary @ Saskatchewan', 'vs. 207 Regina @ UBC', 'vs. 208 Saskatchewan @ Alberta', 'vs. 209 Calgary @ Manitoba', 'vs. 210 Alberta @ Calgary', 'vs. 211 Saskatchewan @ Regina', 'vs. 212 UBC @ Manitoba', 'vs. 213 Manitoba @ Alberta']
+[2027-01-01 18:22:38] EZ scheduled event current value: vs. 227 Hardy Cup 
+[2027-01-01 18:22:40] EZ scheduled event options: ['vs. 201 UBC @ Calgary\nSeptember 4, 2026', 'vs. 202 Regina @ Alberta\nSeptember 4, 2026', 'vs. 203 Saskatchewan @ Manitoba\nSeptember 5, 2026', 'vs. 204 Alberta @ UBC\nSeptember 11, 2026', 'vs. 205 Manitoba @ Regina\nSeptember 11, 2026', 'vs. 206 Calgary @ Saskatchewan\nSeptember 11, 2026', 'vs. 207 Regina @ UBC\nSeptember 18, 2026', 'vs. 208 Saskatchewan @ Alberta\nSeptember 18, 2026', 'vs. 209 Calgary @ Manitoba\nSeptember 19, 2026', 'vs. 210 Alberta @ Calgary\nSeptember 25, 2026', 'vs. 211 Saskatchewan @ Regina\nSeptember 26, 2026', 'vs. 212 UBC @ Manitoba\nSeptember 26, 2026', 'vs. 213 Manitoba @ Alberta\nOctober 2, 2026', 'vs. 214 Regina @ Calgary\nOctober 3, 2026', 'vs. 215 UBC @ Saskatchewan\nOctober 3, 2026', 'vs. 216 Alberta @ Regina\nOctober 15, 2026', 'vs. 217 Calgary @ UBC\nOctober 16, 2026', 'vs. 218 Manitoba @ Saskatchewan\nOctober 16, 2026', 'vs. 219 UBC @ Regina\nOctober 23, 2026', 'vs. 220 Alberta @ Saskatchewan\nOctober 23, 2026', 'vs. 221 Manitoba @ Calgary\nOctober 24, 2026', 'vs. 222 Saskatchewan @ UBC\nOctober 30, 2026', 'vs. 223 Regina @ Manitoba\nOctober 31, 2026', 'vs. 224 Calgary @ Alberta\nOctober 31, 2026', 'vs. 225 Semi FInal #1\nNovember 7, 2026', 'vs. 226 Semi Final #2\nNovember 7, 2026', 'vs. 227 Hardy Cup\nNovember 14, 2026']
+[2027-01-01 18:22:42] EZ scheduled event set: vs. 223 Regina @ Manitoba
+[2027-01-01 18:22:45] EZ: Playlist Name set to 'CWF vs. Regina @ Manitoba EZ muse'
+[2027-01-01 18:22:45] EZ: Video Details saved
+[2027-01-01 18:22:48] EZ upload path validate attempt 1: event_ok=True name_ok=True
+[2027-01-01 18:22:48] Screenshot: 20270101-182248-EZ-validate-1.png
+[2027-01-01 18:22:54] Video rows visible: 29
+[2027-01-01 18:22:54] Video row match: {'x': 1659.5, 'y': 853.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}
+[2027-01-01 18:22:58] SL playlist match: {'x': 1659.5, 'y': 876.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2027-01-01 18:23:00] SL after scroll: {'x': 1659.5, 'y': 535.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}
+[2027-01-01 18:23:05] SL ODK populated check: 0 O/D/K values in grid
+[2027-01-01 18:23:05] ... menu button: None
+[2027-01-01 18:23:10] ... xpath click failed: Locator.click: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//*[normalize-space()='Edit Data']/following::*[normalize-space()='...'][1]").first
+
+[2027-01-01 18:23:10] ... fallback coords: {'x': 1900, 'y': 945}
+[2027-01-01 18:23:12] Import Data item: {'x': 1850, 'y': 1005, 'w': 140, 'h': 26, 'left': 1780, 'top': 992}
+[2027-01-01 18:23:14] Screenshot: 20270101-182314-import-dialog.png
+[2027-01-01 18:23:14] Selected ODK.csv for import
+[2027-01-01 18:23:17] Import dialog after file: ['ODK', 'Import Breakdown Data', 'Cancel Import Breakdown Data']
+[2027-01-01 18:23:17] Clicked Import Breakdown Data finish button
+[2027-01-01 18:23:20] Screenshot: 20270101-182320-import-mapping.png
+[2027-01-01 18:23:20] Clicked Import Data into Hudl
+[2027-01-01 18:23:25] Import processing finished, Imported Data playlist present
+[2027-01-01 18:23:25] Screenshot: 20270101-182325-import-done.png
+[2027-01-01 18:23:25] After import: ['Hudl', 'Home', 'Watch Now', 'Upload', 'Morgan Bunce', 'morganbunce@gmail.com', 'Canada West Football Officials', 'Library', 'Exchanges', 'Play Tools', 'Team', 'Highlights', "We're importing your data.", 'PLAY #', '1', 'Same formation.', 'Faster game prep.', 'The Classic layout and workflows you know—now with easier ways to find, watch and organize video.', 'Classic is still one click away.', 'Browse while you watch. Find your clips without losing your place.', 'Stay organized. View video by schedule or drag it into folders.', 'Run Classic reports. Choose from all 12 with the filters you expect.', 'Get Started', 'Loading', "Your selected angles aren't available. Playing angle instead.", 'Undo', '00:19.74', '/', '00:27.69', 'Playback Mode']
+[2027-01-01 18:23:25] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2027-01-01 18:23:25] Intercut video rows: [{'x': 1414, 'y': 6.5, 'text': 'CWF vs. 205 Manitoba @ Regin 09/11/2026'}, {'x': 1414, 'y': 489.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1414, 'y': 512.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1414, 'y': 535.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 558.5, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-01 18:23:25] Intercut targets: [{'x': 1414, 'y': 558.5, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 558.5, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-01 18:23:27] Intercut targets after scroll: [{'x': 1414, 'y': 437.5, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 437.5, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-01 18:23:27] Circle click Imported Data - CWF vs. Regina @ Manitoba SL muse at 1464,437.5 element=svg.[object SVGAnimatedString]
+[2027-01-01 18:23:28] Circle click Imported Data - CWF vs. Regina @ Manitoba SL muse at 1464,437.5 element=path.[object SVGAnimatedString]
+[2027-01-01 18:23:30] Multi-select clips check: False
+[2027-01-01 18:23:30] Screenshot: 20270101-182330-intercut-selected.png
+[2027-01-01 18:23:32] Intercut link: None
+[2027-01-01 18:23:32] film_automation.py v2027-01-03z
