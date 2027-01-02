@@ -2362,7 +2362,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04x")
+    log("film_automation.py v2027-01-04y")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2492,7 +2492,7 @@ def main():
         pw, context, page = open_browser(cfg, headed=True)
         try:
             hudl_intercut(page, league, args.away, args.home, base, args.execute)
-            hudl_intercut(page, league, args.away, args.home, base, args.execute)
+            if args.execute: hudl_intercut(page, league, args.away, args.home, base, args.execute)
         except Exception as e:
             ledger=load_ledger(); entry=ledger["games"].get(str(args.game_key),{})
             entry.update({"status":"split-publishing","league":args.league,"away":args.away,"home":args.home,"date_label":args.date_label})
