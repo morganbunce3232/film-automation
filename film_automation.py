@@ -1528,7 +1528,7 @@ def process_game(page, cfg, league, card, execute, share, allow_duplicate=False)
         log(f"Game Key {key}: menu lines seen: {menu_lines}")
         if all(k in _ for k in ("OFF","DEF","KICK")) and "Plays" in _:
             log(f"Game Key {key}: no FULL, O/D/K available; split fallback")
-            entry.update(status="split-ready", league=league["key"], away=away, home=home, updated=dt.datetime.now().isoformat())
+            entry.update(status="split-ready", league=league["key"], away=cfg.get("team_name_map",{}).get((card.get("away") or "").upper(),card.get("away","")), home=cfg.get("team_name_map",{}).get((card.get("home") or "").upper(),card.get("home","")), updated=dt.datetime.now().isoformat())
             ledger["games"][key]=entry; save_ledger(ledger); return "split-ready"
         log(f"Game Key {key}: no FULL plays count (split upload or not ready); flagging")
         entry.update(status="flagged-split-or-not-ready", league=league["key"],
@@ -1625,9 +1625,9 @@ def process_game(page, cfg, league, card, execute, share, allow_duplicate=False)
         return "flagged-no-placeholder"
     title_hint = placeholder.splitlines()[0].strip()
     hudl_upload(page, cfg, league, mp4, xchange, title_hint,
-                away=away, home=home, date_label=date_label)
+                away=cfg.get("team_name_map",{}).get((card.get("away") or "").upper(),card.get("away","")), home=cfg.get("team_name_map",{}).get((card.get("home") or "").upper(),card.get("home","")), date_label=date_label)
     entry.update(status="processing", league=league["key"], plays=plays,
-                 title_hint=title_hint, away=away, home=home,
+                 title_hint=title_hint, away=cfg.get("team_name_map",{}).get((card.get("away") or "").upper(),card.get("away","")), home=cfg.get("team_name_map",{}).get((card.get("home") or "").upper(),card.get("home","")),
                  updated=dt.datetime.now().isoformat())
     ledger["games"][key] = entry
     save_ledger(ledger)
@@ -2337,7 +2337,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04e")
+    log("film_automation.py v2027-01-04f")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
