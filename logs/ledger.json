@@ -2,9 +2,9 @@
   "games": {
     "41093": {
       "full_plays": 138,
-      "status": "downloading",
+      "status": "done",
       "league": "CW",
-      "updated": "2027-01-01T22:19:08.965427",
+      "updated": "2027-01-01T22:28:07.117441",
       "schedule": {
         "placeholder": "223 Regina @ Manitoba\nOct 31",
         "away": "Regina",
@@ -16,7 +16,7 @@
       "note": "already-in-hudl",
       "away": "Regina",
       "home": "Manitoba",
-      "date_label": ""
+      "date_label": "Oct 31"
     }
   },
   "dvsport_schedule": {
@@ -33,7 +33,7 @@
         "away": "SASKATCHEWAN",
         "home": "BRITISH COLUMBIA",
         "league": "CW",
-        "last_seen": "2027-01-01T22:19:03.798111"
+        "last_seen": "2027-01-01T22:28:07.103927"
       },
       "41093": {
         "raw": "REGINA\nALL\nToggle Dropdown\n0/6 Uploaded\n \nMANITOBA\nALL\nToggle Dropdown\n8/10 - 138 Plays\n10.31.26 - Wk 9\n03:00 PM\nGame Key\n41093\nTelevision\nReplay\nToggle Dropdown\n \nConf.\n \nCSV\nToggle Dropdown",
@@ -47,7 +47,7 @@
         "away": "REGINA",
         "home": "MANITOBA",
         "league": "CW",
-        "last_seen": "2027-01-01T22:19:03.798123"
+        "last_seen": "2027-01-01T22:28:07.103940"
       },
       "41094": {
         "raw": "CALGARY\nALL\nToggle Dropdown\n0/6 Uploaded\n \nALBERTA\nALL\nToggle Dropdown\n8/10 - 171 Plays\n10.31.26 - Wk 9\n04:00 PM\nGame Key\n41094\nTelevision\nReplay\nToggle Dropdown\n \nConf.\n \nCSV\nToggle Dropdown",
@@ -61,7 +61,7 @@
         "away": "CALGARY",
         "home": "ALBERTA",
         "league": "CW",
-        "last_seen": "2027-01-01T22:19:03.798125"
+        "last_seen": "2027-01-01T22:28:07.103942"
       }
     },
     "OUA": {}
