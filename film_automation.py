@@ -2347,6 +2347,7 @@ def main():
     ap.add_argument("--season", help="season year for make-logs, e.g. 2027")
     ap.add_argument("--url")
     ap.add_argument("--title", help="Hudl video title text for validate-odk")
+    ap.add_argument("--force-split",action="store_true")
     ap.add_argument("--allow-duplicate", action="store_true",
                     help="upload even if placeholder already has film (testing)")
     # go: update self, run rest of args, upload log
@@ -2358,7 +2359,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04p")
+    log("film_automation.py v2027-01-04q")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2591,6 +2592,8 @@ def main():
         return
 
     if args.mode in ("check", "run-once"):
+        if args.execute and args.force_split:
+            ledger=load_ledger(); e=ledger["games"].get(str(args.game_key),{}); e.update({"status":"split-ready","league":args.league,"away":args.away or e.get("away","Regina"),"home":args.home or e.get("home","Manitoba"),"date_label":args.date_label or "Oct 31"}); ledger["games"][str(args.game_key)]=e; save_ledger(ledger)
         if args.execute: resume_split_publishing(cfg)
         run_pass(cfg, execute=args.execute and args.mode == "run-once",
                  share=args.share, week_label=args.week,
