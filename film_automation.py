@@ -2207,6 +2207,19 @@ def hudl_intercut(page, league, away, home, base, execute):
               return (el.innerText||'').trim(); }""", k)
             page.evaluate("() => document.querySelectorAll('video').forEach(v=>{v.pause();v.currentTime=0})"); page.wait_for_timeout(500); shot(page, f"kclip-{k}")
             log(f"K clip {k} comparison: screenshot kclip-{k}.png verdict=PENDING_MUSE_REVIEW")
+            subprocess.run([sys.executable,__file__,"upload-log"])
+            import urllib.request,time as _t
+            verdict=None
+            for _ in range(60):
+                try:
+                    v=urllib.request.urlopen(f"https://raw.githubusercontent.com/morganbunce3232/film-automation/main/logs/k-verdict-{k}.txt?t={int(_t.time())}").read().decode().strip()
+                    if v: verdict=v; break
+                except Exception: pass
+                _t.sleep(10)
+            log(f"K clip {k} Muse verdict: {verdict}")
+            if verdict and verdict.startswith("MISMATCH"):
+                alert_once(CFG,41093,"Film K discrepancy",f"K clip {k} {verdict}; sharing blocked")
+                raise RuntimeError(f"K clip {k} mismatch; discrepancy emailed, do not share")
             if clicked is None: alert_once(CFG,41093,"Film K discrepancy",f"K clip {k} mismatch; sharing blocked"); raise RuntimeError(f"K clip {k} mismatch; discrepancy emailed, do not share")
     if execute:
         page.get_by_role("button",name=re.compile(r"^Save$",re.I)).first.click(force=True, timeout=8000)
@@ -2362,7 +2375,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-05c")
+    log("film_automation.py v2027-01-05d")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
