@@ -2196,7 +2196,8 @@ def hudl_intercut(page, league, away, home, base, execute):
     page.wait_for_timeout(2000); shot(page,"intercut-renamed")
     log(f"K clips to verify against EZ: {k_clips} (alignment 100% by sequence)")
     if any("EZ" in t["text"] for t in targets):
-        for k in [x for x in k_clips if x>1][:10]:
+        ks=[x for x in k_clips if x>1]; groups=[ks[i*len(ks)//4:(i+1)*len(ks)//4] for i in range(4)]; picks=[g[j] for g in groups for j in range(min(4,len(g)))];
+        for k in picks:
             clicked=page.evaluate(r"""(k) => {
               const els=[...document.querySelectorAll('*')].filter(el=>{
                 const t=(el.innerText||'').trim(); const r=el.getBoundingClientRect();
@@ -2361,7 +2362,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04t")
+    log("film_automation.py v2027-01-04u")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
