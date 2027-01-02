@@ -1,22 +1,4 @@
-_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
-[2027-01-01 08:36:34] SL: Upload clicked
-[2027-01-01 08:36:49] SL after Upload body=['Upload in Progress', '5% ... 6 of 138 files uploaded', 'Upload Another Angle', 'Cancel Upload', 'Order by:File Name', '193.30 MB / 3.80 GB', '41093_00001_SL.mp4', 'Complete', '41093_00002_SL.mp4', 'Complete', '41093_00003_SL.mp4', 'Complete', '41093_00004_SL.mp4', 'Complete', '41093_00005_SL.mp4', 'Complete', '41093_00006_SL.mp4', 'Complete', '41093_00007_SL.mp4', 'Uploading', '41093_00008_SL.mp4', 'Ready', '41093_00009_SL.mp4', 'Ready', '41093_00010_SL.mp4']
-[2027-01-01 08:36:49] SL scheduled event candidates: []
-[2027-01-01 08:36:49] SL scheduled event current: None
-[2027-01-01 08:36:49] film_automation.py v2027-01-03i
-[2027-01-01 08:36:50] Log uploaded to GitHub logs/last-run.txt
-[2027-01-01 08:36:52] Uploaded logs/last-png
-[2027-01-01 08:36:53] Uploaded logs/last-png
-[2027-01-01 08:36:58] Uploaded logs/last-webm
-[2027-01-01 08:39:04] film_automation.py v2027-01-03j
-[2027-01-01 08:39:04] Desktop client running: Dvsport360.xchange.WPF
-[2027-01-01 08:39:22] SL: batch 1 set 50 files
-[2027-01-01 08:39:24] SL: batch 2 set 50 files
-[2027-01-01 08:39:26] SL: batch 3 set 38 files
-[2027-01-01 08:39:26] SL: selected 138 clips (attempt 1) first=C:\XCHANGE\split-41093\SL\41093_00001_SL.mp4 size=27440648
-[2027-01-01 08:39:29] SL: file count validated 138
-[2027-01-01 08:39:29] Screenshot: 20270101-083929-split-upload-SL-selected.png
-[2027-01-01 08:39:29] SL after selection: ['Upload all the video files for your game or practice.', 'Arrange the files in chronological order. We’ll merge them together into one video for you once you upload them.', 'Order by:File Name', '138 files', '41093_00001_SL.mp4', '41093_00002_SL.mp4', '41093_00003_SL.mp4', '41093_00004_SL.mp4', '41093_00005_SL.mp4', '41093_00006_SL.mp4', '41093_00007_SL.mp4', '41093_00008_SL.mp4', '41093_00009_SL.mp4', '41093_00010_SL.mp4', '41093_00011_SL.mp4', '41093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
+093_00012_SL.mp4', '41093_00013_SL.mp4', '41093_00014_SL.mp4', '41093_00015_SL.mp4', '41093_00016_SL.mp4', '41093_00017_SL.mp4', '41093_00018_SL.mp4', '41093_00019_SL.mp4', '41093_00020_SL.mp4', '41093_00021_SL.mp4', '41093_00022_SL.mp4', '41093_00023_SL.mp4', '41093_00024_SL.mp4', '41093_00025_SL.mp4', '41093_00026_SL.mp4']
 [2027-01-01 08:39:30] SL: Upload clicked
 [2027-01-01 08:39:45] SL after Upload body=['Upload in Progress', '5% ... 6 of 138 files uploaded', 'Upload Another Angle', 'Cancel Upload', 'Order by:File Name', '185.45 MB / 3.80 GB', '41093_00001_SL.mp4', 'Complete', '41093_00002_SL.mp4', 'Complete', '41093_00003_SL.mp4', 'Complete', '41093_00004_SL.mp4', 'Complete', '41093_00005_SL.mp4', 'Complete', '41093_00006_SL.mp4', 'Complete', '41093_00007_SL.mp4', 'Uploading', '41093_00008_SL.mp4', 'Ready', '41093_00009_SL.mp4', 'Ready', '41093_00010_SL.mp4']
 [2027-01-01 08:39:45] SL scheduled event candidates: []
@@ -371,3 +353,21 @@ Call log:
 [2027-01-01 18:28:33] Screenshot: 20270101-182833-intercut-editor.png
 [2027-01-01 18:28:33] Editor did not open; url=https://www.hudl.com/library/185157 banner=["Some of the selected playlists can't be intercut because they are currently publishing. Try again when they are finished."]
 [2027-01-01 18:28:34] film_automation.py v2027-01-04a
+[2027-01-01 18:28:36] Log uploaded to GitHub logs/last-run.txt
+[2027-01-01 18:28:39] Uploaded logs/last-png
+[2027-01-01 18:28:41] Uploaded logs/last-png
+[2027-01-01 18:28:44] Uploaded logs/last-webm
+[2027-01-01 18:38:45] film_automation.py v2027-01-04f
+[2027-01-01 18:38:46] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-01 18:38:48] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2027-01-01 18:38:55] Intercut video rows: [{'x': 1414, 'y': 347.5, 'text': 'CWF vs. 205 Manitoba @ Regin 09/11/2026'}, {'x': 1414, 'y': 830.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1414, 'y': 853.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1414, 'y': 876.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 899.5, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-01 18:38:55] Intercut targets: [{'x': 1414, 'y': 876.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 899.5, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-01 18:38:56] Intercut targets after scroll: [{'x': 1414, 'y': 411.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 434.5, 'text': 'Imported Data - CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-01 18:38:56] Circle click CWF vs. Regina @ Manitoba SL muse at 1464,411.5 element=svg.[object SVGAnimatedString]
+[2027-01-01 18:38:58] Circle click Imported Data - CWF vs. Regina @ Manitoba SL muse at 1464,434.5 element=svg.[object SVGAnimatedString]
+[2027-01-01 18:38:59] Multi-select clips check: False
+[2027-01-01 18:38:59] Screenshot: 20270101-183859-intercut-selected.png
+[2027-01-01 18:39:01] Intercut link: {'x': 1881.6640625, 'y': 412, 'w': 38.671875, 'h': 12, 'left': 1862.328125, 'top': 406}
+[2027-01-01 18:39:07] Screenshot: 20270101-183907-intercut-editor.png
+[2027-01-01 18:39:07] Editor did not open; url=https://www.hudl.com/library/185157 banner=["Some of the selected playlists can't be intercut because they are currently publishing. Try again when they are finished."]
+[2027-01-01 18:39:08] film_automation.py v2027-01-04f
