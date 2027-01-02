@@ -2205,7 +2205,7 @@ def hudl_intercut(page, league, away, home, base, execute):
               const el=els[0]; if(!el) return null;
               el.scrollIntoView({block:'center'}); el.click();
               return (el.innerText||'').trim(); }""", k)
-            page.evaluate("() => document.querySelectorAll('video').forEach(v=>v.pause())"); page.wait_for_timeout(1000); shot(page, f"kclip-{k}")
+            page.evaluate("() => document.querySelectorAll('video').forEach(v=>{v.pause();v.currentTime=0})"); page.wait_for_timeout(500); shot(page, f"kclip-{k}")
             log(f"K clip {k} editor check: row ODK={clicked} screenshot saved")
             if clicked is None: raise RuntimeError(f"K clip {k} navigation failed; discrepancy, email Morgan, do not share")
     if execute:
@@ -2362,7 +2362,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04y")
+    log("film_automation.py v2027-01-04z")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
