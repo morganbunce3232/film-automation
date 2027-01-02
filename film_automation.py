@@ -1722,13 +1722,13 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     # Uploading Help is a button, not an auto modal; do not click/Escape.
     for sel_attempt in range(1,4):
         # Batch selection: large total may break chooser; 20 at a time.
-        for i in range(0,len(clips),50):
-            batch=clips[i:i+50]
+        for i in range(0,len(clips),100):
+            batch=clips[i:i+100]
             with page.expect_file_chooser(timeout=15000) as fc:
                 page.get_by_role("button", name=re.compile(r"Select Files|Add More Files", re.I)).first.click()
             fc.value.set_files([str(c) for c in batch])
             page.wait_for_timeout(2000)
-            log(f"{angle}: batch {i//50+1} set {len(batch)} files")
+            log(f"{angle}: batch {i//100+1} set {len(batch)} files")
         log(f"{angle}: selected {len(clips)} clips (attempt {sel_attempt}) first={clips[0] if clips else None} size={clips[0].stat().st_size if clips and clips[0].exists() else None}")
         body0=""
         for _ in range(10):
@@ -2315,7 +2315,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03v")
+    log("film_automation.py v2027-01-03w")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
