@@ -1,0 +1,69 @@
+{
+  "games": {
+    "41093": {
+      "full_plays": 138,
+      "status": "downloading",
+      "league": "CW",
+      "updated": "2027-01-01T22:19:08.965427",
+      "schedule": {
+        "placeholder": "223 Regina @ Manitoba\nOct 31",
+        "away": "Regina",
+        "home": "Manitoba",
+        "date_label": "Oct 31",
+        "league": "CW",
+        "count": 1
+      },
+      "note": "already-in-hudl",
+      "away": "Regina",
+      "home": "Manitoba",
+      "date_label": ""
+    }
+  },
+  "dvsport_schedule": {
+    "CW": {
+      "41089": {
+        "raw": "SASKATCHEWAN\nALL\nToggle Dropdown\n0/6 Uploaded\n \nBRITISH COLUMBIA\nALL\nToggle Dropdown\n8/10 - 170 Plays\n10.30.26 - Wk 9\n09:00 PM\nGame Key\n41089\nTelevision\nReplay\nToggle Dropdown\n \nConf.\n \nCSV\nToggle Dropdown",
+        "game_key": "41089",
+        "date": "10.30.26",
+        "week": 9,
+        "statuses": [
+          "0/6 Uploaded",
+          "8/10 - 170 Plays\n"
+        ],
+        "away": "SASKATCHEWAN",
+        "home": "BRITISH COLUMBIA",
+        "league": "CW",
+        "last_seen": "2027-01-01T22:19:03.798111"
+      },
+      "41093": {
+        "raw": "REGINA\nALL\nToggle Dropdown\n0/6 Uploaded\n \nMANITOBA\nALL\nToggle Dropdown\n8/10 - 138 Plays\n10.31.26 - Wk 9\n03:00 PM\nGame Key\n41093\nTelevision\nReplay\nToggle Dropdown\n \nConf.\n \nCSV\nToggle Dropdown",
+        "game_key": "41093",
+        "date": "10.31.26",
+        "week": 9,
+        "statuses": [
+          "0/6 Uploaded",
+          "8/10 - 138 Plays\n"
+        ],
+        "away": "REGINA",
+        "home": "MANITOBA",
+        "league": "CW",
+        "last_seen": "2027-01-01T22:19:03.798123"
+      },
+      "41094": {
+        "raw": "CALGARY\nALL\nToggle Dropdown\n0/6 Uploaded\n \nALBERTA\nALL\nToggle Dropdown\n8/10 - 171 Plays\n10.31.26 - Wk 9\n04:00 PM\nGame Key\n41094\nTelevision\nReplay\nToggle Dropdown\n \nConf.\n \nCSV\nToggle Dropdown",
+        "game_key": "41094",
+        "date": "10.31.26",
+        "week": 9,
+        "statuses": [
+          "0/6 Uploaded",
+          "8/10 - 171 Plays\n"
+        ],
+        "away": "CALGARY",
+        "home": "ALBERTA",
+        "league": "CW",
+        "last_seen": "2027-01-01T22:19:03.798125"
+      }
+    },
+    "OUA": {}
+  }
+}
