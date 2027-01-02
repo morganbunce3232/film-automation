@@ -649,3 +649,9 @@ Call log:
 [2027-01-02 07:47:39] Screenshot: 20270102-074739-kclip-26.png
 [2027-01-02 07:47:39] K clip 26 comparison: screenshot kclip-26.png verdict=PENDING_MUSE_REVIEW
 [2027-01-02 07:47:39] film_automation.py v2027-01-05e
+[2027-01-02 07:47:41] Log uploaded to GitHub logs/last-run.txt
+[2027-01-02 07:47:43] Uploaded logs/last-png
+[2027-01-02 07:57:50] K clip 26 Muse verdict: None
+[2027-01-02 07:57:51] Screenshot: 20270102-075750-kclip-43.png
+[2027-01-02 07:57:51] K clip 43 comparison: screenshot kclip-43.png verdict=PENDING_MUSE_REVIEW
+[2027-01-02 07:57:51] film_automation.py v2027-01-05e
