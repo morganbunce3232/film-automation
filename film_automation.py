@@ -395,12 +395,12 @@ def open_browser(cfg, headed=True):
     try:
         context = pw.chromium.launch_persistent_context(
         str(BASE/("chrome-profile" if cfg.get("browser_channel","msedge")=="chrome" else "edge-profile")), channel=cfg.get("browser_channel","msedge"), headless=not headed,
-        viewport={"width": 1920, "height": 1080}, device_scale_factor=0.67, accept_downloads=True, record_video_dir=str(BASE/"videos"))
+        viewport={"width": 1920, "height": 1080}, accept_downloads=True, record_video_dir=str(BASE/"videos"))
     except Exception:
         import subprocess as _sp; _sp.run([sys.executable,"-m","playwright","install","ffmpeg"])
         context = pw.chromium.launch_persistent_context(
         str(BASE/("chrome-profile" if cfg.get("browser_channel","msedge")=="chrome" else "edge-profile")), channel=cfg.get("browser_channel","msedge"), headless=not headed,
-        viewport={"width": 1920, "height": 1080}, device_scale_factor=0.67, accept_downloads=True, record_video_dir=str(BASE/"videos"))
+        viewport={"width": 1920, "height": 1080}, accept_downloads=True, record_video_dir=str(BASE/"videos"))
     page = context.pages[0] if context.pages else context.new_page()
     return pw, context, page
 
@@ -1758,7 +1758,6 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     btn = page.get_by_role("button", name=re.compile(r"^Upload$", re.I)).first
     btn.scroll_into_view_if_needed(); btn.click()
     log(f"{angle}: Upload clicked")
-    page.evaluate("() => { document.body.style.zoom='0.67'; }")
     page.evaluate("() => window.scrollTo(0,0)")
     page.wait_for_timeout(15000)
     _b=page.evaluate("() => document.body.innerText"); log(f"{angle} after Upload body={[l.strip() for l in _b.splitlines() if l.strip()][:25]} scheduled={[l.strip() for l in _b.splitlines() if "cheduled" in l or "Playlist" in l or "Video Details" in l or "vs." in l][:15]}")
@@ -2316,7 +2315,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03r")
+    log("film_automation.py v2027-01-03s")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
