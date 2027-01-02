@@ -1515,7 +1515,7 @@ def process_game(page, cfg, league, card, execute, share, allow_duplicate=False)
         log(f"Game Key {key}: FULL - {plays} Plays (ledger cache)")
         _ = ""
     else:
-        _, plays = open_full_menu(page, key)
+        _menu, plays = open_full_menu(page, key); _ = _menu or ""
         page.keyboard.press("Escape")
         if plays:
             entry["full_plays"] = plays
@@ -1526,6 +1526,10 @@ def process_game(page, cfg, league, card, execute, share, allow_duplicate=False)
                       if any(k in ln for k in ("FULL", "OFF", "DEF", "KICK",
                                                "Download", "Replay", "CSV"))]
         log(f"Game Key {key}: menu lines seen: {menu_lines}")
+        if all(k in _ for k in ("OFF","DEF","KICK")) and "Plays" in _:
+            log(f"Game Key {key}: no FULL, O/D/K available; split fallback")
+            entry.update(status="split-ready", league=league["key"], away=away, home=home, updated=dt.datetime.now().isoformat())
+            ledger["games"][key]=entry; save_ledger(ledger); return "split-ready"
         log(f"Game Key {key}: no FULL plays count (split upload or not ready); flagging")
         entry.update(status="flagged-split-or-not-ready", league=league["key"],
                      updated=dt.datetime.now().isoformat())
@@ -2333,7 +2337,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04d")
+    log("film_automation.py v2027-01-04e")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
