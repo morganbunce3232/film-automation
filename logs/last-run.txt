@@ -1,20 +1,4 @@
- Manitoba @ Alberta']
-[2027-01-01 18:10:46] SL scheduled event current value: vs. 227 Hardy Cup 
-[2027-01-01 18:10:48] SL scheduled event options: ['vs. 201 UBC @ Calgary\nSeptember 4, 2026', 'vs. 202 Regina @ Alberta\nSeptember 4, 2026', 'vs. 203 Saskatchewan @ Manitoba\nSeptember 5, 2026', 'vs. 204 Alberta @ UBC\nSeptember 11, 2026', 'vs. 205 Manitoba @ Regina\nSeptember 11, 2026', 'vs. 206 Calgary @ Saskatchewan\nSeptember 11, 2026', 'vs. 207 Regina @ UBC\nSeptember 18, 2026', 'vs. 208 Saskatchewan @ Alberta\nSeptember 18, 2026', 'vs. 209 Calgary @ Manitoba\nSeptember 19, 2026', 'vs. 210 Alberta @ Calgary\nSeptember 25, 2026', 'vs. 211 Saskatchewan @ Regina\nSeptember 26, 2026', 'vs. 212 UBC @ Manitoba\nSeptember 26, 2026', 'vs. 213 Manitoba @ Alberta\nOctober 2, 2026', 'vs. 214 Regina @ Calgary\nOctober 3, 2026', 'vs. 215 UBC @ Saskatchewan\nOctober 3, 2026', 'vs. 216 Alberta @ Regina\nOctober 15, 2026', 'vs. 217 Calgary @ UBC\nOctober 16, 2026', 'vs. 218 Manitoba @ Saskatchewan\nOctober 16, 2026', 'vs. 219 UBC @ Regina\nOctober 23, 2026', 'vs. 220 Alberta @ Saskatchewan\nOctober 23, 2026', 'vs. 221 Manitoba @ Calgary\nOctober 24, 2026', 'vs. 222 Saskatchewan @ UBC\nOctober 30, 2026', 'vs. 223 Regina @ Manitoba\nOctober 31, 2026', 'vs. 224 Calgary @ Alberta\nOctober 31, 2026', 'vs. 225 Semi FInal #1\nNovember 7, 2026', 'vs. 226 Semi Final #2\nNovember 7, 2026', 'vs. 227 Hardy Cup\nNovember 14, 2026']
-[2027-01-01 18:10:50] SL scheduled event set: vs. 223 Regina @ Manitoba
-[2027-01-01 18:10:54] SL: Playlist Name set to 'CWF vs. Regina @ Manitoba SL muse'
-[2027-01-01 18:10:54] SL: Video Details saved
-[2027-01-01 18:10:57] SL upload path validate attempt 1: event_ok=True name_ok=False
-[2027-01-01 18:10:57] Screenshot: 20270101-181057-SL-validate-1.png
-[2027-01-01 18:10:57] SL retry 1 current event: {'x': 1351.234375, 'y': 231.390625, 'width': 132.515625, 'height': 0, 'text': 'vs. 227 Hardy Cup\nNovember 14, 2026'}
-[2027-01-01 18:10:59] SL retry 1 option: None
-[2027-01-01 18:11:02] SL upload path validate attempt 2: event_ok=True name_ok=False
-[2027-01-01 18:11:02] Screenshot: 20270101-181102-SL-validate-2.png
-[2027-01-01 18:11:02] SL retry 2 current event: {'x': 1351.234375, 'y': 231.390625, 'width': 132.515625, 'height': 0, 'text': 'vs. 227 Hardy Cup\nNovember 14, 2026'}
-[2027-01-01 18:11:04] SL retry 2 option: None
-[2027-01-01 18:11:07] SL upload path validate attempt 3: event_ok=True name_ok=False
-[2027-01-01 18:11:07] Screenshot: 20270101-181107-SL-validate-3.png
-[2027-01-01 18:11:07] SL retry 3 current event: {'x': 1351.234375, 'y': 231.390625, 'width': 132.515625, 'height': 0, 'text': 'vs. 227 Hardy Cup\nNovember 14, 2026'}
+90625, 'width': 132.515625, 'height': 0, 'text': 'vs. 227 Hardy Cup\nNovember 14, 2026'}
 [2027-01-01 18:11:09] SL retry 3 option: None
 [2027-01-01 18:11:12] film_automation.py v2027-01-03u
 [2027-01-01 18:11:14] Log uploaded to GitHub logs/last-run.txt
@@ -403,3 +387,25 @@ Call log:
 [2027-01-01 22:17:33] Screenshot: 20270101-221733-filmroom-zero-cards-CW.png
 [2027-01-01 22:17:33] Page dump saved: C:\Users\Morgan\Downloads\film-automation\script\logs\filmroom-zero-cards-CW.txt
 [2027-01-01 22:17:34] film_automation.py v2027-01-04o
+[2027-01-01 22:17:39] Log uploaded to GitHub logs/last-run.txt
+[2027-01-01 22:17:40] Uploaded logs/last-png
+[2027-01-01 22:17:42] Uploaded logs/last-png
+[2027-01-01 22:17:43] Uploaded logs/last-png
+[2027-01-01 22:17:45] Uploaded logs/last-webm
+[2027-01-01 22:18:37] film_automation.py v2027-01-04p
+[2027-01-01 22:18:38] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-01 22:18:49] Week tiles seen: [('Week 0', '8.29.2026'), ('Week 1', '9.5.2026'), ('Week 2', '9.12.2026'), ('Week 3', '9.19.2026'), ('Week 4', '9.26.2026'), ('Week 5', '10.3.2026'), ('Week 6', '10.10.2026'), ('Week 7', '10.17.2026'), ('Week 8', '10.24.2026'), ('Week 9', '10.31.2026'), ('Week 10', '11.7.2026'), ('Week 11', '11.14.2026'), ('Week 12', '11.21.2026'), ('Week 13', '11.28.2026'), ('Week 14', '12.5.2026'), ('Week 15', '12.12.2026'), ('Week 16', '12.19.2026'), ('Week 17', '12.26.2026'), ('Week 18', '1.2.2027'), ('Week 19', '1.9.2027'), ('Week 20', '1.16.2027'), ('Week 21', '1.23.2027'), ('Week 22', '1.30.2027'), ('Week 23', '2.6.2027'), ('Week 24', '2.13.2027')]
+[2027-01-01 22:18:49] Opening week tile: Week 9 10.31.2026
+[2027-01-01 22:18:54] Conference filter clicked: CW
+[2027-01-01 22:18:56] FilmRoom reports 3 game(s) in this filtered week view
+[2027-01-01 22:19:03] CW: 3 game cards in week view
+[2027-01-01 22:19:03] Game Key 41093: FULL - 138 Plays (ledger cache)
+[2027-01-01 22:19:03] Game Key 41093 (CW): FULL - 138 Plays, ready
+[2027-01-01 22:19:04] Dropdown arrows on card 41093: [{'x': 661, 'y': 411, 'w': 24, 'h': 36, 'text': 'Toggle Dropdown', 'cls': 'btn btn-default navbar-btn dropdown-toggle right-split'}, {'x': 803, 'y': 411, 'w': 24, 'h': 36, 'text': 'Toggle Dropdown', 'cls': 'btn btn-default navbar-btn dropdown-toggle right-split'}, {'x': 631, 'y': 496, 'w': 34, 'h': 36, 'text': 'Toggle Dropdown', 'cls': 'btn btn-default navbar-btn dropdown-toggle right-split'}, {'x': 816, 'y': 496, 'w': 34, 'h': 36, 'text': 'Toggle Dropdown', 'cls': 'btn btn-default navbar-btn dropdown-toggle right-split'}]
+[2027-01-01 22:19:04] Dropdown arrow clicked for Game Key 41093: 1/4 at (815,429)
+[2027-01-01 22:19:06] Game Key 41093: FULL - 138 Plays. Triggering download.
+[2027-01-01 22:19:06] Hovering FULL item 'FULL - 138 Plays' at (804,619)
+[2027-01-01 22:19:07] Visible Download items after FULL hover: [{'x': 688.4624900817871, 'y': 620.8500003814697, 'cls': '', 'dist': 191.76873970031738}]
+[2027-01-01 22:19:08] Desktop agent notified (modal confirmed and dismissed).
+[2027-01-01 22:19:08] Game Key 41093 (CW): downloading
+[2027-01-01 22:19:09] film_automation.py v2027-01-04p
