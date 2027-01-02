@@ -307,3 +307,10 @@ Call log:
   - navigating to "https://www.hudl.com/library/185157", waiting until "domcontentloaded"
 ); ledger stage=split-publishing, next tick will resume
 [2027-01-02 06:32:14] film_automation.py v2027-01-04x
+[2027-01-02 06:32:15] Log uploaded to GitHub logs/last-run.txt
+[2027-01-02 06:32:17] Uploaded logs/last-json
+[2027-01-02 06:32:19] Uploaded logs/last-png
+[2027-01-02 06:32:21] Uploaded logs/last-png
+[2027-01-02 06:32:24] Uploaded logs/last-png
+[2027-01-02 06:32:27] Uploaded logs/last-webm
+[2027-01-02 06:33:41] film_automation.py v2027-01-04x
