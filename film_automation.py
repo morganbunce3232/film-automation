@@ -2358,7 +2358,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04n")
+    log("film_automation.py v2027-01-04o")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2399,9 +2399,9 @@ def main():
         body={"message":"Last run log","content":base64.b64encode(data).decode(),"branch":"main"}
         if sha: body["sha"]=sha
         call("PUT", body); log("Log uploaded to GitHub logs/last-run.txt")
-        shots=sorted(SHOT_DIR.glob("*.png"),key=lambda x:x.stat().st_mtime)[-3:]+sorted((BASE/"videos").glob("*.webm"),key=lambda x:x.stat().st_mtime)[-1:]
-        for shot_path in shots[-3:]:
-            url2=f"https://api.github.com/repos/morganbunce3232/film-automation/contents/logs/last-{shot_path.suffix[1:]}.{shot_path.suffix[1:]}"
+        shots=([LEDGER_PATH] if LEDGER_PATH.exists() else [])+sorted(SHOT_DIR.glob("*.png"),key=lambda x:x.stat().st_mtime)[-3:]+sorted((BASE/"videos").glob("*.webm"),key=lambda x:x.stat().st_mtime)[-1:]
+        for shot_path in shots[-4:]:
+            url2=f"https://api.github.com/repos/morganbunce3232/film-automation/contents/logs/{'ledger.json' if shot_path.name=='ledger.json' else f'last-{shot_path.suffix[1:]}.{shot_path.suffix[1:]}'}"
             def call2(method, body=None, url=url2):
                 req=urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body else None,
                     headers={"Authorization":f"Bearer {token}","Accept":"application/vnd.github+json"})
