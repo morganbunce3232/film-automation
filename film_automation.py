@@ -2311,6 +2311,7 @@ def resume_split_publishing(cfg):
     for key,entry in list(ledger.get("games",{}).items()):
         if entry.get("status")=="split-ready":
             log(f"Split-ready {key}: processing and uploading")
+            subprocess.run([sys.executable,__file__,"split-download","--league",entry["league"],"--game-key",str(key)])
             if split_process(cfg,key):
                 subprocess.run([sys.executable,__file__,"split-upload","--league",entry["league"],"--game-key",str(key),"--away",entry["away"],"--home",entry["home"],"--date-label",entry.get("date_label","")])
             continue
@@ -2357,7 +2358,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04m")
+    log("film_automation.py v2027-01-04n")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
