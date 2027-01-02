@@ -225,3 +225,22 @@ Call log:
   - navigating to "https://www.hudl.com/library/185157", waiting until "domcontentloaded"
 ); ledger stage=split-publishing, next tick will resume
 [2027-01-02 06:23:06] film_automation.py v2027-01-04w
+[2027-01-02 06:23:07] Log uploaded to GitHub logs/last-run.txt
+[2027-01-02 06:23:09] Uploaded logs/last-json
+[2027-01-02 06:23:11] Uploaded logs/last-png
+[2027-01-02 06:23:13] Uploaded logs/last-png
+[2027-01-02 06:23:15] Uploaded logs/last-png
+[2027-01-02 06:23:18] Uploaded logs/last-webm
+[2027-01-02 06:29:15] film_automation.py v2027-01-04x
+[2027-01-02 06:29:15] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-02 06:29:16] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2027-01-02 06:29:22] Intercut video rows: [{'x': 1414, 'y': 347.5, 'text': 'CWF vs. 205 Manitoba @ Regin 09/11/2026'}, {'x': 1414, 'y': 830.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1414, 'y': 853.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1414, 'y': 876.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-02 06:29:22] Intercut targets: [{'x': 1414, 'y': 876.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 853.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2027-01-02 06:29:23] Intercut targets after scroll: [{'x': 1414, 'y': 411.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 388.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2027-01-02 06:29:23] Circle click CWF vs. Regina @ Manitoba SL muse at 1464,411.5 element=IFRAME.
+[2027-01-02 06:29:25] Circle click CWF vs. Regina @ Manitoba EZ muse at 1464,388.5 element=IFRAME.
+[2027-01-02 06:29:26] Multi-select clips check: False
+[2027-01-02 06:29:27] Screenshot: 20270102-062926-intercut-selected.png
+[2027-01-02 06:29:28] Intercut link: None
+[2027-01-02 06:29:28] Intercut not ready (Match link not found); ledger stage=split-publishing, next tick will resume
+[2027-01-02 06:29:29] film_automation.py v2027-01-04x
