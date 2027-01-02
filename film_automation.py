@@ -2315,7 +2315,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03y")
+    log("film_automation.py v2027-01-03z")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2397,7 +2397,15 @@ def main():
             hudl_upload_angle(page2, cfg, league, sorted((base/"EZ").glob("*.mp4")),
                               "EZ", args.away, args.home, args.date_label, wait=False)
             page3=context.new_page()
-            hudl_import_odk_csv(page3, league, args.away, args.home, base / "ODK.csv")
+            for _try in range(1,11):
+                try:
+                    hudl_import_odk_csv(page3, league, args.away, args.home, base / "ODK.csv")
+                    break
+                except Exception as e:
+                    log(f"ODK import attempt {_try} failed: {e}; refreshing in 30s")
+                    page3.wait_for_timeout(30000); page3.reload(wait_until="networkidle")
+            else:
+                raise RuntimeError("ODK import failed after retries")
             hudl_intercut(page3, league, args.away, args.home, base, execute=True)
             hudl_intercut(page3, league, args.away, args.home, base, execute=True)
             log("Split upload complete: SL, EZ, ODK.csv into SL, intercut saved.")
