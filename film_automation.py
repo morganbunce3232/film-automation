@@ -2207,7 +2207,7 @@ def hudl_intercut(page, league, away, home, base, execute):
               return (el.innerText||'').trim(); }""", k)
             page.evaluate("() => document.querySelectorAll('video').forEach(v=>{v.pause();v.currentTime=0})"); page.wait_for_timeout(500); shot(page, f"kclip-{k}")
             log(f"K clip {k} comparison: screenshot kclip-{k}.png verdict=PENDING_MUSE_REVIEW")
-            if clicked is None: raise RuntimeError(f"K clip {k} navigation failed; discrepancy, email Morgan, do not share")
+            if clicked is None: alert_once(CFG,41093,"Film K discrepancy",f"K clip {k} mismatch; sharing blocked"); raise RuntimeError(f"K clip {k} mismatch; discrepancy emailed, do not share")
     if execute:
         page.get_by_role("button",name=re.compile(r"^Save$",re.I)).first.click(force=True, timeout=8000)
         page.wait_for_timeout(8000); shot(page,"intercut-saved"); log(f"Intercut saved (url after Save: {page.url})")
@@ -2362,7 +2362,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-05b")
+    log("film_automation.py v2027-01-05c")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
