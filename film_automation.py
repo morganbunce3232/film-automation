@@ -2315,7 +2315,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03x")
+    log("film_automation.py v2027-01-03y")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2396,10 +2396,10 @@ def main():
             page2=context.new_page()
             hudl_upload_angle(page2, cfg, league, sorted((base/"EZ").glob("*.mp4")),
                               "EZ", args.away, args.home, args.date_label, wait=False)
-            hudl_wait_upload(page, "SL"); hudl_wait_upload(page2, "EZ")
-            hudl_import_odk_csv(page, league, args.away, args.home, base / "ODK.csv")
-            hudl_intercut(page, league, args.away, args.home, base, execute=True)
-            hudl_intercut(page, league, args.away, args.home, base, execute=True)
+            page3=context.new_page()
+            hudl_import_odk_csv(page3, league, args.away, args.home, base / "ODK.csv")
+            hudl_intercut(page3, league, args.away, args.home, base, execute=True)
+            hudl_intercut(page3, league, args.away, args.home, base, execute=True)
             log("Split upload complete: SL, EZ, ODK.csv into SL, intercut saved.")
         finally:
             context.close(); pw.stop()
