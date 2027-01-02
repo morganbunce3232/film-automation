@@ -590,3 +590,44 @@ Call log:
 [2027-01-02 07:10:46] Screenshot: 20270102-071046-kclip-23.png
 [2027-01-02 07:10:46] K clip 23 comparison: screenshot kclip-23.png verdict=PENDING_MUSE_REVIEW
 [2027-01-02 07:10:46] film_automation.py v2027-01-05d
+[2027-01-02 07:10:49] Log uploaded to GitHub logs/last-run.txt
+[2027-01-02 07:10:50] Uploaded logs/last-json
+[2027-01-02 07:10:52] Uploaded logs/last-png
+[2027-01-02 07:10:54] Uploaded logs/last-png
+[2027-01-02 07:10:56] Uploaded logs/last-png
+[2027-01-02 07:10:58] Uploaded logs/last-png
+[2027-01-02 07:11:01] Uploaded logs/last-png
+[2027-01-02 07:11:03] Uploaded logs/last-png
+[2027-01-02 07:11:05] Uploaded logs/last-png
+[2027-01-02 07:11:08] Uploaded logs/last-png
+[2027-01-02 07:11:09] Uploaded logs/last-png
+[2027-01-02 07:11:11] Uploaded logs/last-png
+[2027-01-02 07:11:13] Uploaded logs/last-png
+[2027-01-02 07:11:15] Uploaded logs/last-png
+[2027-01-02 07:11:18] Uploaded logs/last-png
+[2027-01-02 07:11:20] Uploaded logs/last-png
+[2027-01-02 07:11:22] Uploaded logs/last-png
+[2027-01-02 07:11:24] Uploaded logs/last-png
+[2027-01-02 07:11:27] Uploaded logs/last-png
+[2027-01-02 07:11:28] Uploaded logs/last-png
+[2027-01-02 07:11:30] Uploaded logs/last-png
+[2027-01-02 07:11:33] Uploaded logs/last-webm
+[2027-01-02 07:16:38] film_automation.py v2027-01-05e
+[2027-01-02 07:16:38] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-02 07:16:39] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2027-01-02 07:16:46] Intercut video rows: [{'x': 1414, 'y': 347.5, 'text': 'CWF vs. 205 Manitoba @ Regin 09/11/2026'}, {'x': 1414, 'y': 830.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1414, 'y': 853.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1414, 'y': 876.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-02 07:16:46] Intercut targets: [{'x': 1414, 'y': 876.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 853.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2027-01-02 07:16:47] Intercut targets after scroll: [{'x': 1414, 'y': 411.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 388.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2027-01-02 07:16:47] Circle click CWF vs. Regina @ Manitoba SL muse at 1464,411.5 element=svg.[object SVGAnimatedString]
+[2027-01-02 07:16:48] Circle click CWF vs. Regina @ Manitoba EZ muse at 1464,388.5 element=svg.[object SVGAnimatedString]
+[2027-01-02 07:16:50] Multi-select clips check: False
+[2027-01-02 07:16:51] Screenshot: 20270102-071650-intercut-selected.png
+[2027-01-02 07:16:52] Intercut link: {'x': 1876.99609375, 'y': 412, 'w': 48.0078125, 'h': 12, 'left': 1852.9921875, 'top': 406}
+[2027-01-02 07:16:59] Screenshot: 20270102-071658-intercut-editor.png
+[2027-01-02 07:16:59] Angles set for stage: SL+EZ
+[2027-01-02 07:17:01] Screenshot: 20270102-071701-intercut-renamed.png
+[2027-01-02 07:17:01] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
+[2027-01-02 07:17:01] K validation picks by quarter: [13, 14, 23, 26, 43, 48, 51, 64, 66, 75, 82, 95, 100, 101, 125, 128, 136]
+[2027-01-02 07:17:02] Screenshot: 20270102-071701-kclip-13.png
+[2027-01-02 07:17:02] K clip 13 comparison: screenshot kclip-13.png verdict=PENDING_MUSE_REVIEW
+[2027-01-02 07:17:02] film_automation.py v2027-01-05e
