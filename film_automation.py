@@ -2298,6 +2298,14 @@ def split_process(cfg, game_key):
     return sl_count == ez_count == len(odk_rows) and not missing
 
 
+def alert_once(cfg, key, subject, msg):
+    ledger=load_ledger(); entry=ledger["games"].get(str(key),{})
+    if entry.get("alert_emailed")==subject:
+        log(f"Alert already emailed for {key}: {subject}"); return
+    send_email(cfg, subject, msg)
+    entry["alert_emailed"]=subject; ledger["games"][str(key)]=entry; save_ledger(ledger)
+
+
 def resume_split_publishing(cfg):
     ledger=load_ledger()
     for key,entry in list(ledger.get("games",{}).items()):
@@ -2344,7 +2352,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04k")
+    log("film_automation.py v2027-01-04l")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
