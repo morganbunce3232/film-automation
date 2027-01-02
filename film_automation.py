@@ -2204,6 +2204,7 @@ def hudl_intercut(page, league, away, home, base, execute):
               return (el.innerText||'').trim(); }""", k)
             page.wait_for_timeout(2500); shot(page, f"kclip-{k}")
             log(f"K clip {k} editor check: row ODK={clicked} screenshot saved")
+            if clicked is None: raise RuntimeError(f"K clip {k} navigation failed; discrepancy, email Morgan, do not share")
     if execute:
         page.get_by_role("button",name=re.compile(r"^Save$",re.I)).first.click(force=True, timeout=8000)
         page.wait_for_timeout(8000); shot(page,"intercut-saved"); log(f"Intercut saved (url after Save: {page.url})")
@@ -2343,7 +2344,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04j")
+    log("film_automation.py v2027-01-04k")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
