@@ -32,3 +32,28 @@
 [2027-01-02 06:03:46] K clip 1 editor check: row ODK=None screenshot saved
 [2027-01-02 06:03:46] Intercut not ready (K clip 1 navigation failed; discrepancy, email Morgan, do not share); ledger stage=split-publishing, next tick will resume
 [2027-01-02 06:03:46] film_automation.py v2027-01-04r
+[2027-01-02 06:03:49] Log uploaded to GitHub logs/last-run.txt
+[2027-01-02 06:03:50] Uploaded logs/last-json
+[2027-01-02 06:03:52] Uploaded logs/last-png
+[2027-01-02 06:03:55] Uploaded logs/last-png
+[2027-01-02 06:03:57] Uploaded logs/last-png
+[2027-01-02 06:04:00] Uploaded logs/last-webm
+[2027-01-02 06:09:45] film_automation.py v2027-01-04s
+[2027-01-02 06:09:45] Desktop client running: Dvsport360.xchange.WPF
+[2027-01-02 06:09:46] Intercut: SL clips=138 EZ clips=138 K clips=[1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136]
+[2027-01-02 06:09:53] Intercut video rows: [{'x': 1414, 'y': 347.5, 'text': 'CWF vs. 205 Manitoba @ Regin 09/11/2026'}, {'x': 1414, 'y': 830.5, 'text': 'CWF vs. 223 Regina @ Manitob 10/31/2026'}, {'x': 1414, 'y': 853.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}, {'x': 1414, 'y': 876.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}]
+[2027-01-02 06:09:53] Intercut targets: [{'x': 1414, 'y': 876.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 853.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2027-01-02 06:09:54] Intercut targets after scroll: [{'x': 1414, 'y': 411.5, 'text': 'CWF vs. Regina @ Manitoba SL muse'}, {'x': 1414, 'y': 388.5, 'text': 'CWF vs. Regina @ Manitoba EZ muse'}]
+[2027-01-02 06:09:54] Circle click CWF vs. Regina @ Manitoba SL muse at 1464,411.5 element=svg.[object SVGAnimatedString]
+[2027-01-02 06:09:56] Circle click CWF vs. Regina @ Manitoba EZ muse at 1464,388.5 element=svg.[object SVGAnimatedString]
+[2027-01-02 06:09:57] Multi-select clips check: True
+[2027-01-02 06:09:58] Screenshot: 20270102-060957-intercut-selected.png
+[2027-01-02 06:09:59] Intercut link: {'x': 1876.99609375, 'y': 412, 'w': 48.0078125, 'h': 12, 'left': 1852.9921875, 'top': 406}
+[2027-01-02 06:10:06] Screenshot: 20270102-061005-intercut-editor.png
+[2027-01-02 06:10:06] Angles set for stage: SL+EZ
+[2027-01-02 06:10:08] Screenshot: 20270102-061008-intercut-renamed.png
+[2027-01-02 06:10:08] K clips to verify against EZ: [1, 13, 14, 23, 26, 29, 35, 43, 48, 51, 56, 64, 66, 75, 82, 83, 92, 95, 100, 101, 117, 120, 125, 128, 135, 136] (alignment 100% by sequence)
+[2027-01-02 06:10:11] Screenshot: 20270102-061010-kclip-1.png
+[2027-01-02 06:10:11] K clip 1 editor check: row ODK=None screenshot saved
+[2027-01-02 06:10:11] Intercut not ready (K clip 1 navigation failed; discrepancy, email Morgan, do not share); ledger stage=split-publishing, next tick will resume
+[2027-01-02 06:10:11] film_automation.py v2027-01-04s
