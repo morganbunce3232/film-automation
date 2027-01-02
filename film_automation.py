@@ -1795,7 +1795,7 @@ def hudl_upload_angle(page, cfg, league, clips, angle, away, home, date_label, w
     for attempt in range(1,4):
         body=page.evaluate("() => document.body.innerText")
         ok_event=(f"{away} @ {home}" in body and "Hardy Cup" not in body.split("Scheduled event")[-1][:80])
-        ok_name=(title in body)
+        ok_name=(title in body or title in page.evaluate("() => [...document.querySelectorAll('input')].map(i=>i.value).join('|')"))
         log(f"{angle} upload path validate attempt {attempt}: event_ok={ok_event} name_ok={ok_name}")
         shot(page,f"{angle}-validate-{attempt}")
         if ok_event and ok_name:
@@ -2315,7 +2315,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-03u")
+    log("film_automation.py v2027-01-03v")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
