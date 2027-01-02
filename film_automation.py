@@ -2315,7 +2315,7 @@ def main():
         subprocess.run([sys.executable, __file__, "upload-log"])
         return
     args = ap.parse_args()
-    log("film_automation.py v2027-01-04a")
+    log("film_automation.py v2027-01-04b")
 
     if args.mode == "self-test":
         sample = "26 41429 11-21-26 CNSM FULL @ CNWO from CNWO.mp4"
@@ -2406,8 +2406,16 @@ def main():
                     page3.wait_for_timeout(30000); page3.reload(wait_until="networkidle")
             else:
                 raise RuntimeError("ODK import failed after retries")
-            hudl_intercut(page3, league, args.away, args.home, base, execute=True)
-            hudl_intercut(page3, league, args.away, args.home, base, execute=True)
+            for _stage in range(2):
+                for _try in range(1,16):
+                    try:
+                        hudl_intercut(page3, league, args.away, args.home, base, execute=True)
+                        break
+                    except Exception as e:
+                        log(f"Intercut stage {_stage+1} attempt {_try} failed: {e}; ledger stage=split-publishing, refreshing in 60s")
+                        page3.wait_for_timeout(60000); page3.reload(wait_until="networkidle")
+                else:
+                    raise RuntimeError("Intercut failed after publishing retries; next tick should resume matching")
             log("Split upload complete: SL, EZ, ODK.csv into SL, intercut saved.")
         finally:
             context.close(); pw.stop()
